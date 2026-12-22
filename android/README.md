@@ -33,7 +33,7 @@ cargo build --release -p z2m-rs
 
 ```bash
 tsu -c "/system/bin/setsid /system/bin/nohup /system/bin/sh \
-  $HOME/esp2mqtt/android/start-esp2mqtt.sh >> $HOME/esp2mqtt/data/z2m-rs.log 2>&1 < /dev/null &"
+  $HOME/esp2mqtt/android/start-esp2mqtt.sh >> $HOME/esp2mqtt/esp2mqtt.log 2>&1 < /dev/null &"
 ```
 
 Скрипт выставляет `CORTEX_ROOT`/`LD_PRELOAD`, пути к `z2m-artifact`,
