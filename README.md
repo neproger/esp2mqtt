@@ -63,7 +63,6 @@ esp2mqtt/
   android/                        # Cortex Terminal: запуск z2m от root (tsu), README
   scripts/                        # build/release, проверка artifact, smoke
   docs/                           # архитектура, upstream, лицензии, fork changes
-  .github/workflows/              # CI, релизы, upstream-watch
   LICENSE                         # GPL-3.0-only
   NOTICE / THIRD_PARTY_NOTICES.md / licenses/
   README.md                       # описание проекта и быстрый старт
@@ -152,9 +151,8 @@ ESP32-платформа: особенные функции плат не нуж
   в `UPSTREAM.md`; патч-серия небольшая и переносится на новые теги.
 - `z2m-artifact/` обновляется из новых релизов конвертеров upstream с
   проверкой manifest/SHA-256 и обновлением `THIRD_PARTY_NOTICES.md`.
-- Workflow `upstream-watch` периодически проверяет новые теги/релизы
-  `z2m-rs`, `ziggurat` и артефакта, создаёт issue/PR; релизы публикуются
-  только после зелёного CI и smoke-теста с MQTT-потребителем.
+- GitHub Actions в форке не используются: релизные бинари собираются
+  локально (`./scripts/build.sh`) и выкладываются в GitHub Releases вручную.
 - Общие улучшения (адаптер Ziggurat, патчи маршрутизации/персистентности)
   по возможности отправляются PR в upstream.
 
@@ -171,7 +169,7 @@ ESP2MQTT **не связан с ядром `home_automation_engine` по код�
   архиве он называется `esp2mqtt`), который можно просто перенести на хост и
   запустить с конфигом; для Cortex/MI 8 — тот же бинарь под aarch64 с
   root-обёрткой для `/dev/ttyACM*`;
-- при переносе данных на MI 8 сохраняются `~/ha_rust/data/zigbee2mqtt`
+- при переносе данных на MI 8 сохраняются `~/esp2mqtt/data/zigbee2mqtt`
   (`database.db`, `state.json`, `ziggurat-network.json`) и `z2m-state` —
   сеть и спаренные устройства не теряются (путь задаётся
   `ZIGBEE2MQTT_DATA`).
