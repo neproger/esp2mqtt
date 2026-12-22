@@ -1,0 +1,28 @@
+// Original: .upstream/zigbee2mqtt/node_modules/zigbee-herdsman-converters/dist (shared modules)
+// Upstream revision: zigbee-herdsman-converters 26.139.0 (zigbee2mqtt 2.14.4).
+//
+// Rust replacement for the part of `zigbee-herdsman-converters` that
+// zigbee2mqtt needs to run. AGENTS §5 Q4: the converter database, vendor
+// quirks and converter-authoring tooling are not ported. An empty
+// registry yields the upstream "not found" fallback (definition-less devices).
+//
+// The crate depends only on `zigbee-apiarist` (herdsman types); it must not
+// depend on the bridge crate.
+
+mod definition;
+pub mod exposes;
+mod registry;
+pub mod utils;
+
+pub use definition::{
+    to_zigbee, ConfigureFn, ConvertData, ConvertMeta, ConverterFuture, Definition, DefinitionRef,
+    FromZigbeeConverter, OnEventBaseData, OnEventEvent, OnEventFn, PublishCallback, ToMeta,
+    ToTarget, ToZigbeeConverter, ToZigbeeFn, ToZigbeeResult,
+};
+pub use exposes::{access, Expose, Exposes, Fingerprint, WhiteLabel};
+pub use registry::{normalize_model_id, DefinitionRegistry};
+
+/// Upstream zigbee-herdsman-converters compatibility version reported in
+/// `bridge/info.zigbee_herdsman_converters.version`. Keep in sync with
+/// `packaging/converter-release.json` (`zigbeeHerdsmanConverters`).
+pub const VERSION: &str = "26.139.0";

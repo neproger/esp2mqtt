@@ -1,0 +1,4148 @@
+{
+  "manifestSchema": 1,
+  "artifactId": "z2hc-26.139.0-zh-11.3.0-abi1-r2",
+  "upstream": {
+    "zigbee2mqtt": "2.14.4",
+    "zigbee2mqttCommit": "11eb3b11ecf942e1668ffefa250dc039734e30c6",
+    "zigbeeHerdsman": "11.3.0",
+    "zigbeeHerdsmanConverters": "26.139.0",
+    "nodeBaseline": "22.23.4"
+  },
+  "host": {
+    "abi": 1,
+    "engine": "quickjs-oxide",
+    "engineVersion": "0.5.0",
+    "zclCatalogSha256": "6f3861df0a7f50e3de90555d6ca74faa40cbd2a0a3c51fd8c308214c77f19a33",
+    "requiredFeatures": [
+      "cjs",
+      "timers",
+      "host-zcl-v1",
+      "async-host"
+    ]
+  },
+  "index": {
+    "file": "index.z2idx1",
+    "format": "z2idx1",
+    "version": 1,
+    "bytes": 960097,
+    "sha256": "1c67ab93b61de1c0998eafb9ff4e65bdea51d4493f20e02877a7014859edaab2",
+    "jsonBytes": 1501207,
+    "jsonSha256": "7646cbd517c6f579f20b5514fafe23605f32e3dc3996e88d21a99889c8ae1911",
+    "lookupKeys": 5190,
+    "definitions": 4739,
+    "candidates": 6198
+  },
+  "graph": {
+    "file": "graph.json",
+    "bytes": 88043,
+    "sha256": "a7c8bb4a08333deb11ff2228b3d97103f0607c9dc8c9eda6a3d05f2a84283846"
+  },
+  "shared": {
+    "root": "dist",
+    "files": [
+      {
+        "path": "converters/actions.js",
+        "bytes": 6045,
+        "sha256": "14132898973e6be964a29d423122bea85878dd04c5cdb11bfe0255f6aad703ed"
+      },
+      {
+        "path": "converters/fromZigbee.js",
+        "bytes": 97523,
+        "sha256": "90a225a4332347fd7f4245161e06949edd54507624c8778aa26be332b25296fa"
+      },
+      {
+        "path": "converters/toZigbee.js",
+        "bytes": 121699,
+        "sha256": "5b74998b92aa4f7dc6eba6cd62437c756f98076ba67b64ae9b586b8513fe86d4"
+      },
+      {
+        "path": "index.js",
+        "bytes": 28662,
+        "sha256": "8b4b8e2cea8d8f808857005492e2a72971243a1927e90c4863f0ba22d861876f"
+      },
+      {
+        "path": "lib/adurosmart.js",
+        "bytes": 30784,
+        "sha256": "fd76a7de39c53ab5679e3259c6282e39185118a9ac883c695ad3b94fdc4556df"
+      },
+      {
+        "path": "lib/bosch.js",
+        "bytes": 167395,
+        "sha256": "1f1092aa17a8ce315dd0db09089124e31d130c155b00ca6dd158d7f613b4bda4"
+      },
+      {
+        "path": "lib/color.js",
+        "bytes": 27912,
+        "sha256": "9d1aac0b125e0bd7280903baaef82a8887b1bde93eaf9744c0e89b2464dd1488"
+      },
+      {
+        "path": "lib/constants.js",
+        "bytes": 8882,
+        "sha256": "3eb7a071960f3a2d90aef2962744a797d170da209a89cf3e19e1c545c7a63850"
+      },
+      {
+        "path": "lib/develco.js",
+        "bytes": 25063,
+        "sha256": "c841ac3c2c45a8b293a156a4cc310d568c9e838557f3f808aebd0ef577ed641e"
+      },
+      {
+        "path": "lib/ewelink.js",
+        "bytes": 33006,
+        "sha256": "115bdccb704d924b11e2d3c5fd51f39672f9b005a32deb9b2b67057a2f5222ee"
+      },
+      {
+        "path": "lib/exposes.js",
+        "bytes": 67362,
+        "sha256": "27e37ad4dd37273f244ab62b4aa7b0fae335e61f24a720cd8ee5ea8fb6095c8f"
+      },
+      {
+        "path": "lib/generateDefinition.js",
+        "bytes": 35576,
+        "sha256": "8f25026ce912340d09317731fae9460294d58cddbd97e058175dc63f1c1d026c"
+      },
+      {
+        "path": "lib/heiman.js",
+        "bytes": 10790,
+        "sha256": "98773e0613a5f772d4d91fe1b44600d864d7cb0b5a20133fd4cd8214052f3e84"
+      },
+      {
+        "path": "lib/heimgard.js",
+        "bytes": 3237,
+        "sha256": "12a2f4d4ada8be7b01be5cb7b2ada6bb50f14ebc7a64b3742c7820770e7553cd"
+      },
+      {
+        "path": "lib/ikea.js",
+        "bytes": 51864,
+        "sha256": "36170ee3526fe9782997f26ccdb15cdd56f522abe40ba3504ce88f08c5940cfe"
+      },
+      {
+        "path": "lib/inovelli.js",
+        "bytes": 125086,
+        "sha256": "1471a19c428cd4fc58f7df0cecf2f46770d2882bac288582439dbd93bc9f564e"
+      },
+      {
+        "path": "lib/kelvinToXy.js",
+        "bytes": 111171,
+        "sha256": "7fd63e315c314aba410ea89565e2549225c154a4f681a0298d46d76aaffb1f02"
+      },
+      {
+        "path": "lib/ledvance.js",
+        "bytes": 6770,
+        "sha256": "5aff6b74fbf92976f1f241106172851d6b3d2f88e69474bb063e7d5137a84001"
+      },
+      {
+        "path": "lib/legacy.js",
+        "bytes": 305471,
+        "sha256": "6cb333b4d67ad605976f8bca33b5930758e40b2ed61dca58aa415c4a6fcba899"
+      },
+      {
+        "path": "lib/legrand.js",
+        "bytes": 30258,
+        "sha256": "3cdd1553f99f23464baccc1546ec543433bde054af39f90e3e5e26c56c43b265"
+      },
+      {
+        "path": "lib/lidl.js",
+        "bytes": 20956,
+        "sha256": "9c7c7d8d7fe9c835c4fb5111fc6c45ca85c709eadc723c4cbae5382a0c1c895a"
+      },
+      {
+        "path": "lib/light.js",
+        "bytes": 6506,
+        "sha256": "15e73f88762dd6f4fe8e8d93b2ff36d458468b9cef0e4187679774b624b8d9b8"
+      },
+      {
+        "path": "lib/logger.js",
+        "bytes": 854,
+        "sha256": "439d677b3311cb46335864c977f06c8ec151650a525f0203fdf958c135dbd915"
+      },
+      {
+        "path": "lib/lumi.js",
+        "bytes": 504805,
+        "sha256": "89fab29d5216c80c6a84d73427fc1efa7f09afcb650ab083ccfc320a3fae93ee"
+      },
+      {
+        "path": "lib/modernExtend.js",
+        "bytes": 145701,
+        "sha256": "7dade32a8f0ffc6c5ad7378449348ce1bf98a8b7e15f44c8b1d56a0a864087db"
+      },
+      {
+        "path": "lib/namron.js",
+        "bytes": 46558,
+        "sha256": "fd3e05482d454d3036555e76aa052c6e7e2fb2660e3c8d15281b0ced0dbcd4d3"
+      },
+      {
+        "path": "lib/nodon.js",
+        "bytes": 5536,
+        "sha256": "2f31ee0019421db233a172a5061c2764cf7d799ead074de6d44d40b157af617a"
+      },
+      {
+        "path": "lib/philips.js",
+        "bytes": 91405,
+        "sha256": "13a2f0072352d5f265581a95614cc07a851598f224ad898955c30530e6fe2163"
+      },
+      {
+        "path": "lib/reporting.js",
+        "bytes": 16778,
+        "sha256": "7eba1d6944fe32cf2d1d813cb4ef792bb8996939200d0f8f3308f65a96d7e6d0"
+      },
+      {
+        "path": "lib/sonoff.js",
+        "bytes": 15997,
+        "sha256": "c070d5aba3b271c8c50c971d6f3ab60aa6d51babefd33fde14cdb672c26447d1"
+      },
+      {
+        "path": "lib/store.js",
+        "bytes": 1709,
+        "sha256": "049c465c994a18e7bc09e18ec41c03224a3975ecfafc314b6fe7d87f95bb00d8"
+      },
+      {
+        "path": "lib/sunricher.js",
+        "bytes": 37677,
+        "sha256": "e29f6705ee40a1f81ee7724b1c1ef68b0cf63f5cc0c768a93ff5af54ba2b2eb3"
+      },
+      {
+        "path": "lib/tuya.js",
+        "bytes": 232496,
+        "sha256": "16f6a9b2b6863512cc0847c971656a490d9ead4bb705dd57cfcb677cb847d0c9"
+      },
+      {
+        "path": "lib/types.js",
+        "bytes": 110,
+        "sha256": "b0d2bc4142d0c62d43f996aaeb64f22c4889ac853f8a3765758b505d972d0149"
+      },
+      {
+        "path": "lib/ubisys.js",
+        "bytes": 28937,
+        "sha256": "a2f1ddb9fa3274b8393455d67e00051e54c10bc4104bb8b14804e9b9641ae42f"
+      },
+      {
+        "path": "lib/utils.js",
+        "bytes": 31390,
+        "sha256": "1cc48f4f03a46f327e1473c8dfe82278241cc5d2b359319b29b5934a63ee65de"
+      },
+      {
+        "path": "lib/zosung.js",
+        "bytes": 27294,
+        "sha256": "36c974428a7392d89671c2b2b99f0c535ad98a87406d091b083612cc8252b055"
+      }
+    ],
+    "bytes": 2509265,
+    "sha256": "67fbac1794e25328b8bc036a5dc6caab87efbf49d8e8cceaddebce2b0897144e"
+  },
+  "modules": {
+    "format": "cjs",
+    "packageIncluded": false,
+    "retrieval": "https://github.com/PriZZZrak/z2m-rs/releases/download/converter-vz2hc-26.139.0-zh-11.3.0-abi1-r2/",
+    "entries": [
+      {
+        "id": "ITCommander",
+        "file": "dist/devices/ITCommander.js",
+        "asset": "ITCommander.js",
+        "bytes": 3046,
+        "sha256": "3bf6e3a7624c996e6b5778bf8d20189925c95dcd54c50fa75dcb0b4422e7c503",
+        "definitions": 2,
+        "requires": [
+          "third_reality.js"
+        ]
+      },
+      {
+        "id": "acova",
+        "file": "dist/devices/acova.js",
+        "asset": "acova.js",
+        "bytes": 9752,
+        "sha256": "f1cecd0ab1319bae7a36ea2d7553b3926befa420379288989374df95d4d410b0",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "acuity_brands_lighting",
+        "file": "dist/devices/acuity_brands_lighting.js",
+        "asset": "acuity_brands_lighting.js",
+        "bytes": 3379,
+        "sha256": "5431c747e322d84a2a467351a9c8e1beba651a53456afff7dc398e6b6af1062a",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "adeo",
+        "file": "dist/devices/adeo.js",
+        "asset": "adeo.js",
+        "bytes": 20761,
+        "sha256": "056e585be6e2c6baf594ad6f6152744a941e6e72757b7f9330764e2ac0296dec",
+        "definitions": 51,
+        "requires": []
+      },
+      {
+        "id": "adurosmart",
+        "file": "dist/devices/adurosmart.js",
+        "asset": "adurosmart.js",
+        "bytes": 9971,
+        "sha256": "7dc66b08808bc30367575b87997ae2a38566327fe712673ad652ec85b7a8fbbd",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "aeotec",
+        "file": "dist/devices/aeotec.js",
+        "asset": "aeotec.js",
+        "bytes": 3673,
+        "sha256": "80732363afe235df522a29adcc5a4aef412956db8043edd5c6d2465718def573",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "airam",
+        "file": "dist/devices/airam.js",
+        "asset": "airam.js",
+        "bytes": 3722,
+        "sha256": "f0b91b17fe65bee2dd7b0699ebbe982c7e43c25b29670ec9546c23d56e035dba",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "airzone_aidoo",
+        "file": "dist/devices/airzone_aidoo.js",
+        "asset": "airzone_aidoo.js",
+        "bytes": 3260,
+        "sha256": "29b519e8dd18b0f9f6b53253454fb5664de0d466ab22fb1a128135f42822eb8c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ajax_online",
+        "file": "dist/devices/ajax_online.js",
+        "asset": "ajax_online.js",
+        "bytes": 3339,
+        "sha256": "13deb8deb4d65288a9cfd814f4751735225661f4ea6607f179153a59b69f830d",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "akuvox",
+        "file": "dist/devices/akuvox.js",
+        "asset": "akuvox.js",
+        "bytes": 2889,
+        "sha256": "653f839d1a41aaa6c94e97de5d3ef602dfdfa165972300a4bdf615e3df22bd4b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "alchemy",
+        "file": "dist/devices/alchemy.js",
+        "asset": "alchemy.js",
+        "bytes": 2038,
+        "sha256": "53d64663f9c3e93cb55e2dceead2b6f75f5c2f025927f5cfccd40f4fb6d938ac",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "aldi",
+        "file": "dist/devices/aldi.js",
+        "asset": "aldi.js",
+        "bytes": 2232,
+        "sha256": "1d18f37fc61f256f2104914ec0897e1af3423d93d2a288209731e74e19f14a13",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "alecto",
+        "file": "dist/devices/alecto.js",
+        "asset": "alecto.js",
+        "bytes": 3850,
+        "sha256": "bf45e2a3b5824d60c3dec7542b19cc781c0cbff42044d84c462e3597be6cf336",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "allesin",
+        "file": "dist/devices/allesin.js",
+        "asset": "allesin.js",
+        "bytes": 2010,
+        "sha256": "84ff58023c0e0ac5e6262bb1604e68f1a3c5a8f7999093d92912703de55ec292",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "amina",
+        "file": "dist/devices/amina.js",
+        "asset": "amina.js",
+        "bytes": 17476,
+        "sha256": "c2c9256d6bf543c8974344dbb2518d105738df4607441a9a3aca514f892c86cb",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "anchor",
+        "file": "dist/devices/anchor.js",
+        "asset": "anchor.js",
+        "bytes": 1761,
+        "sha256": "51a7cf07a54d755751c7cd3cfe67106823edb92049a5865fd3f0a5535efc5e88",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ariston",
+        "file": "dist/devices/ariston.js",
+        "asset": "ariston.js",
+        "bytes": 3697,
+        "sha256": "8322233f94830882c08b45ce70e5563b9ecb47652a8a3678dc3b11f4f7e5e819",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "asteroid",
+        "file": "dist/devices/asteroid.js",
+        "asset": "asteroid.js",
+        "bytes": 8070,
+        "sha256": "57a1f433d97947dfdd7975ef9e2bc33e9e21c5787f0eb02b63f12ff75268f6fd",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "atlantic",
+        "file": "dist/devices/atlantic.js",
+        "asset": "atlantic.js",
+        "bytes": 26560,
+        "sha256": "8a46314ee40846738d9cde34679d4073df93e5d99b3f5fb242c60df04b6910e1",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "atsmart",
+        "file": "dist/devices/atsmart.js",
+        "asset": "atsmart.js",
+        "bytes": 1910,
+        "sha256": "275ccc7d1ed5316dd47b45f822afb35fe56ea11fd725698e9021584bebfd85c2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "aurora_lighting",
+        "file": "dist/devices/aurora_lighting.js",
+        "asset": "aurora_lighting.js",
+        "bytes": 15399,
+        "sha256": "f3a73ee39e974c281c1a71ef5e654a9330ce92b644200fd19c435d043e772183",
+        "definitions": 23,
+        "requires": []
+      },
+      {
+        "id": "automaton",
+        "file": "dist/devices/automaton.js",
+        "asset": "automaton.js",
+        "bytes": 5835,
+        "sha256": "6e593eeeb70115383aeed1ce600ee7072089c91a3e3c8193baf9a5aae8fa4ec1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "avatto",
+        "file": "dist/devices/avatto.js",
+        "asset": "avatto.js",
+        "bytes": 51281,
+        "sha256": "9c24a62d547b48523887261c77d89dec577b089d83c2cc8c8796c55b2fe1b2e5",
+        "definitions": 15,
+        "requires": []
+      },
+      {
+        "id": "awox",
+        "file": "dist/devices/awox.js",
+        "asset": "awox.js",
+        "bytes": 22771,
+        "sha256": "4333a77498476074acd27cf29ad07a6d7b22ec0caabfa2579d2f7edb88cfb952",
+        "definitions": 13,
+        "requires": []
+      },
+      {
+        "id": "axis",
+        "file": "dist/devices/axis.js",
+        "asset": "axis.js",
+        "bytes": 2472,
+        "sha256": "4e104a193ed98678681014db45e454f9c8db2e79a63473e7ac94c51169630815",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "bacchus",
+        "file": "dist/devices/bacchus.js",
+        "asset": "bacchus.js",
+        "bytes": 38189,
+        "sha256": "3b4a849aeb972522983e774ea959136dce037fb233ac61efe6d85ed7e69d7a2f",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "bankamp",
+        "file": "dist/devices/bankamp.js",
+        "asset": "bankamp.js",
+        "bytes": 1787,
+        "sha256": "b92169a7504cc32031491d6d51126eeab98b0020c31fc714ae751bc29c0ac46f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "beca",
+        "file": "dist/devices/beca.js",
+        "asset": "beca.js",
+        "bytes": 4030,
+        "sha256": "4fe09ed2388621f90520f5a591af70a7054044972293a1706986c8fa1a0fce0a",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "bega",
+        "file": "dist/devices/bega.js",
+        "asset": "bega.js",
+        "bytes": 2714,
+        "sha256": "23f63ddbcf7f7b0d81135201ea7f06cbe912d9d09bf091f62107d1bfc45e121d",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "belkin",
+        "file": "dist/devices/belkin.js",
+        "asset": "belkin.js",
+        "bytes": 1752,
+        "sha256": "d43e8b0fb5944741dc683f595ac9693633ded63f7fb8060f2e90efacc6100015",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "besisglas",
+        "file": "dist/devices/besisglas.js",
+        "asset": "besisglas.js",
+        "bytes": 2619,
+        "sha256": "ba2c6929317f7161164e06d4cdd17a38f860ad4605f0a6520c9b3c56731d2a08",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "bitron",
+        "file": "dist/devices/bitron.js",
+        "asset": "bitron.js",
+        "bytes": 16257,
+        "sha256": "3f090ba2609358a32612668c21324c7559a560531ae324be04dca30e735f3abb",
+        "definitions": 21,
+        "requires": []
+      },
+      {
+        "id": "bituo_technik",
+        "file": "dist/devices/bituo_technik.js",
+        "asset": "bituo_technik.js",
+        "bytes": 24058,
+        "sha256": "8d2fd59c2f1555f0b5fb4cd0e8e7e6554d7908bd8fba90546a9fd463a3e23580",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "blaupunkt",
+        "file": "dist/devices/blaupunkt.js",
+        "asset": "blaupunkt.js",
+        "bytes": 2660,
+        "sha256": "11141db10f7817f78eea1135dae8382dc74deee4dbdfa4fa07a0e50069d11456",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "blitzwolf",
+        "file": "dist/devices/blitzwolf.js",
+        "asset": "blitzwolf.js",
+        "bytes": 3107,
+        "sha256": "c6fb0a936290f93876a8620f6056cc31f521b59d68e030f6bc8b23c22f226216",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "bosch",
+        "file": "dist/devices/bosch.js",
+        "asset": "bosch.js",
+        "bytes": 75745,
+        "sha256": "70e0d52dc81f755e651fa3e209048bff6f574a5e117d5ba76b04ba446f8795ee",
+        "definitions": 19,
+        "requires": []
+      },
+      {
+        "id": "bouffalo_lab",
+        "file": "dist/devices/bouffalo_lab.js",
+        "asset": "bouffalo_lab.js",
+        "bytes": 1831,
+        "sha256": "21bdf0e4abd40873b9cb9cd1e467b57221223a00234965f6c2c489b6c0255aad",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "box",
+        "file": "dist/devices/box.js",
+        "asset": "box.js",
+        "bytes": 12536,
+        "sha256": "82809d911779d753cd7608ac88d76897094a4b80de9c0abc6dd06b74c57facfa",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "brimate",
+        "file": "dist/devices/brimate.js",
+        "asset": "brimate.js",
+        "bytes": 1952,
+        "sha256": "2c58122c7988ca0bf180e6423d07cd2c85b58ae82b5ba5e22c431ebde1cea29b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "brun_holding",
+        "file": "dist/devices/brun_holding.js",
+        "asset": "brun_holding.js",
+        "bytes": 2405,
+        "sha256": "a17dd56faa727bb806ee2117a01599626ebfdccfb551ae8aa250887a20f0e36c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "bseed",
+        "file": "dist/devices/bseed.js",
+        "asset": "bseed.js",
+        "bytes": 2049,
+        "sha256": "12e1ae6bd3f4f9f9b2f343af4a66abe617b28ce6f2239f01fa916d406958a9f9",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "bticino",
+        "file": "dist/devices/bticino.js",
+        "asset": "bticino.js",
+        "bytes": 5321,
+        "sha256": "fa972764e6613557f25fd3e44d3f4db183c7f1401a11a02da1dc151f53ae9038",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "bubendorff",
+        "file": "dist/devices/bubendorff.js",
+        "asset": "bubendorff.js",
+        "bytes": 1820,
+        "sha256": "6ff4802c5b083759c35ccd68c9a56764d2c6e40ad53938933d9fd46227063b6c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "busch_jaeger",
+        "file": "dist/devices/busch_jaeger.js",
+        "asset": "busch_jaeger.js",
+        "bytes": 8214,
+        "sha256": "a7dbf2d40ba27ebf1381521fdea4b619d81fb55c9e789fcef053cbceab6fa335",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "byun",
+        "file": "dist/devices/byun.js",
+        "asset": "byun.js",
+        "bytes": 3366,
+        "sha256": "d0d05808465dec94fc9b6bac8121cb76f39c3a700888b05dba5446ce93018ce9",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "calex",
+        "file": "dist/devices/calex.js",
+        "asset": "calex.js",
+        "bytes": 3115,
+        "sha256": "99f6aaae35069488683587606d2e7d1490d2db4e1219a21dfdd1554c13fa3941",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "candeo",
+        "file": "dist/devices/candeo.js",
+        "asset": "candeo.js",
+        "bytes": 61466,
+        "sha256": "3a5a587657e8676f364ffdbe812f806e3f5b238acb2cbe20f4bafacb29227d91",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "casaia",
+        "file": "dist/devices/casaia.js",
+        "asset": "casaia.js",
+        "bytes": 3966,
+        "sha256": "1b2602bf331344ffaafb303b8cb1c575bac1f93388c397789c8682ea36f0f267",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "cel",
+        "file": "dist/devices/cel.js",
+        "asset": "cel.js",
+        "bytes": 1819,
+        "sha256": "ab86bad45a062b1ac990b8c35197c92d7fd29865b0c7997453da4e21f0382671",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "centralite",
+        "file": "dist/devices/centralite.js",
+        "asset": "centralite.js",
+        "bytes": 22739,
+        "sha256": "6640aef3687fe11e9c958435ca7cafce41a11875a04ea3c0c6fdc6bb5ef6a051",
+        "definitions": 15,
+        "requires": []
+      },
+      {
+        "id": "chacon",
+        "file": "dist/devices/chacon.js",
+        "asset": "chacon.js",
+        "bytes": 2137,
+        "sha256": "2b0af0461c38b4d03f4129580c2597c0e24bd13186649fc3ed521f53547ef6b2",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "cigol",
+        "file": "dist/devices/cigol.js",
+        "asset": "cigol.js",
+        "bytes": 10970,
+        "sha256": "9d88583bde08922db31324206aebaf6a309cc8e5badefec0fa038f6fb7b1a9e8",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "cleode",
+        "file": "dist/devices/cleode.js",
+        "asset": "cleode.js",
+        "bytes": 1794,
+        "sha256": "fec2353bbcbacf9d51e8a20963d41ae2ebbe90d16ef494df27c4da61e798af4f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "cleverio",
+        "file": "dist/devices/cleverio.js",
+        "asset": "cleverio.js",
+        "bytes": 3099,
+        "sha256": "2fa54b2aa32b1087b991f0ed22eaf2812d7adc33324099e87855602013765524",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "climax",
+        "file": "dist/devices/climax.js",
+        "asset": "climax.js",
+        "bytes": 7841,
+        "sha256": "1bd5c60fdf6505b8184ef39ad0e3d6d4c93c6e0be20cf717866f2683390fb7ee",
+        "definitions": 12,
+        "requires": []
+      },
+      {
+        "id": "commercial_electric",
+        "file": "dist/devices/commercial_electric.js",
+        "asset": "commercial_electric.js",
+        "bytes": 1930,
+        "sha256": "a5edcd5652e823028c14e27b817f3b43362d94527aaac9591d1ba0d6fee85a57",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "control4",
+        "file": "dist/devices/control4.js",
+        "asset": "control4.js",
+        "bytes": 9118,
+        "sha256": "cc75033991bd6749d8c497298f1919fac9752ae74597e1ff2289a5f0d206089f",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "coselig",
+        "file": "dist/devices/coselig.js",
+        "asset": "coselig.js",
+        "bytes": 3906,
+        "sha256": "c096015b65ede76f531beddd1ab3d057bc6979e8f613c3f94df80f34511afb09",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "cree",
+        "file": "dist/devices/cree.js",
+        "asset": "cree.js",
+        "bytes": 1808,
+        "sha256": "0b5ed18eff366613f8bde476e13292dba846bf8b24a3b6b649cc03b1ea084e92",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ctm",
+        "file": "dist/devices/ctm.js",
+        "asset": "ctm.js",
+        "bytes": 80356,
+        "sha256": "f5701c74183d636af5265801f808131935a67489c78636a08d1d2d883f08e281",
+        "definitions": 16,
+        "requires": []
+      },
+      {
+        "id": "current_products_corp",
+        "file": "dist/devices/current_products_corp.js",
+        "asset": "current_products_corp.js",
+        "bytes": 2548,
+        "sha256": "aacf8b2ca2dc112469b1806a2f73fd2cee795c51b15d055022ced2a0615d801a",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "custom_devices_diy",
+        "file": "dist/devices/custom_devices_diy.js",
+        "asset": "custom_devices_diy.js",
+        "bytes": 113706,
+        "sha256": "3a8c1fdcbd7ba587c0af6991da5d3832c1998b1ef59b5901a8b05cf35e51c6f9",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "cwd",
+        "file": "dist/devices/cwd.js",
+        "asset": "cwd.js",
+        "bytes": 1797,
+        "sha256": "29566fcc73d5a8413acbaeb6520c6fd47af5eeb7cc4c812e0e66e3902d3e07a2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "cy_lighting",
+        "file": "dist/devices/cy_lighting.js",
+        "asset": "cy_lighting.js",
+        "bytes": 1778,
+        "sha256": "65ddc0c5163eb6c7f16aca709854b27dcd796a0a0085a176b20011d3a476f99f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "daewoo",
+        "file": "dist/devices/daewoo.js",
+        "asset": "daewoo.js",
+        "bytes": 10928,
+        "sha256": "a82e9ac5d00613a65ab69b32faaa4415f674667849ff8ca2cabff2ce5c6a7197",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "danalock",
+        "file": "dist/devices/danalock.js",
+        "asset": "danalock.js",
+        "bytes": 2664,
+        "sha256": "479dd7187510d19bcf52d87f874acbe69108e60fbc0db0f37fc6d5c6ec7bc76e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "danfoss",
+        "file": "dist/devices/danfoss.js",
+        "asset": "danfoss.js",
+        "bytes": 94635,
+        "sha256": "5afaeab037a3cc51b4a346813e45a87c13f261307f7def1c001c75540119309a",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "databyte",
+        "file": "dist/devices/databyte.js",
+        "asset": "databyte.js",
+        "bytes": 4749,
+        "sha256": "3e389bc3099d850ff476bec46da5714525897795ab99500ea4a73bf3693083d4",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "datek",
+        "file": "dist/devices/datek.js",
+        "asset": "datek.js",
+        "bytes": 21367,
+        "sha256": "fc3215521d64aee1e1dbc4ce847e2fee168b3fecafe36027bbd1388c7dc6a214",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "dawon_dns",
+        "file": "dist/devices/dawon_dns.js",
+        "asset": "dawon_dns.js",
+        "bytes": 14190,
+        "sha256": "999585f0b4ce4ed1d8abc95935f46dc63932dd01077d8d28c8bc1ca75fdb36fe",
+        "definitions": 18,
+        "requires": []
+      },
+      {
+        "id": "develco",
+        "file": "dist/devices/develco.js",
+        "asset": "develco.js",
+        "bytes": 72934,
+        "sha256": "ac036951f355c9e19df61b5201a2c91be6edceb0615a8fbc3d159629393242a3",
+        "definitions": 31,
+        "requires": []
+      },
+      {
+        "id": "digi",
+        "file": "dist/devices/digi.js",
+        "asset": "digi.js",
+        "bytes": 711,
+        "sha256": "ecb0e07da88a94cf480d47de9987249afcbe55fcb0eb77d906641181bae8e5b7",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "direct_signs",
+        "file": "dist/devices/direct_signs.js",
+        "asset": "direct_signs.js",
+        "bytes": 1864,
+        "sha256": "5a6531dfdbfdc264a3584f0af9493ed2ba1b7c3a746229468c1f0f84eb3afcc1",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "diyruz",
+        "file": "dist/devices/diyruz.js",
+        "asset": "diyruz.js",
+        "bytes": 38100,
+        "sha256": "4f88d40adf017683b735729d784d3b9eee62ca297025612977fc13d2e374392c",
+        "definitions": 12,
+        "requires": [
+          "custom_devices_diy.js"
+        ]
+      },
+      {
+        "id": "dlink",
+        "file": "dist/devices/dlink.js",
+        "asset": "dlink.js",
+        "bytes": 2839,
+        "sha256": "b615315e2b909bf0ad27b13c6ae842ed913d3c78884c3772cdb65622207c999a",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "dnake",
+        "file": "dist/devices/dnake.js",
+        "asset": "dnake.js",
+        "bytes": 1756,
+        "sha256": "083e7ec33677aa4f3f2a4172904bd66e3aa8aca56758a87cf00bd2be58d14643",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "domraem",
+        "file": "dist/devices/domraem.js",
+        "asset": "domraem.js",
+        "bytes": 3215,
+        "sha256": "75ad8b4a648cfd09507f4a50fa011bd003ccdfb9809f685114bd1fbbf5a6e632",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "dowsing_reynolds",
+        "file": "dist/devices/dowsing_reynolds.js",
+        "asset": "dowsing_reynolds.js",
+        "bytes": 1844,
+        "sha256": "cbf6b6539c8c2f71b43f13e0ddb86af4203e282b45c05ed990f32c795bd29226",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "dqsmart",
+        "file": "dist/devices/dqsmart.js",
+        "asset": "dqsmart.js",
+        "bytes": 1932,
+        "sha256": "63c227e2b396f06834cfd7a19c8fefd1567a3b1449b1e93b8d865c6fc45f3ceb",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "dresden_elektronik",
+        "file": "dist/devices/dresden_elektronik.js",
+        "asset": "dresden_elektronik.js",
+        "bytes": 6483,
+        "sha256": "62252a22d4f49d289522e9ea9164e7d63ff2a58281477299895f5d11a7665b0c",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "easyaccess",
+        "file": "dist/devices/easyaccess.js",
+        "asset": "easyaccess.js",
+        "bytes": 3494,
+        "sha256": "b81b9ee152979ced805b7f0f91e104cba54cf14da136c2131b11410da3ad1e08",
+        "definitions": 1,
+        "requires": [
+          "onesti.js"
+        ]
+      },
+      {
+        "id": "easyiot",
+        "file": "dist/devices/easyiot.js",
+        "asset": "easyiot.js",
+        "bytes": 83078,
+        "sha256": "4db6cb37f515c045e52b6388ccc67d8c39ac2f31b3b4ab909cac6b452feb6cfd",
+        "definitions": 29,
+        "requires": []
+      },
+      {
+        "id": "eatonhalo_led",
+        "file": "dist/devices/eatonhalo_led.js",
+        "asset": "eatonhalo_led.js",
+        "bytes": 1890,
+        "sha256": "849f94274fa05ec887e38ca1d2dbdb786f0ae4a665820e759f2ba9f347f2e999",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "echostar",
+        "file": "dist/devices/echostar.js",
+        "asset": "echostar.js",
+        "bytes": 3351,
+        "sha256": "3e04a22d6ae5fd3fda23414b13d147dd88a7931d01a77665194c9030c32edb3d",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "ecodim",
+        "file": "dist/devices/ecodim.js",
+        "asset": "ecodim.js",
+        "bytes": 10757,
+        "sha256": "b0c823aeff93f77a9f0535fa8c9f5b4d48f65f576b0c6ea62ba4e950b10feef3",
+        "definitions": 12,
+        "requires": []
+      },
+      {
+        "id": "ecolink",
+        "file": "dist/devices/ecolink.js",
+        "asset": "ecolink.js",
+        "bytes": 3232,
+        "sha256": "1463acbcc6266695cb1829bf82e732ec872cce9a87a90a0868282a4de3d007d4",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "ecosmart",
+        "file": "dist/devices/ecosmart.js",
+        "asset": "ecosmart.js",
+        "bytes": 6107,
+        "sha256": "3e6e77a2ec886c9f43e07c06c180463dce0bcf6498bb98d0f0909ba848e7ae9d",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "ecozy",
+        "file": "dist/devices/ecozy.js",
+        "asset": "ecozy.js",
+        "bytes": 3516,
+        "sha256": "a7a522d7ee677b57bc7f98906d85b8011d053befaa3d37a63c6615fd330fc708",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "edflab",
+        "file": "dist/devices/edflab.js",
+        "asset": "edflab.js",
+        "bytes": 46217,
+        "sha256": "78c107e432330ad62848380f15ff63ee2dde278279fe400298478e832ed03272",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "edp",
+        "file": "dist/devices/edp.js",
+        "asset": "edp.js",
+        "bytes": 2873,
+        "sha256": "303f9fb65ffd34642c9063766451373758eaec51b8af528bee9cf6a810cb823a",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "efekta",
+        "file": "dist/devices/efekta.js",
+        "asset": "efekta.js",
+        "bytes": 481032,
+        "sha256": "c95aa0e353d3a128e9694864fa16af4047a690a96db46ee1e9b1579951f60451",
+        "definitions": 85,
+        "requires": []
+      },
+      {
+        "id": "eglo",
+        "file": "dist/devices/eglo.js",
+        "asset": "eglo.js",
+        "bytes": 15028,
+        "sha256": "14db33586ecd43e50dec2247174e767a393bdbdb13cfdd5975db3a52bad8ec47",
+        "definitions": 9,
+        "requires": [
+          "awox.js"
+        ]
+      },
+      {
+        "id": "ekaza",
+        "file": "dist/devices/ekaza.js",
+        "asset": "ekaza.js",
+        "bytes": 3715,
+        "sha256": "7c75f817ece495f9ab04d6734be246cf7de37748845c94d592791e8bb7065411",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "elko",
+        "file": "dist/devices/elko.js",
+        "asset": "elko.js",
+        "bytes": 15691,
+        "sha256": "390a6906f718740435c2ffc9a67b2bcfb4f147fbb395c515269c936fc625fcb5",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "enbrighten",
+        "file": "dist/devices/enbrighten.js",
+        "asset": "enbrighten.js",
+        "bytes": 5683,
+        "sha256": "2dcdf6929e68c3432cc8a1948f49f164937c930e1aaa751985cd544889de1105",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "engo",
+        "file": "dist/devices/engo.js",
+        "asset": "engo.js",
+        "bytes": 64415,
+        "sha256": "baafa30a2765d63bed3190801f325b0424ac257eb6aeb87bcff8f9fbed151dbb",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "enkin",
+        "file": "dist/devices/enkin.js",
+        "asset": "enkin.js",
+        "bytes": 554,
+        "sha256": "0c4ecf53afdb744765b575f6cdd8e060c0edd2a7bb7bb8d0f9af9d5830620575",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "enocean",
+        "file": "dist/devices/enocean.js",
+        "asset": "enocean.js",
+        "bytes": 9979,
+        "sha256": "7d37816cc3f1abbe2e14c87cb666052791b4db0e3a68b20bc826054ba0cb7d21",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "ensystec",
+        "file": "dist/devices/ensystec.js",
+        "asset": "ensystec.js",
+        "bytes": 48831,
+        "sha256": "f5193dbfc17a3f36a58a9aa5f4aa4198570ff604341f8fc22e072ccabb5ad2c7",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "envilar",
+        "file": "dist/devices/envilar.js",
+        "asset": "envilar.js",
+        "bytes": 4675,
+        "sha256": "2a4a89ea0a952f98d4f77680e9e4b82ad09d867f2f46bcd6fea7da06d686e4ae",
+        "definitions": 12,
+        "requires": []
+      },
+      {
+        "id": "espressif",
+        "file": "dist/devices/espressif.js",
+        "asset": "espressif.js",
+        "bytes": 2542,
+        "sha256": "66fad7c8df5447168ecdc0485da6ae003ecd5a615a74856d11704c6cb615a7d0",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "essentialb",
+        "file": "dist/devices/essentialb.js",
+        "asset": "essentialb.js",
+        "bytes": 4973,
+        "sha256": "cccc8dd397c2c540f83bfed8c88f43863d6db0d062370ad559e8bf6f25203b66",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "essentials",
+        "file": "dist/devices/essentials.js",
+        "asset": "essentials.js",
+        "bytes": 7088,
+        "sha256": "e9d58ff3dc7c694cc84e384fa9f2d5ce423376b68ec02bac72701a9ebd6f579a",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "eucontrols",
+        "file": "dist/devices/eucontrols.js",
+        "asset": "eucontrols.js",
+        "bytes": 1785,
+        "sha256": "8a04cb62dc4291c532143498f39387958eb0fe59449a30068fbde7bc05876960",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "eurotronic",
+        "file": "dist/devices/eurotronic.js",
+        "asset": "eurotronic.js",
+        "bytes": 24519,
+        "sha256": "c88a24569f39a8925fb3911543eda0646e20fe43ec21fac91b122dba7119173b",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "evanell",
+        "file": "dist/devices/evanell.js",
+        "asset": "evanell.js",
+        "bytes": 2634,
+        "sha256": "5950da80f240254014c43e27ca9078746a5b2d226ba591fb9bee8b5a7364e50c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "evn",
+        "file": "dist/devices/evn.js",
+        "asset": "evn.js",
+        "bytes": 3383,
+        "sha256": "33eb7d5ac04583547d09f3aac0d704939c50ff5e855496f48d04ae7137b7521f",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "evology",
+        "file": "dist/devices/evology.js",
+        "asset": "evology.js",
+        "bytes": 2344,
+        "sha256": "b38437974018f7b79a0eada818b3cf984554ff9f613110d73534451e41e01752",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "evvr",
+        "file": "dist/devices/evvr.js",
+        "asset": "evvr.js",
+        "bytes": 1758,
+        "sha256": "393adb88546b911ebd422f12dea9d13b25c145661a693ff2a6e7c389bcecfa6b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ewelink",
+        "file": "dist/devices/ewelink.js",
+        "asset": "ewelink.js",
+        "bytes": 25496,
+        "sha256": "9dc649119aae971a5a6f851c84db4cc0b0e565713fb9da632d487f7aa3c0ffbe",
+        "definitions": 21,
+        "requires": []
+      },
+      {
+        "id": "ezex",
+        "file": "dist/devices/ezex.js",
+        "asset": "ezex.js",
+        "bytes": 1878,
+        "sha256": "c935b8eab03cd56327388b52c9e494c692e5a026c38656791230a3db3d026793",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ezviz",
+        "file": "dist/devices/ezviz.js",
+        "asset": "ezviz.js",
+        "bytes": 2138,
+        "sha256": "1d7dbd27126f720372c82ea8e3e2caedc271ccae0d60fc1c00758847b4c16ae8",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "fantem",
+        "file": "dist/devices/fantem.js",
+        "asset": "fantem.js",
+        "bytes": 5850,
+        "sha256": "901441e408b2b47222c9e1fc889f325b74cb661a9e4b9c5d44f3954fd520658f",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "feibit",
+        "file": "dist/devices/feibit.js",
+        "asset": "feibit.js",
+        "bytes": 12949,
+        "sha256": "4a1feb25bb4baf001b7f016203e3f75e2a19eca8abae789980931700da8d5bd7",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "fireangel",
+        "file": "dist/devices/fireangel.js",
+        "asset": "fireangel.js",
+        "bytes": 4245,
+        "sha256": "ddc28e5c3a62237a57c0c5f5276bf06a6770fea2169193aac1f1b3b2a2098661",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "fontastic",
+        "file": "dist/devices/fontastic.js",
+        "asset": "fontastic.js",
+        "bytes": 5827,
+        "sha256": "564c29d95bdab53aa7e81b9a74518351f3da818e4d04ecd7454da3d8e70899a0",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "frankever",
+        "file": "dist/devices/frankever.js",
+        "asset": "frankever.js",
+        "bytes": 10032,
+        "sha256": "888d9722693a7e2316e6d4539578e9cf444bab78e9b483f3726d602e7d12a843",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "frient",
+        "file": "dist/devices/frient.js",
+        "asset": "frient.js",
+        "bytes": 4521,
+        "sha256": "426c548cb3f74088ee575472fd83ce5d5fadaf76a537b38a7ddf75f45fea61df",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "futurehome",
+        "file": "dist/devices/futurehome.js",
+        "asset": "futurehome.js",
+        "bytes": 23983,
+        "sha256": "83d3e927c1f109228e2e14bc98881e9b1e4cc73aea46ed5e47bef6db051323ef",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "ge",
+        "file": "dist/devices/ge.js",
+        "asset": "ge.js",
+        "bytes": 4801,
+        "sha256": "7ef201155397a8909ac80963a5b4a298e929bb4b45e68bf70218f4a1e9bb3fa2",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "gewiss",
+        "file": "dist/devices/gewiss.js",
+        "asset": "gewiss.js",
+        "bytes": 13020,
+        "sha256": "2c76a0c588f74a9cf2e58125894581fe56a08e808006bbf918413b32e1aa12e5",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "gidealed",
+        "file": "dist/devices/gidealed.js",
+        "asset": "gidealed.js",
+        "bytes": 1839,
+        "sha256": "2242debef8ab2cde088f70796d1296ad176ce82754e9f09b93c3fc886d060d8f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "giderwel",
+        "file": "dist/devices/giderwel.js",
+        "asset": "giderwel.js",
+        "bytes": 1811,
+        "sha256": "335b66bc2e4821df6069cad9dd3a217a9642978bd43192be757f822b4b4f2ea4",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "giex",
+        "file": "dist/devices/giex.js",
+        "asset": "giex.js",
+        "bytes": 5407,
+        "sha256": "54c2d399eda0ff65afaf785ec6baf179188e8c89feedab50965d3a58b21b9fbc",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "girier",
+        "file": "dist/devices/girier.js",
+        "asset": "girier.js",
+        "bytes": 5875,
+        "sha256": "f673da331a479b746d60736c3353879f952189a65ae410dd2d91f402480c8aa7",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "gledopto",
+        "file": "dist/devices/gledopto.js",
+        "asset": "gledopto.js",
+        "bytes": 59977,
+        "sha256": "753381fe31aaf1b2d074dbe3a376df5066b70ffc30b8189ec9847f668f44f861",
+        "definitions": 94,
+        "requires": []
+      },
+      {
+        "id": "gluon",
+        "file": "dist/devices/gluon.js",
+        "asset": "gluon.js",
+        "bytes": 11427,
+        "sha256": "2fa764b9d8ef6d156918ebb522c8e4f3e39e522005a89b85b45e17599dab620d",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "gmmts",
+        "file": "dist/devices/gmmts.js",
+        "asset": "gmmts.js",
+        "bytes": 76160,
+        "sha256": "30c18dcf0a6191b6e318c9a7f5b679c47318f24f99a80d241f579576c1fce37e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "gmy",
+        "file": "dist/devices/gmy.js",
+        "asset": "gmy.js",
+        "bytes": 1835,
+        "sha256": "8c9d7261abb838fc002386a37739290c440d1ae2cdbb5f5473f6ddd915bea93b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "gs",
+        "file": "dist/devices/gs.js",
+        "asset": "gs.js",
+        "bytes": 4469,
+        "sha256": "790aa3a561a0576120abefe1644251fa5b82a3201bffb11a7be69d5bd11c7a02",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "gumax",
+        "file": "dist/devices/gumax.js",
+        "asset": "gumax.js",
+        "bytes": 1840,
+        "sha256": "cd5cab420a7efcfed049a6948ccbee0479ef82a0098b0584e6844d73a4a14f7e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "halemeier",
+        "file": "dist/devices/halemeier.js",
+        "asset": "halemeier.js",
+        "bytes": 5425,
+        "sha256": "7c0b51f31804ab913dcea5e5bf831e11714772642e3144e22039efccd1e8899d",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "halo_smart_labs",
+        "file": "dist/devices/halo_smart_labs.js",
+        "asset": "halo_smart_labs.js",
+        "bytes": 35934,
+        "sha256": "b1bdb6b1faac7eca31d9c62565c26ec91e77f77291edffb3c4688c724ca2db4a",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "hampton_bay",
+        "file": "dist/devices/hampton_bay.js",
+        "asset": "hampton_bay.js",
+        "bytes": 2889,
+        "sha256": "cda27885bd489686afdbe834b378a2e3940e84268261e1692205cb36335e3f3a",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "handshake_finland",
+        "file": "dist/devices/handshake_finland.js",
+        "asset": "handshake_finland.js",
+        "bytes": 635,
+        "sha256": "3b7bf869f27282995a381703b216b15e2083e55c2067b179e17d851cb719d481",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "heatit",
+        "file": "dist/devices/heatit.js",
+        "asset": "heatit.js",
+        "bytes": 1881,
+        "sha256": "7e263fb2e8be21f3b75fa033ab27731c8771d0af8e06048e58d65a0b37a79d0c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "heatzy",
+        "file": "dist/devices/heatzy.js",
+        "asset": "heatzy.js",
+        "bytes": 6445,
+        "sha256": "4ad61f698948aa64fda926e1be964055e6002cd4934e069f422164859f09d16c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "heiman",
+        "file": "dist/devices/heiman.js",
+        "asset": "heiman.js",
+        "bytes": 227407,
+        "sha256": "da08d7ed81718c32d03603ec05f277a5aa3980e30e54553cb8504122f487099e",
+        "definitions": 83,
+        "requires": []
+      },
+      {
+        "id": "heimgard_technologies",
+        "file": "dist/devices/heimgard_technologies.js",
+        "asset": "heimgard_technologies.js",
+        "bytes": 9656,
+        "sha256": "0defa4090a88de62bacf43038f86f22e499c6e51343b7424af100d075028fe6f",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "heiwa",
+        "file": "dist/devices/heiwa.js",
+        "asset": "heiwa.js",
+        "bytes": 24631,
+        "sha256": "09b4a5d6ecc2d8fb16b8cf79f5c6ead128225580a85e67a3d0f0484728f31348",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "hej",
+        "file": "dist/devices/hej.js",
+        "asset": "hej.js",
+        "bytes": 4831,
+        "sha256": "fce194d7bdd61901d59846aa4ae79bf45ab8f0b7dad99ded7ede68657df40776",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "hfh",
+        "file": "dist/devices/hfh.js",
+        "asset": "hfh.js",
+        "bytes": 1809,
+        "sha256": "c9bf04dfb3b736d5d46ffd53d532b3bd31617bd7ace50cd5244da1d46d6556dd",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "hilux",
+        "file": "dist/devices/hilux.js",
+        "asset": "hilux.js",
+        "bytes": 2061,
+        "sha256": "d8100df437b11418e7905945be5a67f05494c82e56c1feabd005bdd6e6f7fbc8",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "hive",
+        "file": "dist/devices/hive.js",
+        "asset": "hive.js",
+        "bytes": 36814,
+        "sha256": "dbdf58e7730beb0abea24caa9c4a1b5c18d66b9ecd3814b3e0fb51cfb1645d27",
+        "definitions": 31,
+        "requires": []
+      },
+      {
+        "id": "hobeian",
+        "file": "dist/devices/hobeian.js",
+        "asset": "hobeian.js",
+        "bytes": 116017,
+        "sha256": "70abae1cb3ff136d5ddea84cfd0c36ef590b497e7765cdc420507a16a3be0e47",
+        "definitions": 42,
+        "requires": []
+      },
+      {
+        "id": "hoftronic",
+        "file": "dist/devices/hoftronic.js",
+        "asset": "hoftronic.js",
+        "bytes": 2024,
+        "sha256": "47b6cfa9f34dbd1c2f69935f7bf15b5f1c36bbe3c0c89395ec5107a860b9c6ab",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "homeseer",
+        "file": "dist/devices/homeseer.js",
+        "asset": "homeseer.js",
+        "bytes": 2130,
+        "sha256": "35313d6b443753b586cfdc51a2aa9449d58089c538aaec367285d21d694e4ad1",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "hommyn",
+        "file": "dist/devices/hommyn.js",
+        "asset": "hommyn.js",
+        "bytes": 2313,
+        "sha256": "485946bfb4647fab99d41ed06d7f26439e0556f359cbaa8a1a421fdc293a0860",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "homycloud",
+        "file": "dist/devices/homycloud.js",
+        "asset": "homycloud.js",
+        "bytes": 7884,
+        "sha256": "e5c1d85bb521a73fee42017681a510e211cc32650d3a70282c55380426eba43f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "honyar",
+        "file": "dist/devices/honyar.js",
+        "asset": "honyar.js",
+        "bytes": 7547,
+        "sha256": "29f991f8fad2d12e7375f76db1ddecb00598228c489cdc08e543ff988f937b42",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "hornbach",
+        "file": "dist/devices/hornbach.js",
+        "asset": "hornbach.js",
+        "bytes": 5096,
+        "sha256": "c4176f0f8c9d56acf6292604ac6cd66a6453ed9e7af5b3af3dbf1ac1555f44c2",
+        "definitions": 14,
+        "requires": []
+      },
+      {
+        "id": "hzc_electric",
+        "file": "dist/devices/hzc_electric.js",
+        "asset": "hzc_electric.js",
+        "bytes": 12966,
+        "sha256": "557fb03252af0d5a45f6cb006403e3e2a8ca79eb92d8ac1dc2d7af03a6c77475",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "icasa",
+        "file": "dist/devices/icasa.js",
+        "asset": "icasa.js",
+        "bytes": 6142,
+        "sha256": "62e9a81a920d84c47f6e4edc73cc41fa46236979180a591f4dc442a4f1d7039b",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "idinio",
+        "file": "dist/devices/idinio.js",
+        "asset": "idinio.js",
+        "bytes": 1839,
+        "sha256": "53f41d13293bd039b885dfaec0408d12a624d278a9d9cc7f812ad837f7ba3db3",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ihorn",
+        "file": "dist/devices/ihorn.js",
+        "asset": "ihorn.js",
+        "bytes": 3773,
+        "sha256": "986e2bc58cbda705c073357f6c5888fbdda4da6010d43513ebd0ad9156cbec89",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "ikea",
+        "file": "dist/devices/ikea.js",
+        "asset": "ikea.js",
+        "bytes": 55839,
+        "sha256": "87b3c343069f00de7f1535e01cb2db0ddd1cca0f642e14574935905f3d78f7e5",
+        "definitions": 101,
+        "requires": []
+      },
+      {
+        "id": "ilightsin",
+        "file": "dist/devices/ilightsin.js",
+        "asset": "ilightsin.js",
+        "bytes": 2133,
+        "sha256": "7b33cadfc60a7eaf9387ad2e0e0e3c7fb61608c8c6b326e0349a61e8fbdc5fef",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "iluminize",
+        "file": "dist/devices/iluminize.js",
+        "asset": "iluminize.js",
+        "bytes": 13541,
+        "sha256": "0e975882541f54d9a5873ca207ecffcedd841dce24d5f054ae3876a845b0bf7a",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "ilux",
+        "file": "dist/devices/ilux.js",
+        "asset": "ilux.js",
+        "bytes": 1764,
+        "sha256": "b81d4ebcb4da721901950a9875aa203d847435aaa9f5ed7d381ebd2ab9b3ebd0",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "imhotepcreation",
+        "file": "dist/devices/imhotepcreation.js",
+        "asset": "imhotepcreation.js",
+        "bytes": 11748,
+        "sha256": "7087136a06c24c716429ea1d8460f19315752286212e617683a1b1243a1152b4",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "immax",
+        "file": "dist/devices/immax.js",
+        "asset": "immax.js",
+        "bytes": 22377,
+        "sha256": "cf89c2367bfa86491910ab4d4ef3e3d7c547017d13dfb4df39c1eec558d20f71",
+        "definitions": 22,
+        "requires": []
+      },
+      {
+        "id": "imou",
+        "file": "dist/devices/imou.js",
+        "asset": "imou.js",
+        "bytes": 5108,
+        "sha256": "040a167672c62aa9fb876c950c3c9acdaace96cfa7bd2088d1dedc46226794a4",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "innr",
+        "file": "dist/devices/innr.js",
+        "asset": "innr.js",
+        "bytes": 37644,
+        "sha256": "b76df0914f860087d804901e3df1395abc56bd228fc25c61120016cdf621a2b1",
+        "definitions": 120,
+        "requires": []
+      },
+      {
+        "id": "inovelli",
+        "file": "dist/devices/inovelli.js",
+        "asset": "inovelli.js",
+        "bytes": 6120,
+        "sha256": "ebfb64a7f1b9848fdab08f319c9fd9a4e7bc67556dc8b05b522dbb0397fe65cd",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "insta",
+        "file": "dist/devices/insta.js",
+        "asset": "insta.js",
+        "bytes": 7761,
+        "sha256": "0775ddca3378a59e80ac3bd3fb929e62738ad970a733bebe1e3372e7f8e2c0f4",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "intelbras",
+        "file": "dist/devices/intelbras.js",
+        "asset": "intelbras.js",
+        "bytes": 21585,
+        "sha256": "9fe6b10ab422afb4c1e55c5da26def59f03cd34d94e1f743382a3259e6629371",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "intuis",
+        "file": "dist/devices/intuis.js",
+        "asset": "intuis.js",
+        "bytes": 4310,
+        "sha256": "e01c276787a349682934e59022cd9305962308087fac879ee5b6a62ef4caa01b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "iolloi",
+        "file": "dist/devices/iolloi.js",
+        "asset": "iolloi.js",
+        "bytes": 1929,
+        "sha256": "0b4cdde2f16948384b515ccb34b47b01a13dd10e069e8dd4cbcf4a759bd0febf",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "iotperfect",
+        "file": "dist/devices/iotperfect.js",
+        "asset": "iotperfect.js",
+        "bytes": 2336,
+        "sha256": "8c5c8a563240ef29e7360bad510cc7aa51bfcdc56f05c46959956b7e22a1700d",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "iris",
+        "file": "dist/devices/iris.js",
+        "asset": "iris.js",
+        "bytes": 10141,
+        "sha256": "90e6404b535f2bed0b4dce3d0428f797df6ea5317702df0d97dc35214a8a27ea",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "istar",
+        "file": "dist/devices/istar.js",
+        "asset": "istar.js",
+        "bytes": 2404,
+        "sha256": "9fab58bc3a17b1194d922149f726f0e1e6d5fd47e179ff07653e1bcfe5fd075a",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "jasco",
+        "file": "dist/devices/jasco.js",
+        "asset": "jasco.js",
+        "bytes": 2384,
+        "sha256": "2039e8b6c0fa419719fadb524425fba4eaf9335a030b1a933289c9a9c7996839",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "javis",
+        "file": "dist/devices/javis.js",
+        "asset": "javis.js",
+        "bytes": 4663,
+        "sha256": "110f5050c925c3db81d5013d88847cda5ecffb215dd3a8f85e7bfdd425fa3451",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "jethome",
+        "file": "dist/devices/jethome.js",
+        "asset": "jethome.js",
+        "bytes": 4304,
+        "sha256": "81b13b9ddbc30bd705e6f6ca8e2ff12f93b47526151b82f907c3b0b3fddaa0e8",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "jiawen",
+        "file": "dist/devices/jiawen.js",
+        "asset": "jiawen.js",
+        "bytes": 2026,
+        "sha256": "3ae0a43debf4b437331af2b677b1aa5fa54a6dfe23c0f3e15c7cc5a4a8b5fdd5",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "jumitech",
+        "file": "dist/devices/jumitech.js",
+        "asset": "jumitech.js",
+        "bytes": 1812,
+        "sha256": "d368428293be332e8d61dd56386a87655e9a6372d38b8ad99531b1eaf4e9bfb0",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "jxuan",
+        "file": "dist/devices/jxuan.js",
+        "asset": "jxuan.js",
+        "bytes": 4707,
+        "sha256": "2c0398b4bd3034f00bf6e279d506c43ef944841100ef54365ea3db9046a15bc2",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "kami",
+        "file": "dist/devices/kami.js",
+        "asset": "kami.js",
+        "bytes": 2547,
+        "sha256": "41f6aecb679dfa1db8f7bd19071398713fdc81b2e345859ec2d4b9881aadc916",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "keen_home",
+        "file": "dist/devices/keen_home.js",
+        "asset": "keen_home.js",
+        "bytes": 7094,
+        "sha256": "82c7f2f9ea513d95d99e379b10447157783e502506af0e78243efa71c35bde37",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "klikaanklikuit",
+        "file": "dist/devices/klikaanklikuit.js",
+        "asset": "klikaanklikuit.js",
+        "bytes": 2205,
+        "sha256": "109e8b3ec0b82d930226addf8d90cda71fc7ef59019b7a75860027ba66e52fe3",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "kmpcil",
+        "file": "dist/devices/kmpcil.js",
+        "asset": "kmpcil.js",
+        "bytes": 11499,
+        "sha256": "619cd110b12442f64fb576ae9145e0795ea46d1c1692948b74e5211ffd04ff55",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "knockautx",
+        "file": "dist/devices/knockautx.js",
+        "asset": "knockautx.js",
+        "bytes": 3364,
+        "sha256": "4529ee483566b3a0b2e81b10db949aefea6087ddb71d06f22498aec9c93bf9d4",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "konke",
+        "file": "dist/devices/konke.js",
+        "asset": "konke.js",
+        "bytes": 9007,
+        "sha256": "28c7aca5e1d10912cf8a875f2876b8ef5c0b2997e1d3263c576aec269f7f097f",
+        "definitions": 16,
+        "requires": []
+      },
+      {
+        "id": "ksentry",
+        "file": "dist/devices/ksentry.js",
+        "asset": "ksentry.js",
+        "bytes": 1801,
+        "sha256": "4f345dac8c9fa15bd66adb3443be82f103563ba790c92c85758499456c393bac",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "kurvia",
+        "file": "dist/devices/kurvia.js",
+        "asset": "kurvia.js",
+        "bytes": 1945,
+        "sha256": "b4247eb4502cab4ea265d675c10a56e9543d6ed208e05c8636781e275fa2b1c8",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "kwikset",
+        "file": "dist/devices/kwikset.js",
+        "asset": "kwikset.js",
+        "bytes": 7459,
+        "sha256": "783ff87e8d6bc467a8380f8b555b17abfa5c02d9f537c5a734ad718c7bccb714",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "lanesto",
+        "file": "dist/devices/lanesto.js",
+        "asset": "lanesto.js",
+        "bytes": 1784,
+        "sha256": "9f17b3d3d0ca6df45bb267ac9f0abced0697e528548aba6147e9a3a7728fe492",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "lds",
+        "file": "dist/devices/lds.js",
+        "asset": "lds.js",
+        "bytes": 2293,
+        "sha256": "7d4fd73288520b42b1898a3494218aa15049d425f82a6051f79594e5381015cf",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "led_trading",
+        "file": "dist/devices/led_trading.js",
+        "asset": "led_trading.js",
+        "bytes": 4260,
+        "sha256": "b0cae715d2e221daf1e93aa41ea2fd129e5705fd0d654dee61b28b356c93b12d",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "ledvance",
+        "file": "dist/devices/ledvance.js",
+        "asset": "ledvance.js",
+        "bytes": 16871,
+        "sha256": "56dadf367d03976927c502606726e40701042d22b7c7d4d906f748493927b4d7",
+        "definitions": 51,
+        "requires": []
+      },
+      {
+        "id": "leedarson",
+        "file": "dist/devices/leedarson.js",
+        "asset": "leedarson.js",
+        "bytes": 14776,
+        "sha256": "6f7b5e974318edf48de190df1ef7b8aa3186e7f5c67e27bbe15219215a5c921e",
+        "definitions": 14,
+        "requires": []
+      },
+      {
+        "id": "legrand",
+        "file": "dist/devices/legrand.js",
+        "asset": "legrand.js",
+        "bytes": 50000,
+        "sha256": "730a5e9b1615b06ee3aceb0c7d5396432af0c4217ebfb002b668a1c8a5331e3e",
+        "definitions": 38,
+        "requires": []
+      },
+      {
+        "id": "lellki",
+        "file": "dist/devices/lellki.js",
+        "asset": "lellki.js",
+        "bytes": 7332,
+        "sha256": "007293f2d321f2e7800465ed8a2862c42760a9f09b1759e1cfa79fd9d97116c7",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "letsled",
+        "file": "dist/devices/letsled.js",
+        "asset": "letsled.js",
+        "bytes": 1905,
+        "sha256": "c88464e15230d44ef96815ca0f8e58aec29378a8634bdf0acd63a31d6a4b8639",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "letv",
+        "file": "dist/devices/letv.js",
+        "asset": "letv.js",
+        "bytes": 3564,
+        "sha256": "4c914ca2ce0846240872f34b1954dbb247d1576d09ff89253404a99678b2bf80",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "leviton",
+        "file": "dist/devices/leviton.js",
+        "asset": "leviton.js",
+        "bytes": 9453,
+        "sha256": "8b413d85e6d52fbfac20273926fc81c925b32ca5cd3491c29a6e976da5c775f3",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "lg",
+        "file": "dist/devices/lg.js",
+        "asset": "lg.js",
+        "bytes": 2122,
+        "sha256": "f4a9039f7e8f0a92a2862d230c28b33a4e3356e31fed83d6c1515cbcae6d7a48",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "librasoft",
+        "file": "dist/devices/librasoft.js",
+        "asset": "librasoft.js",
+        "bytes": 7400,
+        "sha256": "dbe11e3aab37caceadf86b2e2fb2af4edac83b6ed5bc6813503a00173a8fc8db",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "lidl",
+        "file": "dist/devices/lidl.js",
+        "asset": "lidl.js",
+        "bytes": 36100,
+        "sha256": "4bc310369841357ae84dbb1ec2aa9cbc1a6f4f59ba68c4fda5bbfcfdf16d0f69",
+        "definitions": 17,
+        "requires": []
+      },
+      {
+        "id": "lifecontrol",
+        "file": "dist/devices/lifecontrol.js",
+        "asset": "lifecontrol.js",
+        "bytes": 5717,
+        "sha256": "1559f84343fda31cc7064f40608e574c8c3021fd417855a75ec3fec111d26d35",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "lightsolutions",
+        "file": "dist/devices/lightsolutions.js",
+        "asset": "lightsolutions.js",
+        "bytes": 3713,
+        "sha256": "2ca874820a0b84a1e2fdd35aecf5076687fa28a488fe881925649170537b46be",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "lincukoo",
+        "file": "dist/devices/lincukoo.js",
+        "asset": "lincukoo.js",
+        "bytes": 58131,
+        "sha256": "0cbbb20fda486af5a31ffb4988b3222824f95fe504971033fa3ee9fc7a0db2f2",
+        "definitions": 26,
+        "requires": []
+      },
+      {
+        "id": "linkind",
+        "file": "dist/devices/linkind.js",
+        "asset": "linkind.js",
+        "bytes": 10679,
+        "sha256": "2bc7c4643b6ed9d3de36661b0b7cc39a02393d3df34c950a838660f44c62738b",
+        "definitions": 16,
+        "requires": []
+      },
+      {
+        "id": "linknlink",
+        "file": "dist/devices/linknlink.js",
+        "asset": "linknlink.js",
+        "bytes": 25293,
+        "sha256": "682f98f1f718e8c65000e6f3b450432e02b4abb9a1b4627ae122f6d6d40d67dd",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "linptech",
+        "file": "dist/devices/linptech.js",
+        "asset": "linptech.js",
+        "bytes": 6817,
+        "sha256": "57b0de498d05f63df4fc0e890c6c5cc6fd722d8a7a171c18029ecc11c248fb7f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "linxura",
+        "file": "dist/devices/linxura.js",
+        "asset": "linxura.js",
+        "bytes": 3797,
+        "sha256": "9b92f33d8f075867473d9f89f94eba72c9049a8c8271a1ee4eeb48a0a151c3ac",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "livingwise",
+        "file": "dist/devices/livingwise.js",
+        "asset": "livingwise.js",
+        "bytes": 4148,
+        "sha256": "86bcef9a179da9e0d1046fe803687b7af10e1e365b1fe99e3b8b4e0c29d8df45",
+        "definitions": 6,
+        "requires": [
+          "orvibo.js"
+        ]
+      },
+      {
+        "id": "livolo",
+        "file": "dist/devices/livolo.js",
+        "asset": "livolo.js",
+        "bytes": 36345,
+        "sha256": "f3cb5cce104b470ce323bd0565b3461a19640f0d17a23739365b81fc758c2fe4",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "lixee",
+        "file": "dist/devices/lixee.js",
+        "asset": "lixee.js",
+        "bytes": 87768,
+        "sha256": "b1c35baad6a9679724c34c35eda743b08c57b08f8c387e088c296c7ed7e7bb71",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "lonsonho",
+        "file": "dist/devices/lonsonho.js",
+        "asset": "lonsonho.js",
+        "bytes": 18667,
+        "sha256": "7153aa12578bfee5624f50170884d956717a3da861e73d28f7d7095d8f9dfe02",
+        "definitions": 16,
+        "requires": []
+      },
+      {
+        "id": "ls",
+        "file": "dist/devices/ls.js",
+        "asset": "ls.js",
+        "bytes": 6277,
+        "sha256": "e19ca38c6eacb74b3797197ec85c4b8bd6ed204aaed564ed719f411424ded45b",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "lubeez",
+        "file": "dist/devices/lubeez.js",
+        "asset": "lubeez.js",
+        "bytes": 1785,
+        "sha256": "449f95e6890f76b6703eb440feff703fbe270328bc0c899e86c57c7d9889c906",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "lumi",
+        "file": "dist/devices/lumi.js",
+        "asset": "lumi.js",
+        "bytes": 308002,
+        "sha256": "c377f93e246582e3b2e415eb2601c16b04f391bb88c81c107e411115b6e9981f",
+        "definitions": 190,
+        "requires": []
+      },
+      {
+        "id": "lupus",
+        "file": "dist/devices/lupus.js",
+        "asset": "lupus.js",
+        "bytes": 5111,
+        "sha256": "45db6919f067e423f69bb7e12b7840870ea2a251efaf7157479939c00bb2131d",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "lutron",
+        "file": "dist/devices/lutron.js",
+        "asset": "lutron.js",
+        "bytes": 3390,
+        "sha256": "7a2927a5d9a6bd4cd87a1c8be56599787f8bb4f63b681b7a2208aea369fcb33f",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "lux",
+        "file": "dist/devices/lux.js",
+        "asset": "lux.js",
+        "bytes": 3775,
+        "sha256": "c90c64d496515e217da36b4310ec7f41dc52629249882edd9959239083f8e574",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "lytko",
+        "file": "dist/devices/lytko.js",
+        "asset": "lytko.js",
+        "bytes": 65740,
+        "sha256": "73ea8d5cd63e2ef1bdf6890cc5a70f9978b45d2184ef91d3612ecf2b8b533e1f",
+        "definitions": 13,
+        "requires": []
+      },
+      {
+        "id": "m_elec",
+        "file": "dist/devices/m_elec.js",
+        "asset": "m_elec.js",
+        "bytes": 2378,
+        "sha256": "f404578acca85fc4d5bb33e15b63a6f8c44fd9f5c3299641bb86ad4aefcf54a4",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "makegood",
+        "file": "dist/devices/makegood.js",
+        "asset": "makegood.js",
+        "bytes": 21840,
+        "sha256": "0eb63a8839d33944ac86c564c4d269fbd7de0168e2ec4ea803db1ae7569fe2ed",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "manhot",
+        "file": "dist/devices/manhot.js",
+        "asset": "manhot.js",
+        "bytes": 40924,
+        "sha256": "ecbe3c4128208910653cbc4136d7bbb8ef0235abb572dc296120b036fa104dec",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "matcall_bv",
+        "file": "dist/devices/matcall_bv.js",
+        "asset": "matcall_bv.js",
+        "bytes": 1949,
+        "sha256": "5693d7d1c137a405bdfdef863d8500c10aa99e959e3cc4ec236a83801f7ebc5c",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "mazda",
+        "file": "dist/devices/mazda.js",
+        "asset": "mazda.js",
+        "bytes": 7729,
+        "sha256": "fb2edfef79442e0c6dc1aff8e9c972f553b062762d46e3dd931ead1bb10410ad",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "meazon",
+        "file": "dist/devices/meazon.js",
+        "asset": "meazon.js",
+        "bytes": 7851,
+        "sha256": "c52720ad10e2c45af461ab4501b47e2bf5d349971087e112212e827aba228ba5",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "megaman",
+        "file": "dist/devices/megaman.js",
+        "asset": "megaman.js",
+        "bytes": 1859,
+        "sha256": "c75ce56fb63a89119d007c14c0bc90cf0271e455cf19d39bbde44eae60de8879",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "mercator",
+        "file": "dist/devices/mercator.js",
+        "asset": "mercator.js",
+        "bytes": 13395,
+        "sha256": "0767e1685c101c2a8e496b9e47525021c2f8fcd1ba1488dc0f109a480dddb5be",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "miboxer",
+        "file": "dist/devices/miboxer.js",
+        "asset": "miboxer.js",
+        "bytes": 13326,
+        "sha256": "2d1ca56e135f58dc6a45c166edd0a5e922c289a9ce6cfe1bd63e92940d7f4bba",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "micromatic",
+        "file": "dist/devices/micromatic.js",
+        "asset": "micromatic.js",
+        "bytes": 1822,
+        "sha256": "8bcbb2c2e3e41b85567e20c24d8d14174daf4898fa8f21315d267b4f9e00d0ac",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "miele",
+        "file": "dist/devices/miele.js",
+        "asset": "miele.js",
+        "bytes": 8846,
+        "sha256": "0b2caecbb38838a463742a6c33c8f649110df76380f0cb438cc4749f2aee481e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "mill",
+        "file": "dist/devices/mill.js",
+        "asset": "mill.js",
+        "bytes": 2884,
+        "sha256": "5e1f69b3613e009f97416cfcf6e96971f2c93084414fba7c23461aa25fceead1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "mindy",
+        "file": "dist/devices/mindy.js",
+        "asset": "mindy.js",
+        "bytes": 15146,
+        "sha256": "fb849e58db860eb909d8cbfa9213ae8067fb1f900e72d75689735c953c91644b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "modular",
+        "file": "dist/devices/modular.js",
+        "asset": "modular.js",
+        "bytes": 1942,
+        "sha256": "02835d9f503e09226db30b71a599578a9c69ae6ec0a77c0bd73b45f89b89715b",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "moes",
+        "file": "dist/devices/moes.js",
+        "asset": "moes.js",
+        "bytes": 152311,
+        "sha256": "709720da7071638ba8b4a343e6a100171bb4f11187271103d3995382fc17ce93",
+        "definitions": 48,
+        "requires": []
+      },
+      {
+        "id": "movesmart",
+        "file": "dist/devices/movesmart.js",
+        "asset": "movesmart.js",
+        "bytes": 6773,
+        "sha256": "684c8542253576a67fc4dfcec8aae4edc33e4f5b87aac0b365c6916012e69478",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "mowe",
+        "file": "dist/devices/mowe.js",
+        "asset": "mowe.js",
+        "bytes": 12276,
+        "sha256": "3a45bd414b57fd6a5fa5e7792e9b1338267c5dd939af01a073eba6d94236732e",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "msh",
+        "file": "dist/devices/msh.js",
+        "asset": "msh.js",
+        "bytes": 8464,
+        "sha256": "c07079cff60adff9136dfa9db57e3c386dc9051246c7fe91b23ca0f4880d4066",
+        "definitions": 7,
+        "requires": [
+          "custom_devices_diy.js"
+        ]
+      },
+      {
+        "id": "muller_licht",
+        "file": "dist/devices/muller_licht.js",
+        "asset": "muller_licht.js",
+        "bytes": 17325,
+        "sha256": "1fa213643677a659241a136b1d8d5780bdf4bc2723f26f7eaa82592c56441d1c",
+        "definitions": 29,
+        "requires": []
+      },
+      {
+        "id": "multir",
+        "file": "dist/devices/multir.js",
+        "asset": "multir.js",
+        "bytes": 11309,
+        "sha256": "53d67b2267e54290b412d5f95b6b1372b2384efd468db72e56dad12a953372f6",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "multiterm",
+        "file": "dist/devices/multiterm.js",
+        "asset": "multiterm.js",
+        "bytes": 5240,
+        "sha256": "b724440f81f8cff10496cb5cd772fc9ca6148992119f6fe9e53cf565b30213db",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "namron",
+        "file": "dist/devices/namron.js",
+        "asset": "namron.js",
+        "bytes": 177159,
+        "sha256": "d39154a3c6f00e62e72aae27b10415c14615344048c1acba5ffe000ba0a9ca63",
+        "definitions": 63,
+        "requires": []
+      },
+      {
+        "id": "nanoleaf",
+        "file": "dist/devices/nanoleaf.js",
+        "asset": "nanoleaf.js",
+        "bytes": 1762,
+        "sha256": "dc20f096f8cbba4ca377e122deb0bf853486df8294db384957311ed3a2535363",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "nedis",
+        "file": "dist/devices/nedis.js",
+        "asset": "nedis.js",
+        "bytes": 4435,
+        "sha256": "4fbc0e9fe1e774559ed2949f928aa30859904a943e87402c601a37213802bd38",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "neo",
+        "file": "dist/devices/neo.js",
+        "asset": "neo.js",
+        "bytes": 26824,
+        "sha256": "cb8de666869d18e67a65b451f4d9f338edf2241dd12a9f7e45fdf671a798571b",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "net2grid",
+        "file": "dist/devices/net2grid.js",
+        "asset": "net2grid.js",
+        "bytes": 2793,
+        "sha256": "beaf7f6ecd415a24b7607721cc73d5a2d41a04acaa408810e12d7eea6e001a84",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "netica",
+        "file": "dist/devices/netica.js",
+        "asset": "netica.js",
+        "bytes": 6118,
+        "sha256": "59b7b714bc12e9aaa510aee8ce543c585855cb0beb119e3b769025112dd581b1",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "netvox",
+        "file": "dist/devices/netvox.js",
+        "asset": "netvox.js",
+        "bytes": 2846,
+        "sha256": "06157225f4dc315df262d22790ec5293c604c5d3269b684254fcee03fb576500",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "nexelec",
+        "file": "dist/devices/nexelec.js",
+        "asset": "nexelec.js",
+        "bytes": 1855,
+        "sha256": "cb5e63c3e49f08406101499eae3f4a39efc85138982b1a6c2cd2a66af49ca5e2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "niko",
+        "file": "dist/devices/niko.js",
+        "asset": "niko.js",
+        "bytes": 38326,
+        "sha256": "863497e5c6e2c9f5444f6fc33d95b29383e010ac8bfc6036f7fbf533fa3121e4",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "ninja_blocks",
+        "file": "dist/devices/ninja_blocks.js",
+        "asset": "ninja_blocks.js",
+        "bytes": 2492,
+        "sha256": "40c839ec03b6b48377dab6716084118d8d1c6c869fa0be9a1cf82cf9ff44f144",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "niviss",
+        "file": "dist/devices/niviss.js",
+        "asset": "niviss.js",
+        "bytes": 1793,
+        "sha256": "e51f92600ee7751db686094179ea8371d83a97beba8ad5d8560a78a62ad8017e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "nobo",
+        "file": "dist/devices/nobo.js",
+        "asset": "nobo.js",
+        "bytes": 4161,
+        "sha256": "9111febbd58abc04f9b6d3221047345298068d264e06e2124a67d68b02692848",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "nodieby",
+        "file": "dist/devices/nodieby.js",
+        "asset": "nodieby.js",
+        "bytes": 6202,
+        "sha256": "a0983c3f66e15c457c94cad973401cda6b5a2aca48eea1beba2cfc8792f11370",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "nodon",
+        "file": "dist/devices/nodon.js",
+        "asset": "nodon.js",
+        "bytes": 42806,
+        "sha256": "14c8f7c28b142a1bd0d70876821f063bdbddf884c512f4a209d0f0734100d35e",
+        "definitions": 17,
+        "requires": [
+          "eurotronic.js"
+        ]
+      },
+      {
+        "id": "nordtronic",
+        "file": "dist/devices/nordtronic.js",
+        "asset": "nordtronic.js",
+        "bytes": 3697,
+        "sha256": "c383529e40dba7a36cd62dc9a322564ed9a31aed1f1e0ab42dfec83a8f9915d7",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "nous",
+        "file": "dist/devices/nous.js",
+        "asset": "nous.js",
+        "bytes": 28582,
+        "sha256": "ba47bf2e7602d25b46b5f39e80a20020d17bb6ecda31b58d61a3e44492e5e1df",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "nova_digital",
+        "file": "dist/devices/nova_digital.js",
+        "asset": "nova_digital.js",
+        "bytes": 20689,
+        "sha256": "e2f79039825d89b26189e19119285dbc0f9a7fe1564db839409cb991b3bcaefc",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "novo",
+        "file": "dist/devices/novo.js",
+        "asset": "novo.js",
+        "bytes": 1995,
+        "sha256": "1921d52b104b6965bfaf11ea4bad3a4a7912e66f82e6de27a12497cf545336cc",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "nue_3a",
+        "file": "dist/devices/nue_3a.js",
+        "asset": "nue_3a.js",
+        "bytes": 14591,
+        "sha256": "d33d527e92c79a1b3096c20108b826760924d1c5d7eaa3d3bfde656140c7c4c2",
+        "definitions": 32,
+        "requires": []
+      },
+      {
+        "id": "nyce",
+        "file": "dist/devices/nyce.js",
+        "asset": "nyce.js",
+        "bytes": 6639,
+        "sha256": "871e78c6ed35e62ba9e7eea7676b9902b0a268c056a03cfb212b9d919df60ba4",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "onenuo",
+        "file": "dist/devices/onenuo.js",
+        "asset": "onenuo.js",
+        "bytes": 3576,
+        "sha256": "b0d9f4802cc27e026510b9821ee619a6ffea1540e4102ed4294729ded995b5a8",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "onesti",
+        "file": "dist/devices/onesti.js",
+        "asset": "onesti.js",
+        "bytes": 21950,
+        "sha256": "6a0a17d3e9fce8eb00c3586b153ee24349f93ced0bf27286496ccf7b00b59d29",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "onokom",
+        "file": "dist/devices/onokom.js",
+        "asset": "onokom.js",
+        "bytes": 64537,
+        "sha256": "cc16eedeb9c539a86136321b6dc2561a904f80ad12da517be38130821a349d20",
+        "definitions": 22,
+        "requires": []
+      },
+      {
+        "id": "openlumi",
+        "file": "dist/devices/openlumi.js",
+        "asset": "openlumi.js",
+        "bytes": 2543,
+        "sha256": "4092dbd10e52c14db9a825bccb9767ac6abdf3b0026075d2a78ca88e5ae41b8e",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "orvibo",
+        "file": "dist/devices/orvibo.js",
+        "asset": "orvibo.js",
+        "bytes": 35919,
+        "sha256": "ae5496db9eebac1288d1cb00b7250d1c53f61fec11f749f2f83dd876d2318f11",
+        "definitions": 40,
+        "requires": []
+      },
+      {
+        "id": "orztech",
+        "file": "dist/devices/orztech.js",
+        "asset": "orztech.js",
+        "bytes": 9017,
+        "sha256": "82373f14c71bf8db24d8625ad4264c89c90081c48f05e6ac2b2c07c6ce7fd1d0",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "osram",
+        "file": "dist/devices/osram.js",
+        "asset": "osram.js",
+        "bytes": 21001,
+        "sha256": "56f4c75682e562b532c428c726b82aa7bc1e998890e75e73962600686afbb83f",
+        "definitions": 48,
+        "requires": []
+      },
+      {
+        "id": "oujiabao",
+        "file": "dist/devices/oujiabao.js",
+        "asset": "oujiabao.js",
+        "bytes": 2002,
+        "sha256": "ee5f76b855f4650380e74c4c5f0a45f38dd3a29aaf8c5af1d718514a23a65878",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "owon",
+        "file": "dist/devices/owon.js",
+        "asset": "owon.js",
+        "bytes": 60637,
+        "sha256": "18ee249dc8171804fade1709d62c88397fe801f0a2e7081a126e7d7cc1bcb75d",
+        "definitions": 25,
+        "requires": []
+      },
+      {
+        "id": "ozsmartthings",
+        "file": "dist/devices/ozsmartthings.js",
+        "asset": "ozsmartthings.js",
+        "bytes": 1936,
+        "sha256": "6a57c35e588ff2d548e21cc1233460cd31aa4fc7f72e2830af43e3a4f1e9347e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "paul_neuhaus",
+        "file": "dist/devices/paul_neuhaus.js",
+        "asset": "paul_neuhaus.js",
+        "bytes": 7214,
+        "sha256": "f2dda7e82f790647f4c2e36f49bda061640f5699ee838bdd5a83bbf746c0d711",
+        "definitions": 12,
+        "requires": [
+          "muller_licht.js"
+        ]
+      },
+      {
+        "id": "paulmann",
+        "file": "dist/devices/paulmann.js",
+        "asset": "paulmann.js",
+        "bytes": 19473,
+        "sha256": "9ff7c041ee866032ce7799b85adebf77eb0e1c03c63dbca8f05eb8640655dbd0",
+        "definitions": 42,
+        "requires": [
+          "muller_licht.js"
+        ]
+      },
+      {
+        "id": "peq",
+        "file": "dist/devices/peq.js",
+        "asset": "peq.js",
+        "bytes": 2545,
+        "sha256": "3269fb24c64a08d1fea2b7142594fb77dbb52eab73d596b7768efadde000b9a3",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "perenio",
+        "file": "dist/devices/perenio.js",
+        "asset": "perenio.js",
+        "bytes": 22818,
+        "sha256": "ff91c87dad84ce0ae7e629150c7c7d51c3072acd0dada0be2fb30daba69fcdef",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "philio",
+        "file": "dist/devices/philio.js",
+        "asset": "philio.js",
+        "bytes": 1924,
+        "sha256": "a5093c5249b35d7b7974b92f3de6880662fa835783a6921f6786ec8984ae8a98",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "philips",
+        "file": "dist/devices/philips.js",
+        "asset": "philips.js",
+        "bytes": 211944,
+        "sha256": "9a3e0324210a06d2bc5b21f78bd61f8d16c4b5621110a6a4cda3cac4912eaac2",
+        "definitions": 611,
+        "requires": []
+      },
+      {
+        "id": "pirogovx",
+        "file": "dist/devices/pirogovx.js",
+        "asset": "pirogovx.js",
+        "bytes": 8690,
+        "sha256": "47d227a7f3e1913024130fd3dda32f551865531f1856a1967a32d188a5081df4",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "plaid",
+        "file": "dist/devices/plaid.js",
+        "asset": "plaid.js",
+        "bytes": 3308,
+        "sha256": "ed16f4aebee1d153b977f28fcde88a373b5293b7cd9c5817694ddd116065c2e6",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "plugwise",
+        "file": "dist/devices/plugwise.js",
+        "asset": "plugwise.js",
+        "bytes": 37150,
+        "sha256": "c57c3666d226804471627eaaf568b05e1a26aa08b1d03bbd65c3b280a85b68d6",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "profalux",
+        "file": "dist/devices/profalux.js",
+        "asset": "profalux.js",
+        "bytes": 12944,
+        "sha256": "1716d3570db197ee62fde01b5b8e5a821c6133cf39848b1233db48026b692b3d",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "prolight",
+        "file": "dist/devices/prolight.js",
+        "asset": "prolight.js",
+        "bytes": 3826,
+        "sha256": "7bafd663e2ea28681b0a4d3ab00df4c3e270b0a42564eaa47e040498f54432aa",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "pulsar",
+        "file": "dist/devices/pulsar.js",
+        "asset": "pulsar.js",
+        "bytes": 2053,
+        "sha256": "cdd6463ef4967807db57a911952c14f06b02850db40014659bcea7b1c4add86f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "purmo",
+        "file": "dist/devices/purmo.js",
+        "asset": "purmo.js",
+        "bytes": 4358,
+        "sha256": "7a01f7358431b7d6fd7d78812f7b8ac854d46ec42790161b9bcd96754bd47317",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "pushok",
+        "file": "dist/devices/pushok.js",
+        "asset": "pushok.js",
+        "bytes": 34943,
+        "sha256": "7500d9baffeeedba60ed9e15dac46f790f5ab0f9ff54f9c84f39a308d18385b6",
+        "definitions": 19,
+        "requires": []
+      },
+      {
+        "id": "qa",
+        "file": "dist/devices/qa.js",
+        "asset": "qa.js",
+        "bytes": 24479,
+        "sha256": "281424b07228bbd6cbce247b897ca5cdce8059dc03ec4e9f14050f68888dd126",
+        "definitions": 23,
+        "requires": []
+      },
+      {
+        "id": "qmotion",
+        "file": "dist/devices/qmotion.js",
+        "asset": "qmotion.js",
+        "bytes": 2882,
+        "sha256": "fbcdbcb439adfc401af8d9505a93a10744bc0d7dc3b749aa01a667d615ac5cce",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "qoto",
+        "file": "dist/devices/qoto.js",
+        "asset": "qoto.js",
+        "bytes": 3727,
+        "sha256": "a24446e04b7c8e30590cabeda27e6f56025eecb6fa13aaf41609fde8965bff6b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "quirky",
+        "file": "dist/devices/quirky.js",
+        "asset": "quirky.js",
+        "bytes": 1840,
+        "sha256": "a66f5f9198de3982e742fd5a223eab4376bbd3b1c3e9bee32579725ad0549012",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "quotra",
+        "file": "dist/devices/quotra.js",
+        "asset": "quotra.js",
+        "bytes": 1994,
+        "sha256": "98ee51f55bbf32be276dba1b8a11de20c53d7c84ec697f6050465e0bbc7636da",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "rademacher",
+        "file": "dist/devices/rademacher.js",
+        "asset": "rademacher.js",
+        "bytes": 2330,
+        "sha256": "3438cb79460898f908724105231aada6ed3c1b792aa5ff46098eab6433b92a91",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "radium",
+        "file": "dist/devices/radium.js",
+        "asset": "radium.js",
+        "bytes": 1770,
+        "sha256": "b86aaf0b15097b871da07fb4e5a065f551892595db21dd007093992df0a705ca",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "raex",
+        "file": "dist/devices/raex.js",
+        "asset": "raex.js",
+        "bytes": 1795,
+        "sha256": "60ab6827430a8d0d060847fe0532c4f03fbb1c5e9546612b717957967510e494",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "repenic_ltd",
+        "file": "dist/devices/repenic_ltd.js",
+        "asset": "repenic_ltd.js",
+        "bytes": 9152,
+        "sha256": "83b4b0239f2ccad83a365d5b16433f056521686224b09e1c165bfc80af46c8ae",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "rgb_genie",
+        "file": "dist/devices/rgb_genie.js",
+        "asset": "rgb_genie.js",
+        "bytes": 9837,
+        "sha256": "c63983f17dfb8e6c452e93e7d8b5fe87715786562252eb4a2a880bcff2ddb509",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "ribag",
+        "file": "dist/devices/ribag.js",
+        "asset": "ribag.js",
+        "bytes": 1896,
+        "sha256": "10be4a449016bcdbb40fd58d2465990400c734d843aa69b32b95c8feb20b7c1c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "robb",
+        "file": "dist/devices/robb.js",
+        "asset": "robb.js",
+        "bytes": 21355,
+        "sha256": "d6076295e98081dbe2d2c99b3cd7a7d529bee279f632368e9eab9ed94514c0ff",
+        "definitions": 35,
+        "requires": []
+      },
+      {
+        "id": "roome",
+        "file": "dist/devices/roome.js",
+        "asset": "roome.js",
+        "bytes": 2005,
+        "sha256": "0942669fe03bfcd47c21d6d52e78a2e62acbbac336e9a4fdb0bf478be3ac16bf",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "rti_tek",
+        "file": "dist/devices/rti_tek.js",
+        "asset": "rti_tek.js",
+        "bytes": 47277,
+        "sha256": "dcda2e85c05378a66e5389ec2688ad7a1427dd0256dbe466487ea52b8e4a2306",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "rtx",
+        "file": "dist/devices/rtx.js",
+        "asset": "rtx.js",
+        "bytes": 6699,
+        "sha256": "932b4916c7ddc6736535b2de933258770fdad142ede43420a1a19175e4b4c5c1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "salus_controls",
+        "file": "dist/devices/salus_controls.js",
+        "asset": "salus_controls.js",
+        "bytes": 21979,
+        "sha256": "1b6e2641cdeddc57fbcb4606511a62c1e5441d18dc818df1c272141e23a2f038",
+        "definitions": 13,
+        "requires": []
+      },
+      {
+        "id": "samotech",
+        "file": "dist/devices/samotech.js",
+        "asset": "samotech.js",
+        "bytes": 4684,
+        "sha256": "1fa2e5b55312f40db475e7005cf06951a4db4214a2033487e482747100072b17",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "saswell",
+        "file": "dist/devices/saswell.js",
+        "asset": "saswell.js",
+        "bytes": 5825,
+        "sha256": "fab16aff1d546496102100acdc8c9d18ce779898a31cf7ca4a407000206d0807",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sber",
+        "file": "dist/devices/sber.js",
+        "asset": "sber.js",
+        "bytes": 111035,
+        "sha256": "6a83069fc7b225d384ab0dc70a5d7352eaa188e737507a3d1b0b684096732773",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "scanproducts",
+        "file": "dist/devices/scanproducts.js",
+        "asset": "scanproducts.js",
+        "bytes": 1964,
+        "sha256": "4493776894f04a9cdb74b35575f098191564bb1ff4abc2e71b54702f91102c64",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "schlage",
+        "file": "dist/devices/schlage.js",
+        "asset": "schlage.js",
+        "bytes": 2603,
+        "sha256": "52569f9865ff7cba60036d2a97c9b02ddb8eecf190141ac33d0cf696f2a85e3b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "schneider_electric",
+        "file": "dist/devices/schneider_electric.js",
+        "asset": "schneider_electric.js",
+        "bytes": 199567,
+        "sha256": "0e19bac70ef83edcb0573928ad4aa5e8b7d2aea8bd675504e111f2cad1acf698",
+        "definitions": 76,
+        "requires": []
+      },
+      {
+        "id": "schwaiger",
+        "file": "dist/devices/schwaiger.js",
+        "asset": "schwaiger.js",
+        "bytes": 4313,
+        "sha256": "3ecec4d7cfa29eae86bfcaa51b34390094cebaa32ccc8d152138ac85a12ef3cc",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "seastar_intelligence",
+        "file": "dist/devices/seastar_intelligence.js",
+        "asset": "seastar_intelligence.js",
+        "bytes": 2094,
+        "sha256": "68004b308741fc512acfc7602164040c8d9e15adcaa712e93027489127d63d20",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "securifi",
+        "file": "dist/devices/securifi.js",
+        "asset": "securifi.js",
+        "bytes": 4952,
+        "sha256": "3c0b637c9d6714421a36d88f0a2f7bdeae1f3bb3315a4a9920a9e868a7901d24",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "selena",
+        "file": "dist/devices/selena.js",
+        "asset": "selena.js",
+        "bytes": 1860,
+        "sha256": "3ae7c9d1d177aa15fefcc95ebc5e393890c9ec0d8099f67c3a1c6ac33a8ddb8b",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sengled",
+        "file": "dist/devices/sengled.js",
+        "asset": "sengled.js",
+        "bytes": 14735,
+        "sha256": "1da18e4864070a24f8ce5b2f4ccab9a4cc006e43603b05f577db4ea6c3d9dc59",
+        "definitions": 29,
+        "requires": []
+      },
+      {
+        "id": "senoro",
+        "file": "dist/devices/senoro.js",
+        "asset": "senoro.js",
+        "bytes": 2598,
+        "sha256": "5563632549deb8afdb57dc250aed4d685b095a37a4236ac826af587bd6e99b03",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sensy_one",
+        "file": "dist/devices/sensy_one.js",
+        "asset": "sensy_one.js",
+        "bytes": 1854,
+        "sha256": "73201ae2e52fe52f81f5fa5429a75da6e4179f0d25103ce588e73edc8d0afaea",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sercomm",
+        "file": "dist/devices/sercomm.js",
+        "asset": "sercomm.js",
+        "bytes": 9559,
+        "sha256": "5c8abeb8f624fc461d1f1fa0902334ad1c53d2e33a96f8bd9eb9d91544fc8741",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "shada",
+        "file": "dist/devices/shada.js",
+        "asset": "shada.js",
+        "bytes": 1772,
+        "sha256": "95e21acd11b258ce265629e21b002c6f2557425673b979cc1180300569760dfc",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "shade_control",
+        "file": "dist/devices/shade_control.js",
+        "asset": "shade_control.js",
+        "bytes": 2580,
+        "sha256": "baab54357fbc46b18aff73991f6146d55727ca4e0f7210b681d179c48f52cd6f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "shelly",
+        "file": "dist/devices/shelly.js",
+        "asset": "shelly.js",
+        "bytes": 180251,
+        "sha256": "2692634f111f0d9a5e0bd91711a18ee3fabdd5ea31c2a76d935d4f1beeae7807",
+        "definitions": 25,
+        "requires": []
+      },
+      {
+        "id": "shenzhen_homa",
+        "file": "dist/devices/shenzhen_homa.js",
+        "asset": "shenzhen_homa.js",
+        "bytes": 5318,
+        "sha256": "5d6f06a135b95e6ded33181771a30a6fd4b9344ec3c090bdfe37768defae7143",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "shinasystem",
+        "file": "dist/devices/shinasystem.js",
+        "asset": "shinasystem.js",
+        "bytes": 70118,
+        "sha256": "f53eb2b92b0e641a098157a66f6ef476b00ff66fc488af2b670679909399b8cf",
+        "definitions": 43,
+        "requires": []
+      },
+      {
+        "id": "shyugj",
+        "file": "dist/devices/shyugj.js",
+        "asset": "shyugj.js",
+        "bytes": 1986,
+        "sha256": "ed7e22eaf631514587a6990e7106368a37ff991a89f5246a17db67edcc44d660",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "siemens",
+        "file": "dist/devices/siemens.js",
+        "asset": "siemens.js",
+        "bytes": 2221,
+        "sha256": "9503fb1edbae1ef378f8bd33b04003854e221bb6ccd28131060e5eba76191f66",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "siglis",
+        "file": "dist/devices/siglis.js",
+        "asset": "siglis.js",
+        "bytes": 21321,
+        "sha256": "a85699b92c69b3f0c289b645ab26b56960433c735810d8c6d55c4899f717077d",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "sikom",
+        "file": "dist/devices/sikom.js",
+        "asset": "sikom.js",
+        "bytes": 2773,
+        "sha256": "2c110601202150b419a8d7b834fc5c235d0d02a5daad1c0df72f3575de91d7cb",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "silicon_labs",
+        "file": "dist/devices/silicon_labs.js",
+        "asset": "silicon_labs.js",
+        "bytes": 1845,
+        "sha256": "d4fce2c24f0e5061ffb2d47f07692466f59095e52a94d53b7d6c841746511ea5",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "simon",
+        "file": "dist/devices/simon.js",
+        "asset": "simon.js",
+        "bytes": 7951,
+        "sha256": "f4f649a7475e91c36d7424f0d74fd60c585fe1999c47f3414d6535388e9c8115",
+        "definitions": 11,
+        "requires": []
+      },
+      {
+        "id": "simpla_home",
+        "file": "dist/devices/simpla_home.js",
+        "asset": "simpla_home.js",
+        "bytes": 4120,
+        "sha256": "2e78c2861b70dbc4f6d8c4aa0226a1d6adeb6e11218e917d73b04d63068c85ba",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sinope",
+        "file": "dist/devices/sinope.js",
+        "asset": "sinope.js",
+        "bytes": 115107,
+        "sha256": "edaa6e8f05eb6d4fa88a98f9239746686ec0816a0605b5db2ad909d21333abfd",
+        "definitions": 23,
+        "requires": []
+      },
+      {
+        "id": "siterwell",
+        "file": "dist/devices/siterwell.js",
+        "asset": "siterwell.js",
+        "bytes": 4851,
+        "sha256": "e28b60b1975c080ceba59ab12db32c67c9b56951a9909558313d8311aff87d26",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "skydance",
+        "file": "dist/devices/skydance.js",
+        "asset": "skydance.js",
+        "bytes": 5892,
+        "sha256": "aca10d61e2850dcb0a69c7a1d9ac4548feed39ecffd69259a8cc745b1d64485d",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "slacky_diy",
+        "file": "dist/devices/slacky_diy.js",
+        "asset": "slacky_diy.js",
+        "bytes": 296278,
+        "sha256": "076b9b710eda7d9ff643580f06afe7b7b17365bb9c80a27608e0f36c81f5b121",
+        "definitions": 45,
+        "requires": []
+      },
+      {
+        "id": "slv",
+        "file": "dist/devices/slv.js",
+        "asset": "slv.js",
+        "bytes": 2698,
+        "sha256": "e5772cbfeed93f173ae699a49e4fb2e57c83a4e9df6348cbf87deec123174810",
+        "definitions": 5,
+        "requires": []
+      },
+      {
+        "id": "smarli",
+        "file": "dist/devices/smarli.js",
+        "asset": "smarli.js",
+        "bytes": 3976,
+        "sha256": "ba8025a9bf87508f704383a577fc6b6393823bb3436ce8cd08a0a7e67f0bc96f",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "smart9",
+        "file": "dist/devices/smart9.js",
+        "asset": "smart9.js",
+        "bytes": 2423,
+        "sha256": "6cbc0ba2dd5ce4fc19d5e56a2798533066dfdd89595ba2f48c6b4b08ec5d5f98",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "smart_home_pty",
+        "file": "dist/devices/smart_home_pty.js",
+        "asset": "smart_home_pty.js",
+        "bytes": 2025,
+        "sha256": "b585753653f30a849ff0c52f0ec9399377269b8abed751ce775a2a46a7942ca1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "smartenit",
+        "file": "dist/devices/smartenit.js",
+        "asset": "smartenit.js",
+        "bytes": 3227,
+        "sha256": "56876cda51107eff402a0c0232e24552bec1ffe10f178bfb3d99f325f00e0c8b",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "smartthings",
+        "file": "dist/devices/smartthings.js",
+        "asset": "smartthings.js",
+        "bytes": 31114,
+        "sha256": "116b4282bba9f977f296a2515702d399e99e175992d70899594b8792cc98256a",
+        "definitions": 28,
+        "requires": [
+          "centralite.js"
+        ]
+      },
+      {
+        "id": "smartwings",
+        "file": "dist/devices/smartwings.js",
+        "asset": "smartwings.js",
+        "bytes": 2542,
+        "sha256": "66a9ca49a33e8d5a4cca69963a9bfbde6714f075052be4c857f50982cc5a3a61",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "smlight",
+        "file": "dist/devices/smlight.js",
+        "asset": "smlight.js",
+        "bytes": 3919,
+        "sha256": "97d2780534a77af9e35defc24c816a9af240c58241d4987165910e96681c87a4",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "soanalarm",
+        "file": "dist/devices/soanalarm.js",
+        "asset": "soanalarm.js",
+        "bytes": 2304,
+        "sha256": "7fdc9bcf77679f89a9b97773443fe847e71e55f0736897937c0c46d3673d3061",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sohan_electric",
+        "file": "dist/devices/sohan_electric.js",
+        "asset": "sohan_electric.js",
+        "bytes": 1902,
+        "sha256": "8c3ae78199a6c2b706887aa97bf9c7b4d21a0b0d85e16493ac8d58b087580bcf",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "solaredge",
+        "file": "dist/devices/solaredge.js",
+        "asset": "solaredge.js",
+        "bytes": 1770,
+        "sha256": "0b00c366a53f8c97465be4ef0d1aacf35e75b0db7d5d90460db87873cda1cbb8",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "soma",
+        "file": "dist/devices/soma.js",
+        "asset": "soma.js",
+        "bytes": 1800,
+        "sha256": "94eeb44780d3c7d3c4d9fcda72506fd0825fe1c2ec2ee58d59d1078adeea7f4a",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "somfy",
+        "file": "dist/devices/somfy.js",
+        "asset": "somfy.js",
+        "bytes": 14285,
+        "sha256": "d94c8178e96843b3db28c75c88ca3730e36732c541957e58259a1e345f4d3c10",
+        "definitions": 21,
+        "requires": []
+      },
+      {
+        "id": "somgoms",
+        "file": "dist/devices/somgoms.js",
+        "asset": "somgoms.js",
+        "bytes": 3115,
+        "sha256": "b7e36163ac52d07a1a1775ea64c68528357b8549363996579ff16a7416438ebc",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "sonoff",
+        "file": "dist/devices/sonoff.js",
+        "asset": "sonoff.js",
+        "bytes": 678868,
+        "sha256": "04c3dcb73a3766bfdbe27fee064c5219fa71dcbe0d2adecc03de2b367cf7dc99",
+        "definitions": 70,
+        "requires": []
+      },
+      {
+        "id": "sowilo",
+        "file": "dist/devices/sowilo.js",
+        "asset": "sowilo.js",
+        "bytes": 1869,
+        "sha256": "ae04340fbf89dfee0bc4520e0ec055ee9f7b253605481282cb44274a4691f28c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "spacetronik",
+        "file": "dist/devices/spacetronik.js",
+        "asset": "spacetronik.js",
+        "bytes": 2053,
+        "sha256": "21afe26aa8c08a1cce55b1813b0fef1fd71547162aee99f9836ecfd66d323d56",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "spotmau",
+        "file": "dist/devices/spotmau.js",
+        "asset": "spotmau.js",
+        "bytes": 2704,
+        "sha256": "5bf5f28209b9fd7c72dd54013e3526c59f0ab9e14aee6d25ca2ba0391a2a7eed",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "sprut",
+        "file": "dist/devices/sprut.js",
+        "asset": "sprut.js",
+        "bytes": 12810,
+        "sha256": "47f0a7698dd21b6e78974cefaa692d0a3626729ed3388bd9c1fcd9d513a7c284",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "stello",
+        "file": "dist/devices/stello.js",
+        "asset": "stello.js",
+        "bytes": 5369,
+        "sha256": "e6a59b826b9fbba7c0474183e542e1775ee930754928e9f9e98014c550104dfb",
+        "definitions": 2,
+        "requires": [
+          "stelpro.js"
+        ]
+      },
+      {
+        "id": "stelpro",
+        "file": "dist/devices/stelpro.js",
+        "asset": "stelpro.js",
+        "bytes": 19564,
+        "sha256": "117750b7c2dbf4e8eb043d61a9eeb4267eee98d6fee6787826b40f74a0659e27",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "streda",
+        "file": "dist/devices/streda.js",
+        "asset": "streda.js",
+        "bytes": 10452,
+        "sha256": "dc2c245de3c839d5f4a7e626232db31cd0a3052c9ef7e019c195613898a3a663",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "stuckatprototype",
+        "file": "dist/devices/stuckatprototype.js",
+        "asset": "stuckatprototype.js",
+        "bytes": 6674,
+        "sha256": "b61b0c5d513978e3c280a7467544afde43c004c321a1bc88dac7704e48370f51",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sunricher",
+        "file": "dist/devices/sunricher.js",
+        "asset": "sunricher.js",
+        "bytes": 121569,
+        "sha256": "bdd9ca5bd677fa0b92799f1c92192e02219a155c8cc291deede8f06876474b9b",
+        "definitions": 77,
+        "requires": [
+          "wally.js"
+        ]
+      },
+      {
+        "id": "superled",
+        "file": "dist/devices/superled.js",
+        "asset": "superled.js",
+        "bytes": 1822,
+        "sha256": "db49dfae4b6ced3be0d313ca550d3caa0b8c6bb1c0c03237e2751a92b6ca72c6",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "swann",
+        "file": "dist/devices/swann.js",
+        "asset": "swann.js",
+        "bytes": 2525,
+        "sha256": "7576c4d5e0c7f5dbf05681f80f961fa5e29010805c456d0961f141e32479a24a",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "sygonix",
+        "file": "dist/devices/sygonix.js",
+        "asset": "sygonix.js",
+        "bytes": 8195,
+        "sha256": "090703486730dec98c7223ddc188a9b81e1e2010c9547a79e99fa4d687f88f76",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "sylvania",
+        "file": "dist/devices/sylvania.js",
+        "asset": "sylvania.js",
+        "bytes": 8663,
+        "sha256": "f8e310df985e52ac2a496e0d00819984528a57bdad3e790fd2f27084856a0094",
+        "definitions": 23,
+        "requires": []
+      },
+      {
+        "id": "tapestry",
+        "file": "dist/devices/tapestry.js",
+        "asset": "tapestry.js",
+        "bytes": 2035,
+        "sha256": "ce4432b36b12361892b03c0a49d8a480590ba92b02ebed555c334f9de5eb9384",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "task_lighting",
+        "file": "dist/devices/task_lighting.js",
+        "asset": "task_lighting.js",
+        "bytes": 1859,
+        "sha256": "f569eb3ed7f70984cef439c1010de7de653bd664ebdd86551698eb19ccf259d2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "tci",
+        "file": "dist/devices/tci.js",
+        "asset": "tci.js",
+        "bytes": 2450,
+        "sha256": "b0284569bdc09d25ac62ad43c8ab25d8755d8639c60ad997b7d0c6407ff9416b",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "tcl",
+        "file": "dist/devices/tcl.js",
+        "asset": "tcl.js",
+        "bytes": 1845,
+        "sha256": "5d1f7bd6811ad94ecdf7bde6a200611b1a0dc1bab653f26fd4a7556ced3ebc21",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "tech",
+        "file": "dist/devices/tech.js",
+        "asset": "tech.js",
+        "bytes": 11763,
+        "sha256": "0497213193b97f9ac3d5add871bd4e7632d9b84c61d3de221a64500aceb2c26b",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "technicolor",
+        "file": "dist/devices/technicolor.js",
+        "asset": "technicolor.js",
+        "bytes": 3543,
+        "sha256": "141e605a9401d685bda99cccbe5dadd578beedc517f0bc32ec819c07bc848d75",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "teelicht",
+        "file": "dist/devices/teelicht.js",
+        "asset": "teelicht.js",
+        "bytes": 6382,
+        "sha256": "f5874cdc344b15377d8130986f8076735d110b0e3fbc40c3cb15583bc8f0aa2d",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "teploluxe",
+        "file": "dist/devices/teploluxe.js",
+        "asset": "teploluxe.js",
+        "bytes": 25886,
+        "sha256": "3fc392d52cf7028e3d2c241b57d67cba53b394684227f4e991392587bd18e87c",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "terncy",
+        "file": "dist/devices/terncy.js",
+        "asset": "terncy.js",
+        "bytes": 37617,
+        "sha256": "bd7e38ba6fc0fb419d48839faf62f725968a287a20edd8930e61411f5e99c617",
+        "definitions": 16,
+        "requires": []
+      },
+      {
+        "id": "the_light_group",
+        "file": "dist/devices/the_light_group.js",
+        "asset": "the_light_group.js",
+        "bytes": 5640,
+        "sha256": "ad161e2eea2690f352c4cfc77e4cf47265f5a8a57ef9fa154ea73ab958208241",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "third_reality",
+        "file": "dist/devices/third_reality.js",
+        "asset": "third_reality.js",
+        "bytes": 77120,
+        "sha256": "10f368f6759f4860b46977fda6f923aa6dbbfe7277d1b81ff80c76429eebe8e8",
+        "definitions": 37,
+        "requires": []
+      },
+      {
+        "id": "tis_control",
+        "file": "dist/devices/tis_control.js",
+        "asset": "tis_control.js",
+        "bytes": 1855,
+        "sha256": "11e0ea26dcc0c4f2bd87fa00864e74ec4e9ef6dcf04520255042c42e4e36ca7e",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "titan_products",
+        "file": "dist/devices/titan_products.js",
+        "asset": "titan_products.js",
+        "bytes": 2543,
+        "sha256": "8b9558566130b0a53d0f671630f37d82960696ff868c317c845bed454e7d1325",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "tlwglobal",
+        "file": "dist/devices/tlwglobal.js",
+        "asset": "tlwglobal.js",
+        "bytes": 2484,
+        "sha256": "bddf2843164b6ee7a29ec1e3181c109d0c0680ca5fbae1c3df76d9e005f227d7",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "tnce",
+        "file": "dist/devices/tnce.js",
+        "asset": "tnce.js",
+        "bytes": 2081,
+        "sha256": "ac8421fef51472afccfead46df8707eadfb265cd7dda10263aba23b552988be3",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "tplink",
+        "file": "dist/devices/tplink.js",
+        "asset": "tplink.js",
+        "bytes": 3084,
+        "sha256": "c1534b5572bd7bb492210cb427b329e5058b938ec3a5225e31ead7e83cd5d208",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "trust",
+        "file": "dist/devices/trust.js",
+        "asset": "trust.js",
+        "bytes": 7687,
+        "sha256": "63d7a507048b3ce4780990a08322164ac81fd860ff09fe769883912d94e72a3d",
+        "definitions": 9,
+        "requires": []
+      },
+      {
+        "id": "tubeszb",
+        "file": "dist/devices/tubeszb.js",
+        "asset": "tubeszb.js",
+        "bytes": 2300,
+        "sha256": "db4ef0758614c549493260ef0c0122908ca570e187610ffa9dad4d25dafd65c2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "tuya-0",
+        "file": "dist/devices/tuya-0.js",
+        "asset": "tuya-0.js",
+        "bytes": 187606,
+        "sha256": "3b548e686dd78de31a63cf602264bb460ca8c6207c8b975f7a7b013e53657240",
+        "definitions": 97,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-1",
+        "file": "dist/devices/tuya-1.js",
+        "asset": "tuya-1.js",
+        "bytes": 182350,
+        "sha256": "7408ee69d081e541dfbcd1eed3d2df53fd27a1b5137e219b9d8c5e05eb9041d8",
+        "definitions": 103,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-2",
+        "file": "dist/devices/tuya-2.js",
+        "asset": "tuya-2.js",
+        "bytes": 184652,
+        "sha256": "93d1da4194597c00b838182f9c3b939b4ae565ed76b1f423e89ac4c9429062c9",
+        "definitions": 62,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-3",
+        "file": "dist/devices/tuya-3.js",
+        "asset": "tuya-3.js",
+        "bytes": 181996,
+        "sha256": "30aedf80d9f28cf346a39aa5cc7424b0b7ec76600bed262d37d9238b63f0744b",
+        "definitions": 96,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-4",
+        "file": "dist/devices/tuya-4.js",
+        "asset": "tuya-4.js",
+        "bytes": 182890,
+        "sha256": "12ee923bdae2ead6b9fdef2d1e8b9e9ef55eb0ecf50914ad2c5db3704a7163ca",
+        "definitions": 73,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-5",
+        "file": "dist/devices/tuya-5.js",
+        "asset": "tuya-5.js",
+        "bytes": 191196,
+        "sha256": "fcbae5cc7c122b921bfda0f0f75351e43e4819a31fa44b50e9e25cf004e8f1b9",
+        "definitions": 52,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-6",
+        "file": "dist/devices/tuya-6.js",
+        "asset": "tuya-6.js",
+        "bytes": 182539,
+        "sha256": "b0481b4e2b226765fdf5b6954674196ec4eaef301f0b0bcb96c0df879dd7126a",
+        "definitions": 56,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-7",
+        "file": "dist/devices/tuya-7.js",
+        "asset": "tuya-7.js",
+        "bytes": 159794,
+        "sha256": "b2930475dcfd0273945a54dd00c08f58bdaef290e75598eb28d7e78427dc64c6",
+        "definitions": 52,
+        "requires": [
+          "tuya-common.js"
+        ]
+      },
+      {
+        "id": "tuya-common",
+        "file": "dist/devices/tuya-common.js",
+        "asset": "tuya-common.js",
+        "bytes": 124305,
+        "sha256": "5ef8bc6406ee3cb64586573812b0fdb03bab1fd2d64a5ee559bc5877de0d574b",
+        "definitions": 0,
+        "requires": []
+      },
+      {
+        "id": "ubisys",
+        "file": "dist/devices/ubisys.js",
+        "asset": "ubisys.js",
+        "bytes": 84141,
+        "sha256": "98b10c69f64d74caa3c66f5c83c4f84eeee267c7bff62ccb441b13129fd111ec",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "uhome",
+        "file": "dist/devices/uhome.js",
+        "asset": "uhome.js",
+        "bytes": 2426,
+        "sha256": "08531d0677ae373939e2bff0db6d718c320e384b6d9d789fbef9fdd1dbbc7092",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "universal_electronics_inc",
+        "file": "dist/devices/universal_electronics_inc.js",
+        "asset": "universal_electronics_inc.js",
+        "bytes": 6962,
+        "sha256": "37d0cc1674ccfd065ddbb7544b936a285951ee9c4786aa0423ba308cb1b2d004",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "vav",
+        "file": "dist/devices/vav.js",
+        "asset": "vav.js",
+        "bytes": 2234,
+        "sha256": "4a1b10737a859c24cc840cf7adadd28c2772e526769f71d6b7cd0d9e6e1902d1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "vbled",
+        "file": "dist/devices/vbled.js",
+        "asset": "vbled.js",
+        "bytes": 1784,
+        "sha256": "c05699ac627e6f2113fadc0b76bad0143f69031ba6e17bbefbdd949d39165a13",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "vesternet",
+        "file": "dist/devices/vesternet.js",
+        "asset": "vesternet.js",
+        "bytes": 16668,
+        "sha256": "15a76cb3d73a7ca494111817619b28638cd2af177bc174d5c269bfabf27f1765",
+        "definitions": 10,
+        "requires": []
+      },
+      {
+        "id": "viessmann",
+        "file": "dist/devices/viessmann.js",
+        "asset": "viessmann.js",
+        "bytes": 10106,
+        "sha256": "6f836a8fdaa55a92d929a90329729941fd18950413807620bfcf64015750bfad",
+        "definitions": 4,
+        "requires": []
+      },
+      {
+        "id": "villeroy_boch",
+        "file": "dist/devices/villeroy_boch.js",
+        "asset": "villeroy_boch.js",
+        "bytes": 2290,
+        "sha256": "49b1b1e558e2cfc1b0d8d8e68c71af201970742e2610f780f087b554ee064f33",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "vimar",
+        "file": "dist/devices/vimar.js",
+        "asset": "vimar.js",
+        "bytes": 5486,
+        "sha256": "e1bb3fcb68ca9d69952641c7dc72725675026dedb63713db95c41d92334e00ae",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "visonic",
+        "file": "dist/devices/visonic.js",
+        "asset": "visonic.js",
+        "bytes": 5662,
+        "sha256": "f59f2209bdb7ded0cd78fe85d80c60ea16bdcd9f02224e9f222ab2f50a31edc7",
+        "definitions": 8,
+        "requires": []
+      },
+      {
+        "id": "vrey",
+        "file": "dist/devices/vrey.js",
+        "asset": "vrey.js",
+        "bytes": 1854,
+        "sha256": "baa674f76698d58752a190ff79bbc65f746594a6fb188ebac17e7e6adb5be762",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "vsmart",
+        "file": "dist/devices/vsmart.js",
+        "asset": "vsmart.js",
+        "bytes": 20574,
+        "sha256": "29da5a979f20d55b46ddab9aab2ea2c0460b9b25dfb0c86038d955a7f693afc3",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "wally",
+        "file": "dist/devices/wally.js",
+        "asset": "wally.js",
+        "bytes": 3722,
+        "sha256": "1b4ad4fa90520be2b070d8025425bd55a52b63bc44a1b53c71cbeb89aa1b6141",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "waxman",
+        "file": "dist/devices/waxman.js",
+        "asset": "waxman.js",
+        "bytes": 8048,
+        "sha256": "d0476f3e1562718a4ed6e15168412c4a0ca064580c7aabc6d6a55d218181ac0e",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "weiser",
+        "file": "dist/devices/weiser.js",
+        "asset": "weiser.js",
+        "bytes": 2254,
+        "sha256": "0f7173ea8558aa1a36036f3bd441a4861aa614787ee4ca69dd8fe29ed4c15ee1",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "weten",
+        "file": "dist/devices/weten.js",
+        "asset": "weten.js",
+        "bytes": 4045,
+        "sha256": "78b63851d25f74eb8bee2106772afd71e1919b53ec848131e995353533af26e3",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "wirenboard",
+        "file": "dist/devices/wirenboard.js",
+        "asset": "wirenboard.js",
+        "bytes": 48484,
+        "sha256": "94ecb90d94f92cab2d0ea031de23b1457d0b52443373531b640b3a5e46498329",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "wisdom",
+        "file": "dist/devices/wisdom.js",
+        "asset": "wisdom.js",
+        "bytes": 1765,
+        "sha256": "2603924f229413b01c5d95ec5814175488b386f71d7a1741a87738960b61e145",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "wmun",
+        "file": "dist/devices/wmun.js",
+        "asset": "wmun.js",
+        "bytes": 2652,
+        "sha256": "38ef91b907de1c62733a22c699f36b01ce7f530a0759957319b0aa065dd1c707",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "woolley",
+        "file": "dist/devices/woolley.js",
+        "asset": "woolley.js",
+        "bytes": 3849,
+        "sha256": "f47eb8ff385d04251a12cb3ff7cea11a609218df3749d76641b87d09c434adbf",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "woox",
+        "file": "dist/devices/woox.js",
+        "asset": "woox.js",
+        "bytes": 10063,
+        "sha256": "5dbd786e147cf6b14b3d403226f68a17fcb9edf536e6c3d040fb16b4b20e7586",
+        "definitions": 6,
+        "requires": []
+      },
+      {
+        "id": "wyze",
+        "file": "dist/devices/wyze.js",
+        "asset": "wyze.js",
+        "bytes": 4134,
+        "sha256": "7b12f96983372bf69337097d904e449b61a3a714ce8dfeee36f467414b0a96b6",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "xal",
+        "file": "dist/devices/xal.js",
+        "asset": "xal.js",
+        "bytes": 2187,
+        "sha256": "1f1ca62577f9191e5168eeceae1126205c1ce4e62bfa766b64d5e927598dce9b",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "xenon",
+        "file": "dist/devices/xenon.js",
+        "asset": "xenon.js",
+        "bytes": 2574,
+        "sha256": "76627eb8209bd28a2d9ba9e6b9bb2adb2ccf86bd91ae9b017d9ddeb93ff92419",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "xinghuoyuan",
+        "file": "dist/devices/xinghuoyuan.js",
+        "asset": "xinghuoyuan.js",
+        "bytes": 1756,
+        "sha256": "ba634f878b7f4e7af3f3661c2f18e5dece07f937165a42e5b4edb4931b582c3f",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "xyzroe",
+        "file": "dist/devices/xyzroe.js",
+        "asset": "xyzroe.js",
+        "bytes": 22680,
+        "sha256": "fea7158963d3881c0c60e2bac4cdc15be2d2fc65141440d93e5291954a417515",
+        "definitions": 3,
+        "requires": [
+          "custom_devices_diy.js"
+        ]
+      },
+      {
+        "id": "yale",
+        "file": "dist/devices/yale.js",
+        "asset": "yale.js",
+        "bytes": 37079,
+        "sha256": "d2fab6d200563d9ac1ced420a2ee5f4943bb03f70e211636438e231926999545",
+        "definitions": 30,
+        "requires": []
+      },
+      {
+        "id": "yandex",
+        "file": "dist/devices/yandex.js",
+        "asset": "yandex.js",
+        "bytes": 29427,
+        "sha256": "4551e9a75afa75c543a6ae49486a069b500cd350ffad23f4966015baf6dc4d96",
+        "definitions": 13,
+        "requires": []
+      },
+      {
+        "id": "ynoa",
+        "file": "dist/devices/ynoa.js",
+        "asset": "ynoa.js",
+        "bytes": 4875,
+        "sha256": "38a18cbfe507c4b528c555ac9e33c2c6c77ec6196e3f808cdf110a78ed8e4a6b",
+        "definitions": 7,
+        "requires": []
+      },
+      {
+        "id": "yokis",
+        "file": "dist/devices/yokis.js",
+        "asset": "yokis.js",
+        "bytes": 145507,
+        "sha256": "fe27d94a6ce69554a8b189485f6d48c6ee0fe532dacd42d7e1274a2e75234de6",
+        "definitions": 18,
+        "requires": []
+      },
+      {
+        "id": "yookee",
+        "file": "dist/devices/yookee.js",
+        "asset": "yookee.js",
+        "bytes": 2474,
+        "sha256": "17a6c85f1308daa10eb383a7be0af7391a9c071e0f0233316e57f61eebe8ab28",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "ysrsai",
+        "file": "dist/devices/ysrsai.js",
+        "asset": "ysrsai.js",
+        "bytes": 2701,
+        "sha256": "db6dc74db656b2892df18d8e9805e6424e255753c18649237f930697433b27be",
+        "definitions": 3,
+        "requires": []
+      },
+      {
+        "id": "zbeacon",
+        "file": "dist/devices/zbeacon.js",
+        "asset": "zbeacon.js",
+        "bytes": 2001,
+        "sha256": "12712be389919387c49440865e465c112d254144765e8b9297dae36b07d7c7ad",
+        "definitions": 2,
+        "requires": []
+      },
+      {
+        "id": "zemismart",
+        "file": "dist/devices/zemismart.js",
+        "asset": "zemismart.js",
+        "bytes": 67953,
+        "sha256": "80b5ae1ca124b9da88d6096313c71934f3d60035c9521ef9561b2af9022c59a2",
+        "definitions": 27,
+        "requires": []
+      },
+      {
+        "id": "zen",
+        "file": "dist/devices/zen.js",
+        "asset": "zen.js",
+        "bytes": 4005,
+        "sha256": "8b72589b8d52936466e384cfbde6acf18456089e7fe027b86b984a2d644cec57",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "zigbeetlc",
+        "file": "dist/devices/zigbeetlc.js",
+        "asset": "zigbeetlc.js",
+        "bytes": 32022,
+        "sha256": "736cf0292a3eca20ac39c032832c9889c48b1f380e16fa47b1190179ca816625",
+        "definitions": 19,
+        "requires": []
+      },
+      {
+        "id": "zipato",
+        "file": "dist/devices/zipato.js",
+        "asset": "zipato.js",
+        "bytes": 1821,
+        "sha256": "8c12221cf1ac009acd359c6ab48c90f24689e5e75131a1656ba6f5eeb88e1af2",
+        "definitions": 1,
+        "requires": []
+      },
+      {
+        "id": "zunzunbee",
+        "file": "dist/devices/zunzunbee.js",
+        "asset": "zunzunbee.js",
+        "bytes": 3739,
+        "sha256": "4c82dab368d756e58ae8720cdb8ca044a75d8451a839dcca69645c25bdd4f01e",
+        "definitions": 1,
+        "requires": []
+      }
+    ]
+  },
+  "split": {
+    "tuya.js": {
+      "status": "split",
+      "common": "tuya-common.js",
+      "fragments": [
+        {
+          "file": "tuya-0.js",
+          "definitions": 97
+        },
+        {
+          "file": "tuya-1.js",
+          "definitions": 103
+        },
+        {
+          "file": "tuya-2.js",
+          "definitions": 62
+        },
+        {
+          "file": "tuya-3.js",
+          "definitions": 96
+        },
+        {
+          "file": "tuya-4.js",
+          "definitions": 73
+        },
+        {
+          "file": "tuya-5.js",
+          "definitions": 52
+        },
+        {
+          "file": "tuya-6.js",
+          "definitions": 56
+        },
+        {
+          "file": "tuya-7.js",
+          "definitions": 52
+        }
+      ],
+      "verification": {
+        "ok": true,
+        "compared": 591,
+        "fragments": 591,
+        "differences": 0,
+        "samples": []
+      },
+      "behavior": {
+        "ok": true,
+        "compared": 4,
+        "originalFailed": 0,
+        "splitFailed": 0,
+        "differences": []
+      },
+      "reason": null
+    }
+  },
+  "cache": {
+    "layout": "{artifactId}/generations/<generation>/",
+    "activePointer": "active.json",
+    "rollbackPointer": "lkg.json",
+    "pairedOffline": true,
+    "verify": [
+      "sha256",
+      "host.abi",
+      "requiredFeatures"
+    ]
+  },
+  "compatibility": {
+    "minHostAbi": 1,
+    "maxHostAbi": 1,
+    "unknownInbound": "raw-diagnostic",
+    "unknownOutbound": "error"
+  },
+  "signature": {
+    "type": "sha256",
+    "hashOnly": true,
+    "value": null,
+    "note": "hash of shared/index/module artifacts only; not a cryptographic signature"
+  }
+}

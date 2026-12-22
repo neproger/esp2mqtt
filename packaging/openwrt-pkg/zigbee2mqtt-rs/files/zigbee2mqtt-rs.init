@@ -1,0 +1,73 @@
+#!/bin/sh /etc/rc.common
+# Exclusive ownership of the Zigbee serial port. Do not run the Node.js
+# Zigbee2MQTT service at the same time.
+
+START=95
+STOP=10
+USE_PROCD=1
+
+PROG=/usr/bin/zigbee2mqtt-rs
+DATA_DIR=/etc/zigbee2mqtt
+SHARE_DIR=/usr/share/zigbee2mqtt-rs
+STATE_DIR=/etc/zigbee2mqtt-rs/state
+MODE_FILE=/etc/zigbee2mqtt-rs/mode
+
+mode() {
+	local value=on-demand
+	[ -r "$MODE_FILE" ] && value=$(cat "$MODE_FILE")
+	case "$value" in
+		on-demand) echo "https 1" ;;
+		offline) echo "file 0" ;;
+		*) echo "invalid mode '$value' in $MODE_FILE" >&2; return 1 ;;
+	esac
+}
+
+start_service() {
+	[ -x "$PROG" ] || return 1
+	set -- $(mode) || return 1
+	fetch=$1
+	network=$2
+	mkdir -p "$STATE_DIR/cache" "$STATE_DIR/runtime"
+
+	# Optional diagnostics. Secrets are read from the conffile, not from the
+	# process command line; all values are empty unless the operator sets them.
+	[ -r /etc/zigbee2mqtt-rs/diagnostics.env ] && . /etc/zigbee2mqtt-rs/diagnostics.env
+	diag_env=""
+	for name in Z2M_DIAGNOSTICS Z2M_DIAGNOSTICS_LEVEL Z2M_DIAGNOSTICS_MAX_BYTES \
+		Z2M_DIAGNOSTICS_ROTATIONS Z2M_DIAGNOSTICS_RETENTION_DAYS \
+		Z2M_DIAGNOSTICS_CONTROL Z2M_DIAGNOSTICS_SESSION Z2M_DIAGNOSTICS_IEEE \
+		Z2M_DIAGNOSTICS_MAX_EXTENDED Z2M_TELEMETRY_URL Z2M_TELEMETRY_TOKEN \
+		Z2M_TELEMETRY_CA Z2M_TELEMETRY_TOKEN_FILE Z2M_TELEMETRY_SPOOL Z2M_TELEMETRY_MAX_BYTES \
+		Z2M_INTERVIEW_TIMEOUT_SECS Z2M_INTERVIEW_COOLDOWN_SECS Z2M_SERIAL_WATCHDOG_SECS; do
+		eval "value=\${$name-}"
+		[ -n "$value" ] && diag_env="$diag_env $name=$value"
+	done
+	[ -n "${Z2M_DIAGNOSTICS:-}" ] && mkdir -p "${Z2M_DIAGNOSTICS%/*}"
+
+	procd_open_instance
+	# ulimit -v bounds virtual address space. 192 MiB leaves headroom over the
+	# measured 86 MiB baseline while keeping RSS within the Routerich budget;
+	# the 2026-12-10 leak analysis and cap estimate are in
+	# backups/20261205-telemetry/analysis-20261210.md. RSS is monitored during HIL.
+	procd_set_param command /bin/sh -c "ulimit -v 196608; exec $PROG"
+	procd_set_param env \
+		ZIGBEE2MQTT_DATA="$DATA_DIR" \
+		Z2M_CONVERTER_LAZY=1 \
+		Z2M_CONVERTER_TRANSPORT=endpoint \
+		Z2M_CONVERTER_ARTIFACT_DIR="$SHARE_DIR/artifact" \
+		Z2M_CONVERTER_HERDSMAN_DIR="$SHARE_DIR/herdsman" \
+		Z2M_CONVERTER_CACHE_DIR="$STATE_DIR/cache" \
+		Z2M_CONVERTER_RUNTIME_DIR="$STATE_DIR/runtime" \
+		Z2M_CONVERTER_FETCH="$fetch" \
+		Z2M_CONVERTER_ALLOW_NETWORK="$network" \
+		$diag_env
+	procd_set_param respawn 3600 5 5
+	procd_set_param stdout 1
+	procd_set_param stderr 1
+	procd_set_param limits nofile="1024 1024"
+	procd_close_instance
+}
+
+service_triggers() {
+	procd_add_reload_trigger "zigbee2mqtt-rs"
+}

@@ -1,0 +1,301 @@
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.definitions = void 0;
+const zigbee_herdsman_1 = require("zigbee-herdsman");
+const fz = __importStar(require("../converters/fromZigbee"));
+const exposes = __importStar(require("../lib/exposes"));
+const m = __importStar(require("../lib/modernExtend"));
+const reporting = __importStar(require("../lib/reporting"));
+const e = exposes.presets;
+exports.definitions = [
+    {
+        zigbeeModel: ["DimmerSwitch-2Gang-ZB3.0"],
+        model: "D086-ZG",
+        vendor: "HZC Electric",
+        description: "Zigbee dual dimmer",
+        extend: [m.deviceEndpoints({ endpoints: { l1: 1, l2: 2 } }), m.light({ endpointNames: ["l1", "l2"], configureReporting: true })],
+    },
+    {
+        zigbeeModel: ["TempAndHumSensor-ZB3.0"],
+        model: "S093TH-ZG",
+        vendor: "HZC Electric",
+        description: "Temperature and humidity sensor",
+        fromZigbee: [fz.temperature, fz.humidity, fz.linkquality_from_basic],
+        toZigbee: [],
+        exposes: [e.temperature(), e.humidity()], // Unfortunately, battery percentage is not reported by this device
+    },
+    {
+        zigbeeModel: ["WaterLeakageSensor-ZB3.0"],
+        model: "S900W-ZG",
+        vendor: "HZC Electric",
+        description: "Water leak sensor",
+        fromZigbee: [fz.ias_water_leak_alarm_1, fz.battery],
+        toZigbee: [],
+        exposes: [e.water_leak(), e.battery_low(), e.battery()],
+        configure: async (device, coordinatorEndpoint) => {
+            const endpoint = device.getEndpoint(1);
+            await reporting.bind(endpoint, coordinatorEndpoint, ["genPowerCfg"]);
+            await reporting.batteryPercentageRemaining(endpoint);
+        },
+    },
+    {
+        fingerprint: [{ modelID: "MotionSensor-ZB3.0", manufacturerName: "Shyugj" }],
+        model: "S902M-ZG",
+        vendor: "HZC Electric",
+        description: "Motion sensor",
+        fromZigbee: [fz.ias_occupancy_alarm_1, fz.battery],
+        toZigbee: [],
+        exposes: [e.occupancy(), e.battery_low(), e.battery(), e.tamper()],
+        extend: [m.illuminance()],
+    },
+    {
+        fingerprint: [{ type: "Router", manufacturerName: "Shyugj", modelID: "Dimmer-Switch-ZB3.0" }],
+        model: "D077-ZG",
+        vendor: "HZC Electric",
+        description: "Zigbee dimmer",
+        extend: [m.light({ configureReporting: true })],
+    },
+    {
+        zigbeeModel: ["Meter-Dimmer-Switch-ZB3.0"],
+        model: "D692-ZG",
+        vendor: "HZC Electric",
+        description: "Rotary dimmer with screen",
+        extend: [
+            m.light({ effect: false, configureReporting: true, powerOnBehavior: false }),
+            m.electricityMeter({ voltage: false, current: false, configureReporting: true }),
+        ],
+        meta: {},
+    },
+    {
+        zigbeeModel: ["T000R_ZG"],
+        model: "T000R_ZG",
+        vendor: "HZC Electric",
+        description: "Thermostat",
+        extend: [
+            m.deviceAddCustomCluster("hzcWindow", {
+                name: "hzcWindow",
+                ID: 0xe000,
+                attributes: {
+                    windowCheck: { name: "windowCheck", ID: 0x0000, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN, write: true },
+                    windowStatus: { name: "windowStatus", ID: 0x0001, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN },
+                },
+                commands: {},
+                commandsResponse: {},
+            }),
+            m.deviceAddCustomCluster("hzcValue", {
+                name: "hzcValue",
+                ID: 0xe001,
+                attributes: {
+                    valueSwitch: { name: "valueSwitch", ID: 0x0001, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN, write: true },
+                    controlType: { name: "controlType", ID: 0x0002, type: zigbee_herdsman_1.Zcl.DataType.ENUM8, write: true, max: 0xff },
+                    valueOpening: { name: "valueOpening", ID: 0x0003, type: zigbee_herdsman_1.Zcl.DataType.UINT8, write: true, max: 0xff },
+                    scaleSwitch: { name: "scaleSwitch", ID: 0x0004, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN, write: true },
+                    boostSwitch: { name: "boostSwitch", ID: 0x0005, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN, write: true },
+                    boostCountdown: { name: "boostCountdown", ID: 0x0006, type: zigbee_herdsman_1.Zcl.DataType.UINT8, write: true, max: 0xff },
+                    workMode: { name: "workMode", ID: 0x0007, type: zigbee_herdsman_1.Zcl.DataType.ENUM8, write: true, max: 0xff },
+                },
+                commands: {},
+                commandsResponse: {},
+            }),
+            m.thermostat({
+                localTemperatureCalibration: { values: { min: -9, max: 9, step: 0.5 } },
+                setpoints: { values: { occupiedHeatingSetpoint: { min: 5, max: 40, step: 0.5 } } },
+                systemMode: { values: ["heat", "off"] },
+            }),
+            m.battery(),
+            m.enumLookup({
+                name: "work_mode",
+                cluster: "hzcValue",
+                attribute: "workMode",
+                description: "Work mode",
+                lookup: { manual: 0, program: 1, holiday: 2, comfortable: 3, eco: 4, off: 5 },
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.binary({
+                name: "window_status",
+                cluster: "hzcWindow",
+                attribute: "windowStatus",
+                description: "Indicates if an open window is detected",
+                valueOn: [true, 1],
+                valueOff: [false, 0],
+                access: "STATE_GET",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.binary({
+                name: "window_check",
+                cluster: "hzcWindow",
+                attribute: "windowCheck",
+                description: "Enable open window detection",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.binary({
+                name: "boost_switch",
+                cluster: "hzcValue",
+                attribute: "boostSwitch",
+                description: "Boost",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.numeric({
+                name: "boost_countdown",
+                cluster: "hzcValue",
+                attribute: "boostCountdown",
+                description: "Boost duration",
+                valueMin: 1,
+                valueMax: 90,
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 1 },
+            }),
+            m.binary({
+                name: "value_switch",
+                cluster: "hzcValue",
+                attribute: "valueSwitch",
+                description: "Value switch",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.enumLookup({
+                name: "control_type",
+                cluster: "hzcValue",
+                attribute: "controlType",
+                description: "Control type",
+                lookup: { PDPID: 0, NF: 1 },
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.numeric({
+                name: "value_opening",
+                cluster: "hzcValue",
+                attribute: "valueOpening",
+                description: "Value opening",
+                scale: 10,
+                valueMin: 0,
+                valueMax: 10,
+                reporting: { min: "MIN", max: "1_HOUR", change: 1 },
+            }),
+            m.binary({
+                name: "scale_switch",
+                cluster: "hzcValue",
+                attribute: "scaleSwitch",
+                description: "Scale switch",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.binary({
+                name: "frost",
+                cluster: "hvacThermostat",
+                attribute: { ID: 0x8001, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN },
+                description: "Frost protection",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.numeric({
+                name: "frost_temp",
+                cluster: "hvacThermostat",
+                attribute: { ID: 0x9000, type: zigbee_herdsman_1.Zcl.DataType.UINT8 },
+                description: "Frost protection temperature",
+                unit: "°C",
+                scale: 10,
+                valueMin: 5,
+                valueMax: 10,
+                valueStep: 0.5,
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 1 },
+            }),
+            m.binary({
+                name: "keypad_lockout",
+                cluster: "hvacUserInterfaceCfg",
+                attribute: "keypadLockout",
+                description: "Keypad lockout",
+                valueOn: ["LOCK", 1],
+                valueOff: ["UNLOCK", 0],
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.enumLookup({
+                name: "display_mode",
+                cluster: "hvacUserInterfaceCfg",
+                attribute: { ID: 0x8000, type: zigbee_herdsman_1.Zcl.DataType.ENUM8 },
+                description: "Display orientation",
+                lookup: { forward: 0, reverse: 1 },
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            m.numeric({
+                name: "holiday_time",
+                cluster: "hvacUserInterfaceCfg",
+                attribute: { ID: 0x8002, type: zigbee_herdsman_1.Zcl.DataType.UINT8 },
+                description: "Holiday mode duration",
+                unit: "d",
+                valueMin: 1,
+                valueMax: 99,
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 1 },
+            }),
+            m.binary({
+                name: "auto_time",
+                cluster: "hvacUserInterfaceCfg",
+                attribute: { ID: 0x8004, type: zigbee_herdsman_1.Zcl.DataType.BOOLEAN },
+                description: "Enable automatic time sync",
+                valueOn: ["ON", 1],
+                valueOff: ["OFF", 0],
+                entityCategory: "config",
+                reporting: { min: "MIN", max: "1_HOUR", change: 0 },
+            }),
+            {
+                configure: [
+                    async (device) => {
+                        // Sync device time (local seconds since 1970)
+                        const time = Math.round(Date.now() / 1000) - new Date().getTimezoneOffset() * 60;
+                        await device.getEndpoint(1).write("hvacThermostat", { 32779: { value: time, type: zigbee_herdsman_1.Zcl.DataType.UINT32 } });
+                    },
+                ],
+                isModernExtend: true,
+            },
+        ],
+        meta: { timeout: 30000 },
+    },
+];
+//# sourceMappingURL=hzc_electric.js.map

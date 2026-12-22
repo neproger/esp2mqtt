@@ -1,0 +1,2330 @@
+{
+  "engine": "quickjs-oxide",
+  "mode": "all",
+  "maxConcurrent": 4,
+  "hostDelayMs": 0,
+  "submitted": 36,
+  "submitErrors": 0,
+  "servedHostOps": 140,
+  "elapsedMs": 6344.360419,
+  "startupMs": 1849.410347,
+  "warmupMs": 966.6107910000001,
+  "completed": 38,
+  "failed": 0,
+  "cancelled": 0,
+  "lateResponses": 0,
+  "hostTimeouts": 0,
+  "gcCollections": 5,
+  "gcMaxPauseMs": 93.46638999999999,
+  "heapLiveBytes": 20747035,
+  "rssKb": 9700,
+  "rssBeforeShutdownKb": 39092,
+  "rssPeakKb": 53292,
+  "heapLivePeakBytes": 20747035,
+  "cases": [
+    {
+      "id": 3,
+      "scenarioId": "prepare-ikea-modern-extend",
+      "device": "prepare-ikea-modern-extend",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 0.018466,
+        "evalMs": 0.840516,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 610.809615,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 4,
+      "scenarioId": "prepare-danfoss-thermostat",
+      "device": "prepare-danfoss-thermostat",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 0.013387999999999999,
+        "evalMs": 0.806276,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 609.722654,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 5,
+      "scenarioId": "prepare-tuya-sensor",
+      "device": "prepare-tuya-sensor",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 0.036548000000000004,
+        "evalMs": 605.967804,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 608.371013,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 6,
+      "scenarioId": "fz-ikea-onoff",
+      "device": "fz-ikea-onoff",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": "ON"
+        },
+        "published": [
+          {
+            "state": "ON"
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.13887999999997191,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 0.023005,
+        "evalMs": 1.2170690000000002,
+        "jsExecMs": 0.13887999999997191,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 2.007188,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 7,
+      "scenarioId": "fz-ikea-brightness",
+      "device": "fz-ikea-brightness",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "brightness": 128
+        },
+        "published": [
+          {
+            "brightness": 128
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.1651179999996657,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 0.395251,
+        "evalMs": 1.2891650000000001,
+        "jsExecMs": 0.1651179999996657,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 7.956042,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 8,
+      "scenarioId": "fz-ikea-color-temp",
+      "device": "fz-ikea-color-temp",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "color_temp": 250,
+          "color_mode": "color_temp"
+        },
+        "published": [
+          {
+            "color_temp": 250,
+            "color_mode": "color_temp"
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.5551369999998315,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 2.083053,
+        "evalMs": 1.704575,
+        "jsExecMs": 0.5551369999998315,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 8.000129999999999,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 9,
+      "scenarioId": "fz-ikea-color-xy",
+      "device": "fz-ikea-color-xy",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "color": {
+            "x": 0.3805,
+            "y": 0.9274
+          },
+          "color_mode": "xy"
+        },
+        "published": [
+          {
+            "color": {
+              "x": 0.3805,
+              "y": 0.9274
+            },
+            "color_mode": "xy"
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.4196420000002945,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4.193189,
+        "evalMs": 1.5282239999999998,
+        "jsExecMs": 0.4196420000002945,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 8.034522,
+        "hostCalls": 0,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 10,
+      "scenarioId": "set-ikea-onoff",
+      "device": "set-ikea-onoff",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "state": "ON"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "genOnOff",
+            "command": "on",
+            "payload": {}
+          }
+        ],
+        "converterKey": [
+          "state",
+          "brightness",
+          "brightness_percent",
+          "on_time",
+          "off_wait_time"
+        ],
+        "converterMs": 7.133685000000241,
+        "hostMs": 0.1275700000001052,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.0419329999999718,
+          "boundaryMs": 0.08563700000013341,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 6.195068,
+        "evalMs": 1.6070119999999999,
+        "jsExecMs": 7.133685000000241,
+        "promiseSchedMs": 0.504201,
+        "hostWaitMs": 6.490372000000001,
+        "totalMs": 16.039422000000002,
+        "hostCalls": 1,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 11,
+      "scenarioId": "set-ikea-brightness",
+      "device": "set-ikea-brightness",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "brightness": 128,
+            "state": "ON"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "genLevelCtrl",
+            "command": "moveToLevelWithOnOff",
+            "payload": {
+              "level": 128,
+              "transtime": 0,
+              "optionsMask": 0,
+              "optionsOverride": 0
+            }
+          }
+        ],
+        "converterKey": [
+          "state",
+          "brightness",
+          "brightness_percent",
+          "on_time",
+          "off_wait_time"
+        ],
+        "converterMs": 5.636545000000069,
+        "hostMs": 0.1344179999998687,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.04908899999986715,
+          "boundaryMs": 0.08532900000000154,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 8.057605,
+        "evalMs": 1.751817,
+        "jsExecMs": 5.636545000000069,
+        "promiseSchedMs": 0.497431,
+        "hostWaitMs": 4.974613,
+        "totalMs": 16.091589,
+        "hostCalls": 1,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 12,
+      "scenarioId": "set-ikea-color-temp",
+      "device": "set-ikea-color-temp",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "color_mode": "color_temp",
+            "color_temp": 250
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "lightingColorCtrl",
+            "command": "moveToColorTemp",
+            "payload": {
+              "colortemp": 250,
+              "transtime": 0,
+              "optionsMask": 0,
+              "optionsOverride": 0
+            }
+          }
+        ],
+        "converterKey": [
+          "color_temp",
+          "color_temp_percent"
+        ],
+        "converterMs": 4.020686000000069,
+        "hostMs": 0.39125099999978374,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.05786099999977523,
+          "boundaryMs": 0.3333900000000085,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 9.928913,
+        "evalMs": 2.537858,
+        "jsExecMs": 4.020686000000069,
+        "promiseSchedMs": 0.730334,
+        "hostWaitMs": 2.83193,
+        "totalMs": 16.114979,
+        "hostCalls": 1,
+        "gcCollections": 3,
+        "gcMaxPauseMs": 11.508842999999999,
+        "heapLiveBytes": 5634519
+      }
+    },
+    {
+      "id": 13,
+      "scenarioId": "get-ikea-onoff",
+      "device": "get-ikea-onoff",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "genOnOff",
+            "attributes": [
+              "onOff"
+            ]
+          }
+        ],
+        "converterKey": [
+          "state",
+          "brightness",
+          "brightness_percent",
+          "on_time",
+          "off_wait_time"
+        ],
+        "converterMs": 1207.7184890000003,
+        "hostMs": 0.15234600000007958,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.05632200000013654,
+          "boundaryMs": 0.09602399999994304,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 12.590571,
+        "evalMs": 1.51699,
+        "jsExecMs": 1207.7184890000003,
+        "promiseSchedMs": 0.38194,
+        "hostWaitMs": 1207.415414,
+        "totalMs": 1222.480442,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 14,
+      "scenarioId": "set-ikea-brightness-host-delay",
+      "device": "set-ikea-brightness-host-delay",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "brightness": 128,
+            "state": "ON"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "genLevelCtrl",
+            "command": "moveToLevelWithOnOff",
+            "payload": {
+              "level": 128,
+              "transtime": 0,
+              "optionsMask": 0,
+              "optionsOverride": 0
+            }
+          }
+        ],
+        "converterKey": [
+          "state",
+          "brightness",
+          "brightness_percent",
+          "on_time",
+          "off_wait_time"
+        ],
+        "converterMs": 1204.603258,
+        "hostMs": 0.130724999999984,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.05632200000013654,
+          "boundaryMs": 0.07440299999984745,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 16.140677999999998,
+        "evalMs": 1.934862,
+        "jsExecMs": 1204.603258,
+        "promiseSchedMs": 0.500046,
+        "hostWaitMs": 1203.802369,
+        "totalMs": 1222.512912,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 15,
+      "scenarioId": "fz-lumi-occupancy",
+      "device": "fz-lumi-occupancy",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "occupancy": true
+        },
+        "published": [
+          {
+            "occupancy": true
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.35408800000004703,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 18.207804,
+        "evalMs": 1201.043917,
+        "jsExecMs": 0.35408800000004703,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 1222.387727,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 16,
+      "scenarioId": "fz-lumi-occupancy-clear",
+      "device": "fz-lumi-occupancy-clear",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0.10771899999963352,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1219.652513,
+        "evalMs": 1.31471,
+        "jsExecMs": 0.10771899999963352,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 1222.4368160000001,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 17,
+      "scenarioId": "fz-l101-thermostat",
+      "device": "fz-l101-thermostat",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "local_temperature_l1": 21.5,
+          "occupied_heating_setpoint_l1": 20
+        },
+        "published": [
+          {
+            "local_temperature_l1": 21.5,
+            "occupied_heating_setpoint_l1": 20
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.3134620000000723,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1222.5286079999998,
+        "evalMs": 117.54395199999999,
+        "jsExecMs": 0.3134620000000723,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 1345.7434990000002,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 18,
+      "scenarioId": "set-l101-setpoint",
+      "device": "set-l101-setpoint",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "occupied_heating_setpoint": 21.5
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "write",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": {
+              "occupiedHeatingSetpoint": 2150
+            }
+          }
+        ],
+        "converterKey": [
+          "occupied_heating_setpoint"
+        ],
+        "converterMs": 3.5888090000003103,
+        "hostMs": 0.1201840000003358,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.04347199999983786,
+          "boundaryMs": 0.07671200000049794,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1340.621234,
+        "evalMs": 1.335253,
+        "jsExecMs": 3.5888090000003103,
+        "promiseSchedMs": 0.277453,
+        "hostWaitMs": 3.25265,
+        "totalMs": 1347.51132,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 19,
+      "scenarioId": "get-l101-sensor-type",
+      "device": "get-l101-sensor-type",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              30464
+            ]
+          }
+        ],
+        "converterKey": [
+          "sensor_type",
+          "target_temp_first",
+          "min_setpoint_deadband"
+        ],
+        "converterMs": 2.4147510000002512,
+        "hostMs": 0.11887500000011642,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.04224100000010367,
+          "boundaryMs": 0.07663400000001275,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1342.067821,
+        "evalMs": 1.3206330000000002,
+        "jsExecMs": 2.4147510000002512,
+        "promiseSchedMs": 0.230826,
+        "hostWaitMs": 2.199543,
+        "totalMs": 1347.534864,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 20,
+      "scenarioId": "fz-tuya-dp-temperature",
+      "device": "fz-tuya-dp-temperature",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "temperature": 21.5
+        },
+        "published": [
+          {
+            "temperature": 21.5
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.23144100000035903,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1343.497252,
+        "evalMs": 1.171597,
+        "jsExecMs": 0.23144100000035903,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 1347.431685,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 21,
+      "scenarioId": "fz-tuya-dp-multi",
+      "device": "fz-tuya-dp-multi",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "temperature": 22,
+          "humidity": 44,
+          "battery": 88
+        },
+        "published": [
+          {
+            "temperature": 22,
+            "humidity": 44,
+            "battery": 88
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.27737600000000384,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1347.5585620000002,
+        "evalMs": 1.200912,
+        "jsExecMs": 0.27737600000000384,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4281.000236,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 22,
+      "scenarioId": "set-tuya-temperature-unit",
+      "device": "set-tuya-temperature-unit",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "temperature_unit": "fahrenheit"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "manuSpecificTuya",
+            "command": "dataRequest",
+            "payload": {
+              "seq": 1,
+              "dpValues": [
+                {
+                  "dp": 9,
+                  "datatype": 2,
+                  "data": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 1
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "converterMs": 2927.231986,
+        "hostMs": 0.18173699999988455,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.08717500000011569,
+          "boundaryMs": 0.09456199999976889,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1349.334386,
+        "evalMs": 3.702222,
+        "jsExecMs": 2927.231986,
+        "promiseSchedMs": 0.543134,
+        "hostWaitMs": 2926.36785,
+        "totalMs": 4281.078871,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 23,
+      "scenarioId": "fz-ts0002-ep2-onoff",
+      "device": "fz-ts0002-ep2-onoff",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state_l2": "ON"
+        },
+        "published": [
+          {
+            "state_l2": "ON"
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.22951799999918876,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 1353.81026,
+        "evalMs": 2923.782365,
+        "jsExecMs": 0.22951799999918876,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4281.0434,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 24,
+      "scenarioId": "set-ts0002-ep2-onoff",
+      "device": "set-ts0002-ep2-onoff",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "state": "ON"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 2,
+            "cluster": "genOnOff",
+            "command": "on",
+            "payload": {}
+          }
+        ],
+        "converterKey": [
+          "state",
+          "on_time",
+          "off_wait_time"
+        ],
+        "converterMs": 1.1962960000000749,
+        "hostMs": 0.14711399999941932,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.0582460000005085,
+          "boundaryMs": 0.08886799999891082,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4278.0487379999995,
+        "evalMs": 1.899931,
+        "jsExecMs": 1.1962960000000749,
+        "promiseSchedMs": 0.32792699999999997,
+        "hostWaitMs": 0.6954790000000001,
+        "totalMs": 4281.098106,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 25,
+      "scenarioId": "fz-danfoss-temperature",
+      "device": "fz-danfoss-temperature",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "local_temperature": 21,
+          "occupied_heating_setpoint": 20,
+          "occupied_heating_setpoint_scheduled": 20
+        },
+        "published": [
+          {
+            "local_temperature": 21,
+            "occupied_heating_setpoint": 20,
+            "occupied_heating_setpoint_scheduled": 20
+          }
+        ],
+        "calls": [],
+        "converterMs": 2.2070069999990665,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4281.165585,
+        "evalMs": 2.0859759999999996,
+        "jsExecMs": 2.2070069999990665,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4296.460824000001,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 26,
+      "scenarioId": "get-danfoss-schedule",
+      "device": "get-danfoss-schedule",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "command": "getWeeklySchedule",
+            "payload": {
+              "daystoreturn": 255,
+              "modetoreturn": 3
+            }
+          }
+        ],
+        "converterKey": [
+          "weekly_schedule"
+        ],
+        "converterMs": 3.901502000000619,
+        "hostMs": 0.1227230000004056,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.043857000000571134,
+          "boundaryMs": 0.07886599999983446,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4287.312025,
+        "evalMs": 2.027346,
+        "jsExecMs": 3.901502000000619,
+        "promiseSchedMs": 0.387173,
+        "hostWaitMs": 3.570728,
+        "totalMs": 4296.540843,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 27,
+      "scenarioId": "configure-l101z",
+      "device": "configure-l101z",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "bind",
+            "endpoint": 2,
+            "cluster": "msTemperatureMeasurement",
+            "target": 1
+          },
+          {
+            "op": "bind",
+            "endpoint": 2,
+            "cluster": "msRelativeHumidity",
+            "target": 1
+          },
+          {
+            "op": "read",
+            "endpoint": 2,
+            "cluster": "msRelativeHumidity",
+            "attributes": [
+              "measuredValue"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 2,
+            "cluster": "msTemperatureMeasurement",
+            "attributes": [
+              "measuredValue"
+            ]
+          },
+          {
+            "op": "bind",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "localTemp",
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 10
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "localTemp",
+                "minimumReportInterval": 60,
+                "maximumReportInterval": 120,
+                "reportableChange": 50
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "occupiedHeatingSetpoint",
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 10
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "occupiedHeatingSetpoint",
+                "minimumReportInterval": 1,
+                "maximumReportInterval": 120,
+                "reportableChange": 50
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "systemMode",
+                "minimumReportInterval": 10,
+                "maximumReportInterval": 3600,
+                "reportableChange": null
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "systemMode",
+                "minimumReportInterval": 1,
+                "maximumReportInterval": 120,
+                "reportableChange": 1
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "runningMode",
+                "minimumReportInterval": 10,
+                "maximumReportInterval": 3600,
+                "reportableChange": null
+              }
+            ]
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "attribute": "runningMode",
+                "minimumReportInterval": 1,
+                "maximumReportInterval": 120,
+                "reportableChange": 1
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "localTemp",
+              "occupiedHeatingSetpoint",
+              "systemMode",
+              "runningMode"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 3,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              30464,
+              30465
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacUserInterfaceCfg",
+            "attributes": [
+              "keypadLockout"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacUserInterfaceCfg",
+            "attributes": [
+              30464,
+              30465
+            ]
+          }
+        ],
+        "converterMs": 107.51093499999934,
+        "hostMs": 3.175937999998496,
+        "hostCalls": 17,
+        "perf": {
+          "serializeMs": 1.99164699999983,
+          "boundaryMs": 1.184290999998666,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 17,
+          "getEndpoint": 4
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4289.538422,
+        "evalMs": 1.7685909999999998,
+        "jsExecMs": 107.51093499999934,
+        "promiseSchedMs": 7.141379999999999,
+        "hostWaitMs": 101.70812099999998,
+        "totalMs": 4401.943182,
+        "hostCalls": 17,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 28,
+      "scenarioId": "configure-danfoss",
+      "device": "configure-danfoss",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "haDiagnostic",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "haDiagnostic",
+            "items": [
+              {
+                "attribute": "danfossSystemStatusCode",
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 1
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "haDiagnostic",
+            "attributes": [
+              "danfossSystemStatusCode"
+            ]
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "hvacThermostat"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "hvacUserInterfaceCfg"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "haDiagnostic"
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 10,
+                "attribute": "localTemp"
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "localTemp"
+            ]
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 10,
+                "attribute": "occupiedHeatingSetpoint"
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "occupiedHeatingSetpoint"
+            ]
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 0,
+                "attribute": "systemMode"
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "systemMode"
+            ]
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "items": [
+              {
+                "minimumReportInterval": 0,
+                "maximumReportInterval": 3600,
+                "reportableChange": 0,
+                "attribute": "pIHeatingDemand"
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "pIHeatingDemand"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "maxHeatSetpointLimit"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "minHeatSetpointLimit"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "programingOperMode"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "systemMode"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacUserInterfaceCfg",
+            "attributes": [
+              "keypadLockout"
+            ]
+          },
+          {
+            "op": "write",
+            "endpoint": 1,
+            "cluster": "genTime",
+            "attributes": {
+              "time": 848491200,
+              "timeStatus": 2,
+              "timeZone": 0,
+              "dstStart": 4294967295,
+              "dstEnd": 4294967295,
+              "dstShift": 0
+            }
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "absMaxHeatSetpointLimit"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "absMinHeatSetpointLimit"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossHeatingSystemMode"
+            ]
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "genPowerCfg",
+            "target": 1
+          },
+          {
+            "op": "configureReporting",
+            "endpoint": 1,
+            "cluster": "genPowerCfg",
+            "items": [
+              {
+                "minimumReportInterval": 3600,
+                "maximumReportInterval": 65000,
+                "reportableChange": 10,
+                "attribute": "batteryPercentageRemaining"
+              }
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "genPowerCfg",
+            "attributes": [
+              "batteryPercentageRemaining"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacUserInterfaceCfg",
+            "attributes": [
+              "keypadLockout"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossMountedModeActive"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossMountedModeControl"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossThermostatOrientation"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacUserInterfaceCfg",
+            "attributes": [
+              "danfossViewingDirection"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossHeatAvailable"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossHeatRequired"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossExternalMeasuredRoomSensor"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossRadiatorCovered"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossWindowOpenFeatureEnable"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossWindowOpenInternal"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossWindowOpenExternal"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossDayOfWeek"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossAlgorithmScaleFactor"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossLoadBalancingEnable"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossLoadRoomMean"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossLoadEstimate"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossPreheatStatus"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossPreheatTime"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossAdaptionRunStatus"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossAdaptionRunSettings"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossAdaptionRunControl"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "danfossRegulationSetpointOffset"
+            ]
+          }
+        ],
+        "converterMs": 141.4706300000007,
+        "hostMs": 11.141057000004366,
+        "hostCalls": 51,
+        "perf": {
+          "serializeMs": 4.54534700000022,
+          "boundaryMs": 6.595710000004146,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 51,
+          "getEndpoint": 3,
+          "addCustomCluster": 3,
+          "getInputClusters": 37
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4291.441584,
+        "evalMs": 1.334098,
+        "jsExecMs": 141.4706300000007,
+        "promiseSchedMs": 36.08844599999999,
+        "hostWaitMs": 113.71146999999999,
+        "totalMs": 4435.929728,
+        "hostCalls": 51,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 29,
+      "scenarioId": "onEvent-daewoo-start",
+      "device": "onEvent-daewoo-start",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "addCustomCluster",
+            "name": "genBasic"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "genGroups"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "genOnOff"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "genLevelCtrl"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "manuSpecificTuya2"
+          },
+          {
+            "op": "addCustomCluster",
+            "name": "manuSpecificTuya3"
+          }
+        ],
+        "converterMs": 0.5159739999990052,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1,
+          "addCustomCluster": 6
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4296.569312,
+        "evalMs": 19.323311,
+        "jsExecMs": 0.5159739999990052,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4325.825382999999,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 30,
+      "scenarioId": "onEvent-daewoo-announce",
+      "device": "onEvent-daewoo-announce",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "command",
+            "endpoint": 1,
+            "cluster": "manuSpecificTuya",
+            "command": "dataRequest",
+            "payload": {
+              "seq": 1,
+              "dpValues": [
+                {
+                  "dp": 101,
+                  "datatype": 1,
+                  "data": {
+                    "0": 1
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "converterMs": 3.962209000000257,
+        "hostMs": 0.21759300000030635,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.07363399999940157,
+          "boundaryMs": 0.14395900000090478,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 2
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4316.742524,
+        "evalMs": 3.228028,
+        "jsExecMs": 3.962209000000257,
+        "promiseSchedMs": 0.45996,
+        "hostWaitMs": 3.168552,
+        "totalMs": 4325.878242,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 31,
+      "scenarioId": "prepare-external-l101",
+      "device": "prepare-external-l101",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4325.905864,
+        "evalMs": 62.64916399999999,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4401.742747,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 32,
+      "scenarioId": "fz-external-l101-temp",
+      "device": "fz-external-l101-temp",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "local_temperature": 21.5,
+          "occupied_heating_setpoint": 20
+        },
+        "published": [
+          {
+            "local_temperature": 21.5,
+            "occupied_heating_setpoint": 20
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.2785299999986819,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4388.892573,
+        "evalMs": 1.352488,
+        "jsExecMs": 0.2785299999986819,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4401.810763,
+        "hostCalls": 0,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 33,
+      "scenarioId": "set-external-l101-mode",
+      "device": "set-external-l101-mode",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "state": {
+            "system_mode": "heat"
+          }
+        },
+        "published": [],
+        "calls": [
+          {
+            "op": "write",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": {
+              "systemMode": 4
+            }
+          }
+        ],
+        "converterKey": [
+          "system_mode"
+        ],
+        "converterMs": 6.997728000000279,
+        "hostMs": 0.11179600000014034,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.03500800000074378,
+          "boundaryMs": 0.07678799999939656,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4401.940872,
+        "evalMs": 2.042196,
+        "jsExecMs": 6.997728000000279,
+        "promiseSchedMs": 1.0902690000000002,
+        "hostWaitMs": 6.649643,
+        "totalMs": 4435.734294999999,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 34,
+      "scenarioId": "get-external-l101-sensor",
+      "device": "get-external-l101-sensor",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              65280
+            ]
+          }
+        ],
+        "converterKey": [
+          "sensor_type"
+        ],
+        "converterMs": 6.6224819999997635,
+        "hostMs": 0.12464699999964068,
+        "hostCalls": 1,
+        "perf": {
+          "serializeMs": 0.04493499999989581,
+          "boundaryMs": 0.07971199999974488,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 1,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4404.146186,
+        "evalMs": 1.276085,
+        "jsExecMs": 6.6224819999997635,
+        "promiseSchedMs": 0.43210699999999996,
+        "hostWaitMs": 6.3911940000000005,
+        "totalMs": 4435.776151,
+        "hostCalls": 1,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 35,
+      "scenarioId": "configure-external-l101",
+      "device": "configure-external-l101",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "target": 1
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "haElectricalMeasurement",
+            "target": 1
+          },
+          {
+            "op": "bind",
+            "endpoint": 1,
+            "cluster": "seMetering",
+            "target": 1
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              "localTemp",
+              "occupiedHeatingSetpoint",
+              "systemMode",
+              "runningState"
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "hvacThermostat",
+            "attributes": [
+              65280,
+              65281,
+              65282,
+              65285
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "haElectricalMeasurement",
+            "attributes": [
+              1288,
+              1295,
+              2048
+            ]
+          },
+          {
+            "op": "read",
+            "endpoint": 1,
+            "cluster": "seMetering",
+            "attributes": [
+              "currentSummDelivered"
+            ]
+          }
+        ],
+        "converterMs": 11.803608000000168,
+        "hostMs": 0.7875800000010713,
+        "hostCalls": 7,
+        "perf": {
+          "serializeMs": 0.31984900000225025,
+          "boundaryMs": 0.46773099999882106,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 7,
+          "getEndpoint": 3
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4405.532682999999,
+        "evalMs": 1.19922,
+        "jsExecMs": 11.803608000000168,
+        "promiseSchedMs": 2.6253420000000003,
+        "hostWaitMs": 10.211829,
+        "totalMs": 4435.8087749999995,
+        "hostCalls": 7,
+        "gcCollections": 4,
+        "gcMaxPauseMs": 33.953308,
+        "heapLiveBytes": 11295318
+      }
+    },
+    {
+      "id": 36,
+      "scenarioId": "prepare-heavy-yokis-81-extends",
+      "device": "prepare-heavy-yokis-81-extends",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4435.851323999999,
+        "evalMs": 318.194735,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4764.936211,
+        "hostCalls": 0,
+        "gcCollections": 5,
+        "gcMaxPauseMs": 93.46638999999999,
+        "heapLiveBytes": 20747035
+      }
+    },
+    {
+      "id": 37,
+      "scenarioId": "prepare-heavy-icon2-thermostat",
+      "device": "prepare-heavy-icon2-thermostat",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": null,
+        "published": [],
+        "calls": [],
+        "converterMs": 0,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4754.313741,
+        "evalMs": 3.498094,
+        "jsExecMs": 0.0,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4764.970603,
+        "hostCalls": 0,
+        "gcCollections": 5,
+        "gcMaxPauseMs": 93.46638999999999,
+        "heapLiveBytes": 20747035
+      }
+    },
+    {
+      "id": 38,
+      "scenarioId": "fz-tuya-m9pro-multi-dp",
+      "device": "fz-tuya-m9pro-multi-dp",
+      "state": "Completed",
+      "error": null,
+      "result": {
+        "result": {
+          "action": "scene_2",
+          "mode_l1": "curtain",
+          "mode_l3": "curtain"
+        },
+        "published": [
+          {
+            "action": "scene_2",
+            "mode_l1": "curtain",
+            "mode_l3": "curtain"
+          }
+        ],
+        "calls": [],
+        "converterMs": 0.4106400000009671,
+        "hostMs": 0,
+        "hostCalls": 0,
+        "perf": {
+          "serializeMs": 0,
+          "boundaryMs": 0,
+          "resumeMs": 0,
+          "mockMs": 0,
+          "hostCalls": 0,
+          "getEndpoint": 1
+        }
+      },
+      "metrics": {
+        "queueWaitMs": 4758.080286,
+        "evalMs": 6.047801000000001,
+        "jsExecMs": 0.4106400000009671,
+        "promiseSchedMs": 0.0,
+        "hostWaitMs": 0.0,
+        "totalMs": 4764.98076,
+        "hostCalls": 0,
+        "gcCollections": 5,
+        "gcMaxPauseMs": 93.46638999999999,
+        "heapLiveBytes": 20747035
+      }
+    }
+  ]
+}

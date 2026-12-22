@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "package-load",
+    "kind": "package",
+    "stats": {
+      "count": 1,
+      "meanMs": 2720.4185580000003,
+      "p50Ms": 2720.4185580000003,
+      "p95Ms": 2720.4185580000003,
+      "p99Ms": 2720.4185580000003,
+      "minMs": 2720.4185580000003,
+      "maxMs": 2720.4185580000003,
+      "totalMs": 2720.4185580000003,
+      "opsPerSecond": 0.3675904934037727
+    },
+    "cpu": null,
+    "memory": {
+      "rssBefore": null,
+      "rssAfter": 52436992,
+      "maxRssBytes": 53039104,
+      "rssDelta": null
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 2720.4185580000003,
+      "measured": false,
+      "note": "cold package load"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false
+  },
+  {
+    "id": "prepare-ikea-modern-extend",
+    "kind": "prepare",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.8100337799999033,
+      "p50Ms": 0.15134599999964848,
+      "p95Ms": 0.6730900000002293,
+      "p99Ms": 1.2545430000000124,
+      "minMs": 0.09917899999982183,
+      "maxMs": 60.94046299999991,
+      "totalMs": 81.00337799999033,
+      "opsPerSecond": 1234.5164173278297
+    },
+    "cpu": {
+      "userMs": 66.242,
+      "systemMs": 0.047,
+      "totalMs": 66.289
+    },
+    "memory": {
+      "rssBefore": 54882304,
+      "rssAfter": 53846016,
+      "maxRssBytes": 54882304,
+      "rssDelta": -1036288
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 60.94046299999991,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 68.50565199999983
+    }
+  },
+  {
+    "id": "prepare-danfoss-thermostat",
+    "kind": "prepare",
+    "stats": {
+      "count": 50,
+      "meanMs": 1.65505309999995,
+      "p50Ms": 0.4616539999997258,
+      "p95Ms": 2.5997999999999593,
+      "p99Ms": 53.434212000000116,
+      "minMs": 0.31954099999984464,
+      "maxMs": 53.434212000000116,
+      "totalMs": 82.7526549999975,
+      "opsPerSecond": 604.2102214122497
+    },
+    "cpu": {
+      "userMs": 28.198,
+      "systemMs": 0.176,
+      "totalMs": 28.374
+    },
+    "memory": {
+      "rssBefore": 54067200,
+      "rssAfter": 54329344,
+      "maxRssBytes": 54882304,
+      "rssDelta": 262144
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 53.434212000000116,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "danfoss.js",
+      "index": 1,
+      "source": "package",
+      "model": "014G2461",
+      "vendor": "Danfoss",
+      "loadMs": 156.42721099999926,
+      "prepareMs": 1.4775980000003983
+    }
+  },
+  {
+    "id": "prepare-tuya-sensor",
+    "kind": "prepare",
+    "stats": {
+      "count": 50,
+      "meanMs": 0.3591985599999862,
+      "p50Ms": 0.2748380000002726,
+      "p95Ms": 0.5478290000000925,
+      "p99Ms": 3.815179000000171,
+      "minMs": 0.14041999999972177,
+      "maxMs": 3.815179000000171,
+      "totalMs": 17.95992799999931,
+      "opsPerSecond": 2783.9755259598996
+    },
+    "cpu": {
+      "userMs": 21.563,
+      "systemMs": 0.397,
+      "totalMs": 21.96
+    },
+    "memory": {
+      "rssBefore": 55050240,
+      "rssAfter": 55050240,
+      "maxRssBytes": 56832000,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 3.815179000000171,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "avatto.js",
+      "index": 0,
+      "source": "package",
+      "model": "ZWSH16",
+      "vendor": "AVATTO",
+      "loadMs": 207.49491100000068,
+      "prepareMs": 3.148628999999346
+    }
+  },
+  {
+    "id": "fz-ikea-onoff",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.7352197699999943,
+      "p50Ms": 0.4972010000001319,
+      "p95Ms": 1.482984000000215,
+      "p99Ms": 6.137372000000141,
+      "minMs": 0.29299600000013015,
+      "maxMs": 7.052061000000322,
+      "totalMs": 73.52197699999942,
+      "opsPerSecond": 1360.1375273137824
+    },
+    "cpu": {
+      "userMs": 56.269,
+      "systemMs": 7.947,
+      "totalMs": 64.216
+    },
+    "memory": {
+      "rssBefore": 55050240,
+      "rssAfter": 55050240,
+      "maxRssBytes": 56832000,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 7.052061000000322,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.3186180000002423
+    }
+  },
+  {
+    "id": "fz-ikea-brightness",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.5595776700000806,
+      "p50Ms": 0.4924300000002404,
+      "p95Ms": 0.9423890000007304,
+      "p99Ms": 2.934806999999637,
+      "minMs": 0.28784100000029866,
+      "maxMs": 6.443602999999712,
+      "totalMs": 55.95776700000806,
+      "opsPerSecond": 1787.0620176817563
+    },
+    "cpu": {
+      "userMs": 52.489,
+      "systemMs": 2.029,
+      "totalMs": 54.518
+    },
+    "memory": {
+      "rssBefore": 55181312,
+      "rssAfter": 55177216,
+      "maxRssBytes": 56832000,
+      "rssDelta": -4096
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 6.443602999999712,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.3069230000000971
+    }
+  },
+  {
+    "id": "fz-ikea-color-temp",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.7905935099999715,
+      "p50Ms": 0.7037899999995716,
+      "p95Ms": 1.242232000000513,
+      "p99Ms": 2.1906989999997677,
+      "minMs": 0.6544700000004013,
+      "maxMs": 2.69466999999986,
+      "totalMs": 79.05935099999715,
+      "opsPerSecond": 1264.8725133096982
+    },
+    "cpu": {
+      "userMs": 78.128,
+      "systemMs": 0.324,
+      "totalMs": 78.452
+    },
+    "memory": {
+      "rssBefore": 55177216,
+      "rssAfter": 55177216,
+      "maxRssBytes": 56832000,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 2.69466999999986,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 1.5850869999994757
+    }
+  },
+  {
+    "id": "fz-ikea-color-xy",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.4445607799999562,
+      "p50Ms": 0.6580869999997958,
+      "p95Ms": 1.9105520000002798,
+      "p99Ms": 6.523699999999735,
+      "minMs": 0.5315930000006119,
+      "maxMs": 53.63626199999999,
+      "totalMs": 144.4560779999956,
+      "opsPerSecond": 692.2519383365997
+    },
+    "cpu": {
+      "userMs": 126.77,
+      "systemMs": 10.1,
+      "totalMs": 136.87
+    },
+    "memory": {
+      "rssBefore": 55177216,
+      "rssAfter": 55308288,
+      "maxRssBytes": 56832000,
+      "rssDelta": 131072
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 53.63626199999999,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.25983400000041
+    }
+  },
+  {
+    "id": "set-ikea-onoff",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.9056752899999719,
+      "p50Ms": 0.7658830000000307,
+      "p95Ms": 1.2329220000001442,
+      "p99Ms": 2.205471999999645,
+      "minMs": 0.6885560000000623,
+      "maxMs": 4.8958330000004935,
+      "totalMs": 90.5675289999972,
+      "opsPerSecond": 1104.1484857117289
+    },
+    "cpu": {
+      "userMs": 87.828,
+      "systemMs": 0.476,
+      "totalMs": 88.304
+    },
+    "memory": {
+      "rssBefore": 55308288,
+      "rssAfter": 55308288,
+      "maxRssBytes": 56832000,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 4.8958330000004935,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.23436600000059116
+    }
+  },
+  {
+    "id": "set-ikea-brightness",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.2518867300000784,
+      "p50Ms": 0.8414400000001478,
+      "p95Ms": 1.7138110000005327,
+      "p99Ms": 4.827740000000631,
+      "minMs": 0.567218000000139,
+      "maxMs": 20.950748000000203,
+      "totalMs": 125.18867300000784,
+      "opsPerSecond": 798.7943126451523
+    },
+    "cpu": {
+      "userMs": 100.511,
+      "systemMs": 0.357,
+      "totalMs": 100.868
+    },
+    "memory": {
+      "rssBefore": 55308288,
+      "rssAfter": 55570432,
+      "maxRssBytes": 56832000,
+      "rssDelta": 262144
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 20.950748000000203,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.26360399999975925
+    }
+  },
+  {
+    "id": "set-ikea-color-temp",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.5264726699999664,
+      "p50Ms": 0.8427479999991192,
+      "p95Ms": 5.744506000000001,
+      "p99Ms": 10.193534999999429,
+      "minMs": 0.5768359999992754,
+      "maxMs": 13.23521400000027,
+      "totalMs": 152.64726699999665,
+      "opsPerSecond": 655.1050796081544
+    },
+    "cpu": {
+      "userMs": 131.221,
+      "systemMs": 0.315,
+      "totalMs": 131.536
+    },
+    "memory": {
+      "rssBefore": 55570432,
+      "rssAfter": 55619584,
+      "maxRssBytes": 56832000,
+      "rssDelta": 49152
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 13.23521400000027,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.20420500000000175
+    }
+  },
+  {
+    "id": "get-ikea-onoff",
+    "kind": "get",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.3381186799999159,
+      "p50Ms": 0.3044610000006287,
+      "p95Ms": 0.6017649999994319,
+      "p99Ms": 0.8446720000001733,
+      "minMs": 0.15726999999969848,
+      "maxMs": 0.8788329999997586,
+      "totalMs": 33.81186799999159,
+      "opsPerSecond": 2957.541417114987
+    },
+    "cpu": {
+      "userMs": 45.953,
+      "systemMs": 0.02,
+      "totalMs": 45.973
+    },
+    "memory": {
+      "rssBefore": 55619584,
+      "rssAfter": 55881728,
+      "maxRssBytes": 56832000,
+      "rssDelta": 262144
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 0.8788329999997586,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.2566020000003846
+    }
+  },
+  {
+    "id": "set-ikea-brightness-host-delay",
+    "kind": "set",
+    "stats": {
+      "count": 20,
+      "meanMs": 6.727218950000042,
+      "p50Ms": 4.282603000000563,
+      "p95Ms": 20.468090000000302,
+      "p99Ms": 22.55722500000047,
+      "minMs": 2.303957000000082,
+      "maxMs": 22.55722500000047,
+      "totalMs": 134.54437900000084,
+      "opsPerSecond": 148.64983694339156
+    },
+    "cpu": {
+      "userMs": 32.193,
+      "systemMs": 7.479,
+      "totalMs": 39.672
+    },
+    "memory": {
+      "rssBefore": 55513088,
+      "rssAfter": 55513088,
+      "maxRssBytes": 56832000,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 22.55722500000047,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 105.22585900000013,
+    "stateDrift": false,
+    "definition": {
+      "file": "ikea.js",
+      "index": 0,
+      "source": "package",
+      "model": "LED1545G12",
+      "vendor": "IKEA",
+      "loadMs": 494.0103200000003,
+      "prepareMs": 0.2489850000001752
+    }
+  },
+  {
+    "id": "fz-lumi-occupancy",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.6962716199999704,
+      "p50Ms": 0.6384669999997641,
+      "p95Ms": 1.052491999999802,
+      "p99Ms": 1.360185000000456,
+      "minMs": 0.39817500000026484,
+      "maxMs": 6.829928999999538,
+      "totalMs": 69.62716199999704,
+      "opsPerSecond": 1436.221111525474
+    },
+    "cpu": {
+      "userMs": 69.618,
+      "systemMs": 0.442,
+      "totalMs": 70.06
+    },
+    "memory": {
+      "rssBefore": 57430016,
+      "rssAfter": 57692160,
+      "maxRssBytes": 60342272,
+      "rssDelta": 262144
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 6.829928999999538,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lumi.js",
+      "index": 59,
+      "source": "package",
+      "model": "RTCGQ01LM",
+      "vendor": "Xiaomi",
+      "loadMs": 797.8602690000007,
+      "prepareMs": 0.7541110000001936
+    }
+  },
+  {
+    "id": "fz-lumi-occupancy-clear",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.45638346999998247,
+      "p50Ms": 0.33869899999990594,
+      "p95Ms": 0.6689360000000306,
+      "p99Ms": 2.2449429999996937,
+      "minMs": 0.23413499999969645,
+      "maxMs": 6.594485999999961,
+      "totalMs": 45.63834699999825,
+      "opsPerSecond": 2191.139832474735
+    },
+    "cpu": {
+      "userMs": 40.175,
+      "systemMs": 0,
+      "totalMs": 40.175
+    },
+    "memory": {
+      "rssBefore": 57692160,
+      "rssAfter": 57692160,
+      "maxRssBytes": 60342272,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 6.594485999999961,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lumi.js",
+      "index": 59,
+      "source": "package",
+      "model": "RTCGQ01LM",
+      "vendor": "Xiaomi",
+      "loadMs": 797.8602690000007,
+      "prepareMs": 0.1502680000003238
+    }
+  },
+  {
+    "id": "fz-l101-thermostat",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.8985312400000476,
+      "p50Ms": 0.5648330000003625,
+      "p95Ms": 2.7833840000002965,
+      "p99Ms": 6.062431000000288,
+      "minMs": 0.33892999999989115,
+      "maxMs": 6.596025000000736,
+      "totalMs": 89.85312400000475,
+      "opsPerSecond": 1112.9273590976616
+    },
+    "cpu": {
+      "userMs": 74.118,
+      "systemMs": 9.387,
+      "totalMs": 83.505
+    },
+    "memory": {
+      "rssBefore": 58040320,
+      "rssAfter": 58302464,
+      "maxRssBytes": 60342272,
+      "rssDelta": 262144
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 6.596025000000736,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lytko.js",
+      "index": 0,
+      "source": "package",
+      "model": "L101Z-SBI",
+      "vendor": "Lytko",
+      "loadMs": 102.89697499999966,
+      "prepareMs": 3.4243900000001304
+    }
+  },
+  {
+    "id": "set-l101-setpoint",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.4159611600000426,
+      "p50Ms": 0.3937900000000809,
+      "p95Ms": 0.9056099999997969,
+      "p99Ms": 0.9671629999993456,
+      "minMs": 0.2015110000011191,
+      "maxMs": 1.8176060000005236,
+      "totalMs": 41.59611600000426,
+      "opsPerSecond": 2404.0706108231298
+    },
+    "cpu": {
+      "userMs": 42.618,
+      "systemMs": 0.017,
+      "totalMs": 42.635
+    },
+    "memory": {
+      "rssBefore": 58302464,
+      "rssAfter": 58302464,
+      "maxRssBytes": 60342272,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 1.8176060000005236,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lytko.js",
+      "index": 0,
+      "source": "package",
+      "model": "L101Z-SBI",
+      "vendor": "Lytko",
+      "loadMs": 102.89697499999966,
+      "prepareMs": 0.3325439999989612
+    }
+  },
+  {
+    "id": "get-l101-sensor-type",
+    "kind": "get",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.7402540700000645,
+      "p50Ms": 0.3768629999995028,
+      "p95Ms": 0.8584439999995084,
+      "p99Ms": 9.213367999998809,
+      "minMs": 0.1711959999993269,
+      "maxMs": 26.672787000001335,
+      "totalMs": 74.02540700000645,
+      "opsPerSecond": 1350.8875405439012
+    },
+    "cpu": {
+      "userMs": 70.371,
+      "systemMs": 0.754,
+      "totalMs": 71.125
+    },
+    "memory": {
+      "rssBefore": 58302464,
+      "rssAfter": 58277888,
+      "maxRssBytes": 60342272,
+      "rssDelta": -24576
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 26.672787000001335,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lytko.js",
+      "index": 0,
+      "source": "package",
+      "model": "L101Z-SBI",
+      "vendor": "Lytko",
+      "loadMs": 102.89697499999966,
+      "prepareMs": 0.7118699999991804
+    }
+  },
+  {
+    "id": "fz-tuya-dp-temperature",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.8340043299999524,
+      "p50Ms": 0.6553169999988313,
+      "p95Ms": 1.1492079999989073,
+      "p99Ms": 6.34742499999993,
+      "minMs": 0.4081790000000183,
+      "maxMs": 7.169090999999753,
+      "totalMs": 83.40043299999525,
+      "opsPerSecond": 1199.034542182841
+    },
+    "cpu": {
+      "userMs": 69.173,
+      "systemMs": 0.429,
+      "totalMs": 69.602
+    },
+    "memory": {
+      "rssBefore": 58277888,
+      "rssAfter": 58277888,
+      "maxRssBytes": 60342272,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 7.169090999999753,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "avatto.js",
+      "index": 0,
+      "source": "package",
+      "model": "ZWSH16",
+      "vendor": "AVATTO",
+      "loadMs": 207.49491100000068,
+      "prepareMs": 0.30345999999917694
+    }
+  },
+  {
+    "id": "fz-tuya-dp-multi",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.8277558399999725,
+      "p50Ms": 0.7217950000012934,
+      "p95Ms": 1.1375910000006115,
+      "p99Ms": 4.495117999998911,
+      "minMs": 0.487198000000717,
+      "maxMs": 10.637183000000732,
+      "totalMs": 82.77558399999725,
+      "opsPerSecond": 1208.0857079788566
+    },
+    "cpu": {
+      "userMs": 72.022,
+      "systemMs": 0,
+      "totalMs": 72.022
+    },
+    "memory": {
+      "rssBefore": 58277888,
+      "rssAfter": 58277888,
+      "maxRssBytes": 60342272,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 10.637183000000732,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "avatto.js",
+      "index": 0,
+      "source": "package",
+      "model": "ZWSH16",
+      "vendor": "AVATTO",
+      "loadMs": 207.49491100000068,
+      "prepareMs": 0.238444000000527
+    }
+  },
+  {
+    "id": "set-tuya-temperature-unit",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.7172775900000488,
+      "p50Ms": 0.6086900000009337,
+      "p95Ms": 1.6079380000010133,
+      "p99Ms": 2.340428999999858,
+      "minMs": 0.38124900000002526,
+      "maxMs": 2.6792049999985466,
+      "totalMs": 71.72775900000488,
+      "opsPerSecond": 1394.1603835691171
+    },
+    "cpu": {
+      "userMs": 73.37,
+      "systemMs": 0.018,
+      "totalMs": 73.388
+    },
+    "memory": {
+      "rssBefore": 58277888,
+      "rssAfter": 58408960,
+      "maxRssBytes": 60342272,
+      "rssDelta": 131072
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 2.6792049999985466,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "avatto.js",
+      "index": 0,
+      "source": "package",
+      "model": "ZWSH16",
+      "vendor": "AVATTO",
+      "loadMs": 207.49491100000068,
+      "prepareMs": 0.7213330000013229
+    }
+  },
+  {
+    "id": "fz-ts0002-ep2-onoff",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.0055285399999594,
+      "p50Ms": 0.512204999999085,
+      "p95Ms": 1.9974199999996927,
+      "p99Ms": 13.317466000000422,
+      "minMs": 0.2940729999991163,
+      "maxMs": 18.019250999999713,
+      "totalMs": 100.55285399999593,
+      "opsPerSecond": 994.5018567051717
+    },
+    "cpu": {
+      "userMs": 79.094,
+      "systemMs": 9.901,
+      "totalMs": 88.995
+    },
+    "memory": {
+      "rssBefore": 68874240,
+      "rssAfter": 69529600,
+      "maxRssBytes": 76959744,
+      "rssDelta": 655360
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 18.019250999999713,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "tuya.js",
+      "index": 172,
+      "source": "package",
+      "model": "_TZ3000_h1ipgkwn",
+      "vendor": "Tuya",
+      "loadMs": 1974.1825809999991,
+      "prepareMs": 0.8368239999999787
+    }
+  },
+  {
+    "id": "set-ts0002-ep2-onoff",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.42733471999996253,
+      "p50Ms": 0.3565499999986059,
+      "p95Ms": 0.6898629999996047,
+      "p99Ms": 2.117679999999382,
+      "minMs": 0.17742899999939254,
+      "maxMs": 5.571308000000499,
+      "totalMs": 42.733471999996254,
+      "opsPerSecond": 2340.0860103295317
+    },
+    "cpu": {
+      "userMs": 42.681,
+      "systemMs": 0.525,
+      "totalMs": 43.206
+    },
+    "memory": {
+      "rssBefore": 69529600,
+      "rssAfter": 69660672,
+      "maxRssBytes": 76959744,
+      "rssDelta": 131072
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 5.571308000000499,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "tuya.js",
+      "index": 172,
+      "source": "package",
+      "model": "_TZ3000_h1ipgkwn",
+      "vendor": "Tuya",
+      "loadMs": 1974.1825809999991,
+      "prepareMs": 0.16704099999878963
+    }
+  },
+  {
+    "id": "fz-danfoss-temperature",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.5586376099999506,
+      "p50Ms": 0.7635739999986981,
+      "p95Ms": 3.946674000000712,
+      "p99Ms": 21.598448000000644,
+      "minMs": 0.49396899999919697,
+      "maxMs": 27.78960300000108,
+      "totalMs": 155.86376099999507,
+      "opsPerSecond": 641.585955313905
+    },
+    "cpu": {
+      "userMs": 128.294,
+      "systemMs": 27.85,
+      "totalMs": 156.144
+    },
+    "memory": {
+      "rssBefore": 69791744,
+      "rssAfter": 69718016,
+      "maxRssBytes": 76959744,
+      "rssDelta": -73728
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 27.78960300000108,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "danfoss.js",
+      "index": 1,
+      "source": "package",
+      "model": "014G2461",
+      "vendor": "Danfoss",
+      "loadMs": 156.42721099999926,
+      "prepareMs": 1.3499510000001465
+    }
+  },
+  {
+    "id": "get-danfoss-schedule",
+    "kind": "get",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.2528952700000264,
+      "p50Ms": 0.2087439999995695,
+      "p95Ms": 0.4025610000007873,
+      "p99Ms": 0.6867860000002111,
+      "minMs": 0.20151199999963865,
+      "maxMs": 0.7126390000012179,
+      "totalMs": 25.289527000002636,
+      "opsPerSecond": 3954.206023702601
+    },
+    "cpu": {
+      "userMs": 17.076,
+      "systemMs": 9.311,
+      "totalMs": 26.387
+    },
+    "memory": {
+      "rssBefore": 69718016,
+      "rssAfter": 69718016,
+      "maxRssBytes": 76959744,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 0.7126390000012179,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "danfoss.js",
+      "index": 1,
+      "source": "package",
+      "model": "014G2461",
+      "vendor": "Danfoss",
+      "loadMs": 156.42721099999926,
+      "prepareMs": 0.4695790000005218
+    }
+  },
+  {
+    "id": "configure-l101z",
+    "kind": "configure",
+    "stats": {
+      "count": 50,
+      "meanMs": 1.0162974599999506,
+      "p50Ms": 0.8405930000008084,
+      "p95Ms": 1.6272509999998874,
+      "p99Ms": 4.910374999999476,
+      "minMs": 0.6963269999996555,
+      "maxMs": 4.910374999999476,
+      "totalMs": 50.81487299999753,
+      "opsPerSecond": 983.9638878956251
+    },
+    "cpu": {
+      "userMs": 47.373,
+      "systemMs": 0,
+      "totalMs": 47.373
+    },
+    "memory": {
+      "rssBefore": 69849088,
+      "rssAfter": 69849088,
+      "maxRssBytes": 76959744,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 4.910374999999476,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "lytko.js",
+      "index": 0,
+      "source": "package",
+      "model": "L101Z-SBI",
+      "vendor": "Lytko",
+      "loadMs": 102.89697499999966,
+      "prepareMs": 0.6343120000001363
+    }
+  },
+  {
+    "id": "configure-danfoss",
+    "kind": "configure",
+    "stats": {
+      "count": 50,
+      "meanMs": 11.983350899999751,
+      "p50Ms": 7.541337000000567,
+      "p95Ms": 38.167875999999524,
+      "p99Ms": 44.47936999999911,
+      "minMs": 3.6636799999996583,
+      "maxMs": 44.47936999999911,
+      "totalMs": 599.1675449999875,
+      "opsPerSecond": 83.4491127185486
+    },
+    "cpu": {
+      "userMs": 430.394,
+      "systemMs": 73.953,
+      "totalMs": 504.347
+    },
+    "memory": {
+      "rssBefore": 72163328,
+      "rssAfter": 72052736,
+      "maxRssBytes": 76959744,
+      "rssDelta": -110592
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 44.47936999999911,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "danfoss.js",
+      "index": 1,
+      "source": "package",
+      "model": "014G2461",
+      "vendor": "Danfoss",
+      "loadMs": 156.42721099999926,
+      "prepareMs": 0.5006630000007135
+    }
+  },
+  {
+    "id": "onEvent-daewoo-start",
+    "kind": "onEvent",
+    "stats": {
+      "count": 50,
+      "meanMs": 0.2758024799998748,
+      "p50Ms": 0.21343800000067858,
+      "p95Ms": 0.6277719999998226,
+      "p99Ms": 0.7731930000009015,
+      "minMs": 0.15165299999898707,
+      "maxMs": 0.7731930000009015,
+      "totalMs": 13.790123999993739,
+      "opsPerSecond": 3625.783205431851
+    },
+    "cpu": {
+      "userMs": 15.987,
+      "systemMs": 0.015,
+      "totalMs": 16.002
+    },
+    "memory": {
+      "rssBefore": 72577024,
+      "rssAfter": 72577024,
+      "maxRssBytes": 76959744,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 0.7731930000009015,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "daewoo.js",
+      "index": 0,
+      "source": "package",
+      "model": "WKE502Z",
+      "vendor": "DAEWOO",
+      "loadMs": 14.746897999999419,
+      "prepareMs": 12.687770000000455
+    }
+  },
+  {
+    "id": "onEvent-daewoo-announce",
+    "kind": "onEvent",
+    "stats": {
+      "count": 50,
+      "meanMs": 0.5021279599998888,
+      "p50Ms": 0.43680099999983213,
+      "p95Ms": 0.9472349999996368,
+      "p99Ms": 1.2491570000001957,
+      "minMs": 0.4117180000012013,
+      "maxMs": 1.2491570000001957,
+      "totalMs": 25.106397999994442,
+      "opsPerSecond": 1991.5242321901799
+    },
+    "cpu": {
+      "userMs": 24.19,
+      "systemMs": 0.179,
+      "totalMs": 24.369
+    },
+    "memory": {
+      "rssBefore": 72839168,
+      "rssAfter": 72839168,
+      "maxRssBytes": 76959744,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 1.2491570000001957,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "daewoo.js",
+      "index": 0,
+      "source": "package",
+      "model": "WKE502Z",
+      "vendor": "DAEWOO",
+      "loadMs": 14.746897999999419,
+      "prepareMs": 1.924708999998984
+    }
+  },
+  {
+    "id": "prepare-external-l101",
+    "kind": "prepare",
+    "stats": {
+      "count": 50,
+      "meanMs": 0.7310557800001334,
+      "p50Ms": 0.12726300000031188,
+      "p95Ms": 0.38694200000099954,
+      "p99Ms": 28.35397499999999,
+      "minMs": 0.11710600000151317,
+      "maxMs": 28.35397499999999,
+      "totalMs": 36.55278900000667,
+      "opsPerSecond": 1367.884677691513
+    },
+    "cpu": {
+      "userMs": 148.581,
+      "systemMs": 6.579,
+      "totalMs": 155.16
+    },
+    "memory": {
+      "rssBefore": 73056256,
+      "rssAfter": 75218944,
+      "maxRssBytes": 76959744,
+      "rssDelta": 2162688
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 28.35397499999999,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "/tmp/z2m-bench/fixtures/external/L101Ze_z2m.js",
+      "source": "external",
+      "model": "L101Ze.v2",
+      "vendor": "Lytko",
+      "loadMs": 48.410116000000926,
+      "prepareMs": 0.4579599999997299
+    }
+  },
+  {
+    "id": "fz-external-l101-temp",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.7447262399999273,
+      "p50Ms": 0.5197449999996024,
+      "p95Ms": 10.717280000000756,
+      "p99Ms": 15.52301400000033,
+      "minMs": 0.34816399999908754,
+      "maxMs": 27.850156999998944,
+      "totalMs": 174.47262399999272,
+      "opsPerSecond": 573.15582070918
+    },
+    "cpu": {
+      "userMs": 213.289,
+      "systemMs": 5.109,
+      "totalMs": 218.398
+    },
+    "memory": {
+      "rssBefore": 77316096,
+      "rssAfter": 73863168,
+      "maxRssBytes": 79630336,
+      "rssDelta": -3452928
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 27.850156999998944,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "/tmp/z2m-bench/fixtures/external/L101Ze_z2m.js",
+      "source": "external",
+      "model": "L101Ze.v2",
+      "vendor": "Lytko",
+      "loadMs": 0.3553959999990184,
+      "prepareMs": 1.3159429999996064
+    }
+  },
+  {
+    "id": "set-external-l101-mode",
+    "kind": "set",
+    "stats": {
+      "count": 100,
+      "meanMs": 0.33953824000003807,
+      "p50Ms": 0.26083400000061374,
+      "p95Ms": 0.5369019999998272,
+      "p99Ms": 1.6820340000012948,
+      "minMs": 0.1748889999998937,
+      "maxMs": 4.249133000001166,
+      "totalMs": 33.953824000003806,
+      "opsPerSecond": 2945.1763665850654
+    },
+    "cpu": {
+      "userMs": 47.106,
+      "systemMs": 1.126,
+      "totalMs": 48.232
+    },
+    "memory": {
+      "rssBefore": 73863168,
+      "rssAfter": 73994240,
+      "maxRssBytes": 79630336,
+      "rssDelta": 131072
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 4.249133000001166,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "/tmp/z2m-bench/fixtures/external/L101Ze_z2m.js",
+      "source": "external",
+      "model": "L101Ze.v2",
+      "vendor": "Lytko",
+      "loadMs": 0.23790600000029372,
+      "prepareMs": 3.444857000000411
+    }
+  },
+  {
+    "id": "get-external-l101-sensor",
+    "kind": "get",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.3796615899999416,
+      "p50Ms": 0.24929300000076182,
+      "p95Ms": 4.418561000000409,
+      "p99Ms": 24.60419600000023,
+      "minMs": 0.15796299999965413,
+      "maxMs": 54.88903500000015,
+      "totalMs": 137.96615899999415,
+      "opsPerSecond": 724.8154237591281
+    },
+    "cpu": {
+      "userMs": 102.892,
+      "systemMs": 9.151,
+      "totalMs": 112.043
+    },
+    "memory": {
+      "rssBefore": 73994240,
+      "rssAfter": 74027008,
+      "maxRssBytes": 79630336,
+      "rssDelta": 32768
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 54.88903500000015,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "/tmp/z2m-bench/fixtures/external/L101Ze_z2m.js",
+      "source": "external",
+      "model": "L101Ze.v2",
+      "vendor": "Lytko",
+      "loadMs": 0.2113599999993312,
+      "prepareMs": 0.5162049999998999
+    }
+  },
+  {
+    "id": "configure-external-l101",
+    "kind": "configure",
+    "stats": {
+      "count": 30,
+      "meanMs": 0.6664837666666548,
+      "p50Ms": 0.5136669999992591,
+      "p95Ms": 1.9467150000000402,
+      "p99Ms": 2.693669999998747,
+      "minMs": 0.4010230000003503,
+      "maxMs": 2.693669999998747,
+      "totalMs": 19.994512999999642,
+      "opsPerSecond": 1500.4116379328937
+    },
+    "cpu": {
+      "userMs": 26.861,
+      "systemMs": 1.802,
+      "totalMs": 28.663
+    },
+    "memory": {
+      "rssBefore": 74027008,
+      "rssAfter": 74027008,
+      "maxRssBytes": 79630336,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 2.693669999998747,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "/tmp/z2m-bench/fixtures/external/L101Ze_z2m.js",
+      "source": "external",
+      "model": "L101Ze.v2",
+      "vendor": "Lytko",
+      "loadMs": 0.262602999999217,
+      "prepareMs": 0.3508560000009311
+    }
+  },
+  {
+    "id": "prepare-heavy-yokis-81-extends",
+    "kind": "prepare",
+    "stats": {
+      "count": 10,
+      "meanMs": 1.0482760000000781,
+      "p50Ms": 0.844440000000759,
+      "p95Ms": 1.7692859999988286,
+      "p99Ms": 1.7692859999988286,
+      "minMs": 0.7625740000003134,
+      "maxMs": 1.7692859999988286,
+      "totalMs": 10.48276000000078,
+      "opsPerSecond": 953.9472429016075
+    },
+    "cpu": {
+      "userMs": 12.676,
+      "systemMs": 0.39,
+      "totalMs": 13.066
+    },
+    "memory": {
+      "rssBefore": 72052736,
+      "rssAfter": 72052736,
+      "maxRssBytes": 79630336,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 1.7692859999988286,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "yokis.js",
+      "index": 3,
+      "source": "package",
+      "model": "MTV300E-UP",
+      "vendor": "YOKIS",
+      "loadMs": 223.63261600000078,
+      "prepareMs": 1.6177869999992254
+    }
+  },
+  {
+    "id": "prepare-heavy-icon2-thermostat",
+    "kind": "prepare",
+    "stats": {
+      "count": 10,
+      "meanMs": 1.3050938999998833,
+      "p50Ms": 0.8118169999997917,
+      "p95Ms": 5.493827999998757,
+      "p99Ms": 5.493827999998757,
+      "minMs": 0.5979950000000827,
+      "maxMs": 5.493827999998757,
+      "totalMs": 13.050938999998834,
+      "opsPerSecond": 766.2283916889729
+    },
+    "cpu": {
+      "userMs": 11.907,
+      "systemMs": 0,
+      "totalMs": 11.907
+    },
+    "memory": {
+      "rssBefore": 72052736,
+      "rssAfter": 72183808,
+      "maxRssBytes": 79630336,
+      "rssDelta": 131072
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 5.493827999998757,
+      "measured": false,
+      "note": "prepareDefinition batch"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "danfoss.js",
+      "index": 3,
+      "source": "package",
+      "model": "Icon2",
+      "vendor": "Danfoss",
+      "loadMs": 156.42721099999926,
+      "prepareMs": 0.8556740000003629
+    }
+  },
+  {
+    "id": "fz-tuya-m9pro-multi-dp",
+    "kind": "fromZigbee",
+    "stats": {
+      "count": 100,
+      "meanMs": 1.3721681100000387,
+      "p50Ms": 0.7794240000002901,
+      "p95Ms": 3.4480880000010075,
+      "p99Ms": 12.299289000000499,
+      "minMs": 0.6413900000006834,
+      "maxMs": 18.65610100000049,
+      "totalMs": 137.21681100000387,
+      "opsPerSecond": 728.7736777383434
+    },
+    "cpu": {
+      "userMs": 91.835,
+      "systemMs": 7.8,
+      "totalMs": 99.635
+    },
+    "memory": {
+      "rssBefore": 72183808,
+      "rssAfter": 72183808,
+      "maxRssBytes": 79630336,
+      "rssDelta": 0
+    },
+    "eventLoop": {
+      "blockingUpperBoundMs": 18.65610100000049,
+      "measured": false,
+      "note": "isolated converter call; use the bridge integration run for event-loop delay"
+    },
+    "hostWaitMs": 0,
+    "stateDrift": false,
+    "definition": {
+      "file": "tuya.js",
+      "index": 516,
+      "source": "package",
+      "model": "M9Pro",
+      "vendor": "Tuya",
+      "loadMs": 1974.1825809999991,
+      "prepareMs": 1.5853180000012799
+    }
+  }
+]

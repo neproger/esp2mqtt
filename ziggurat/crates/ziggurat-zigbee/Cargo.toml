@@ -1,0 +1,31 @@
+[package]
+name = "ziggurat-zigbee"
+version.workspace = true
+description = "sans-io Zigbee protocol codecs and decision state machines for the Ziggurat stack"
+rust-version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+ziggurat-ieee-802154.workspace = true
+
+abstract-bits = { git = "https://github.com/puddly/abstract-bits.git", rev = "1f67dd91dce8a4c3b2c760ac317780856c1d6805", version = "0.2.0" }
+aes = "0.9.3"
+arbitrary-int = "2.2.0"
+ccm = { version = "0.6.1", default-features = false }
+educe = { version = "0.8.1", default-features = false, features = ["Debug"] }
+hex = { version = "0.4.3", default-features = false, features = ["alloc"] }
+heapless = "0.9.3"
+tracing = { version = "0.1", default-features = false }
+num_enum = { version = "0.7.6", default-features = false }
+once_cell = { version = "1", default-features = false, features = ["race", "alloc"] }
+thiserror = { version = "2.0.20", default-features = false }
+
+[features]
+# Lets other crates' tests create proofs of authentication
+test-support = []
+
+[dev-dependencies]
+hex-literal = "1.1.0"

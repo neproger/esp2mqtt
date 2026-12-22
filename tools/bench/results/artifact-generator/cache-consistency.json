@@ -1,0 +1,116 @@
+{
+  "cacheLayout": "generations/<gen> immutable + staging/<gen> + atomic active.json + lkg.json",
+  "activation": "fsync files, fsync staging, rename to generations/<gen>, fsync generations, fsync+rename lkg, fsync+rename active, fsync root, then prune",
+  "spaceBudget": {
+    "totalCache": "max_cache_bytes compared with current + staging copy + downloads (peak)",
+    "filesystemProbe": "SpaceProbe compared with staging copy + downloads (additional bytes only)",
+    "test": "active 8 B + download 8 B: 15 B free rejected, 16 B free accepted although the transaction peak is 24 B"
+  },
+  "runtimeMaterialization": {
+    "layout": "<base>/generations/<gen> + <base>/active.json",
+    "switch": "populate staging, fsync, rename to generation, atomically replace active pointer; previous generation retained",
+    "runningWorker": "the running worker keeps its own immutable generation; pairing only adds atomic files to the active one",
+    "hardlinks": "cache/artifact files are hard-linked when on the same filesystem, copied+fsynced otherwise"
+  },
+  "recovery": [
+    "orphan staging removed on open",
+    "invalid active pointer falls back to verified lkg",
+    "invalid generation falls back to empty cache",
+    "crash before pointer swap leaves old generation active",
+    "failed runtime materialization leaves the active generation and pointer untouched"
+  ],
+  "durability": "every fsync/rename error is propagated; a post-rename active-pointer sync failure reports 'activated but not durably synced' and keeps the generation",
+  "budget": {
+    "perModule": "max_download_bytes",
+    "peakOnDisk": "current + activeGeneration + downloads",
+    "inMemoryChunk": "max_memory_bytes",
+    "concurrency": "max_concurrent_downloads",
+    "spaceProbe": "staging copy + downloads vs available bytes"
+  },
+  "singleFlight": "global ensure lock after a lock-free cached fast path; each module fetched exactly once in 8-way concurrent ensure and parallel startup",
+  "router": {
+    "startup20Devices": {
+      "loaderStartupMs": 2258.8,
+      "prepareAllMs": 596.3,
+      "fullColdStartMs": 2882.6,
+      "networkBytes": 25780
+    },
+    "singleFlight": [
+      {
+        "fetchDelayMs": 30,
+        "devices": 3,
+        "sequentialMs": 223.7,
+        "concurrentMs": 229.5,
+        "fetchCalls": {
+          "ikea": 1,
+          "nous": 1,
+          "tuya-1": 1,
+          "tuya-common": 1
+        }
+      }
+    ],
+    "pairingImpact": {
+      "iterations": 300,
+      "overlappingSamples": 52,
+      "pairingMs": 1758.2,
+      "pairDelayMs": 120,
+      "baselineP50Ms": 2.5,
+      "baselineP95Ms": 6.02,
+      "duringP50Ms": 2.66,
+      "duringP95Ms": 6.1,
+      "duringMaxMs": 847
+    },
+    "interpretation": "the download runs on blocking threads and does not stall reports; one report waited for the single JS worker's prepareDefinition job (~0.83 s), the same head-of-line behavior as the upstream single-threaded Node loop; p50/p95 unchanged"
+  },
+  "tests": {
+    "cache_manager": [
+      "closure/offline",
+      "hash mismatch",
+      "partial download",
+      "network failure",
+      "insufficient space additional-bytes semantics",
+      "lkg rollback",
+      "ABI",
+      "peak transaction budget",
+      "memory budget",
+      "8-way single flight",
+      "aborted transaction",
+      "cancelled (panicking) fetch",
+      "crash recovery",
+      "commit I/O failure",
+      "activation fsync before prune (fault injection)"
+    ],
+    "lazy_loader": [
+      "real nous startup",
+      "offline restart",
+      "per-device independence",
+      "nous/IKEA/Tuya definitions",
+      "parallel startup single fetch",
+      "runtime generation switch/retention",
+      "runtime materialization I/O failure"
+    ],
+    "lazy_dispatch": [
+      "materialize only paired modules and prepare via quickjs",
+      "external Lytko definition"
+    ],
+    "https_fetcher": [
+      "local TLS",
+      "Content-Length",
+      "chunked",
+      "same-host redirect",
+      "off-host redirect rejected",
+      "truncated body",
+      "timeout",
+      "size cap",
+      "404",
+      "SHA-256 mismatch",
+      "public mirrors (ignored test, run manually)"
+    ]
+  },
+  "gates": {
+    "goldenParity": "36/36",
+    "resolverDifferential": "0/11562",
+    "zclOpenDefects": 2
+  },
+  "pruneOrdering": "old generations are pruned only after the active pointer is durable; a failed root fsync keeps every generation so a reverted pointer cannot reference a deleted directory"
+}

@@ -1,0 +1,17 @@
+ESP2MQTT — community-проект, не связанный с Espressif Systems или
+Zigbee2MQTT.
+
+Проект включает следующие сторонние компоненты:
+
+- z2m-rs (форк PriZZZrak/z2m-rs) — лицензия GPL-3.0-only; исходники и
+  уведомления в этом репозитории (`LICENSE`, `THIRD_PARTY_NOTICES.md`,
+  `licenses/`).
+- zigpy/ziggurat (модифицирован) — лицензия Apache-2.0; текст лицензии —
+  `ziggurat/LICENSE.md`, `licenses/ziggurat-APACHE-2.0.txt`; список
+  изменений — `docs/zigbee-fork-changes.md`.
+- JS-конвертеры zigbee-herdsman / zigbee-herdsman-converters — MIT;
+  zigbee2mqtt — GPL-3.0; отдельные уведомления — `THIRD_PARTY_NOTICES.md` и
+  `licenses/`.
+- quickjs-oxide, dlmalloc и Rust-зависимости — соответствующие лицензии
+  (MIT/Apache-2.0/BSD/ISC/MPL-2.0 и др.), см. `Cargo.lock` и
+  `THIRD_PARTY_NOTICES.md`.

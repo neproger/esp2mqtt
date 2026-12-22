@@ -1,0 +1,73 @@
+{
+  "revision": "zigbee-herdsman 11.2.0",
+  "zclCases": 415,
+  "frameToBuffer": 206,
+  "frameFromBuffer": 209,
+  "frameOptionsCases": 10,
+  "upstreamDecodeErrors": [
+    {
+      "case": "frame_from_buffer-147",
+      "cluster": "greenPower",
+      "command": "sinkCommissioningMode",
+      "reason": "duplicate command ID 4; upstream picks commissioningNotification and throws INVALID_FIELD"
+    },
+    {
+      "case": "frame_from_buffer-363",
+      "cluster": "telecommunicationsVoiceOverZigbee",
+      "command": "controlResponse",
+      "reason": "duplicate command ID 0; upstream picks establishmentRequest and throws INVALID_FIELD"
+    }
+  ],
+  "unexplainedFailures": 0,
+  "openDefects": 0,
+  "fullFrameParity": true,
+  "resolution": "The two former mismatches were fixture bugs, not codec mismatches. The generator now requires a successful upstream decode round-trip; duplicate-ID buffers are asserted as errors on both sides.",
+  "frameOptions": [
+    {
+      "name": "onOff-on-default-response",
+      "covers": "defaultResponse flag + TSN"
+    },
+    {
+      "name": "level-move-to-level",
+      "covers": "specific command payload"
+    },
+    {
+      "name": "identify-query-response",
+      "covers": "server-to-client response command"
+    },
+    {
+      "name": "manufacturer-cluster-command",
+      "covers": "manufacturer-specific cluster + code"
+    },
+    {
+      "name": "manufacturer-write-attribute",
+      "covers": "global write with manufacturer code"
+    },
+    {
+      "name": "read-attribute",
+      "covers": "global read"
+    },
+    {
+      "name": "configure-reporting",
+      "covers": "global configReport"
+    },
+    {
+      "name": "read-response",
+      "covers": "readRsp decoding"
+    },
+    {
+      "name": "reserved-bits",
+      "covers": "reserved frame-control bits"
+    },
+    {
+      "name": "custom-cluster-command",
+      "covers": "custom cluster + manufacturer code + payload"
+    }
+  ],
+  "zdoConstants": {
+    "upstream": 60,
+    "rust": 60,
+    "mismatches": 0
+  },
+  "gate": "green: 415/415 corpus cases and 10/10 option/custom cases match pinned upstream"
+}

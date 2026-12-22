@@ -1,0 +1,55 @@
+openwrt-sdk/
+/openwrt/
+ref/
+.upstream
+.opencode/
+tools/oracle/node_modules/
+/.github/ci-install/
+/.github/ci/node_modules/
+
+# Rust build artifacts
+/target/
+tools/hil-runner/target/
+**/*.rs.bk
+
+# Local build/release artifacts
+/backups/
+/dist/
+/crates/z2m-rs/data/
+tools/engine-study/target/
+*.ipk
+*.tar.gz
+*.log
+
+# User-owned helper
+scripts/mqtt_log.sh
+L101Ze_z2m.js
+
+# Local environment/secrets
+.env
+.env.*
+!.env.example
+*.sec
+
+# Editor/OS
+.DS_Store
+*.swp
+*.orig
+*.rej
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Fuzzing (dev/nightly only; never packaged)
+/fuzz/target/
+/fuzz/artifacts/
+/fuzz/coverage/
+
+# ESP2MQTT runtime / deployment
+/bin/
+/data/
+*.db
+*.db-shm
+*.db-wal
+*.log

@@ -1,0 +1,24 @@
+{
+  "hardware": "Routerich AX3000 v1, OpenWrt 24.10.8, aarch64",
+  "devices": 20,
+  "artifact": "z2hc-26.125.0-zh-11.2.0-abi1",
+  "resolved": 20,
+  "modulesLoaded": [
+    "nous"
+  ],
+  "networkBytes": 25780,
+  "loaderStartupMs": 2208.7,
+  "prepareAllMs": 660.7,
+  "fullColdStartMs": 2937.9,
+  "readyDevices": 20,
+  "failedDevices": 0,
+  "notes": "lazy_bridge_probe (release aarch64), isolated /tmp cache, real quickjs prepareDefinition per device; 20 devices; run 2026-11-27",
+  "runtimeLayout": "runtime/generations/gen-<pid>-<seq> with runtime/active.json; previous generation retained",
+  "filesystem": "/tmp (tmpfs); overlay was 99% full (568 KB free), so a flash-resident runtime could not be measured without the package migration",
+  "memory": {
+    "VmPeak": "54.1 MB",
+    "VmSize": "47.3 MB",
+    "VmRSS": "30.1 MB",
+    "VmHWM": "33.2 MB"
+  }
+}
