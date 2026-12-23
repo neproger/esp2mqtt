@@ -5,11 +5,8 @@
 # Cortex /etc/resolv.conf and CA certs; converters come from local artifact.
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 CORTEX=$(cd "$REPO/../.." && pwd)
-# Keep existing Zigbee data on Cortex/MI 8 when the old ha_rust/data sibling exists.
 if [ -n "${Z2M_DATA_ROOT:-}" ]; then
   DATA="$Z2M_DATA_ROOT"
-elif [ -d "$REPO/../ha_rust/data" ]; then
-  DATA=$(cd "$REPO/../ha_rust/data" && pwd)
 else
   DATA="$REPO/data"
 fi

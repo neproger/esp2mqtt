@@ -1,5 +1,7 @@
 # Аудит лицензий зависимостей (2026-12-22)
 
+> **Исторический документ (этап выделения).** Пути `zigbee/...` и `zigbee2mqtt-rs` в тексте — из исходного репозитория ядра; актуальная раскладка ESP2MQTT — в корневом `README.md` и `UPSTREAM.md`.
+
 Проверены три Cargo-workspace (`cargo metadata --format-version 1 --locked`):
 ядро (`hae-core` + `mqtt-broker`), `zigbee/z2m-rs` и `zigbee/ziggurat`, а также
 лицензионные файлы, JS-артефакт и прочие материалы репозитория. Документ не

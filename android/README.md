@@ -21,13 +21,12 @@ Android 16, ESP32-C6 SuperMini (USB-Serial/JTAG) в роли RCP-радиока�
 # в репозитории esp2mqtt (нужен Rust)
 ./scripts/build.sh          # соберёт bin/esp2mqtt
 # или напрямую:
-cargo build --release -p z2m-rs
+cargo build --release -p z2m-rs --bin z2m-rs
 ```
 
 Положить бинарь в `bin/esp2mqtt` (или задать путь через `ESP2MQTT_BIN`).
-Данные Zigbee по умолчанию берутся из соседнего `../ha_rust/data`, если он
-существует, иначе из `./data`; путь можно задать через `Z2M_DATA_ROOT` или
-`ZIGBEE2MQTT_DATA`.
+Данные Zigbee по умолчанию лежат в `./data`; путь можно задать через
+`Z2M_DATA_ROOT` или `ZIGBEE2MQTT_DATA`.
 
 Запуск от root (обычно вызывается из скрипта или вручную):
 
